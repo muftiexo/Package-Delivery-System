@@ -1,0 +1,4653 @@
+Class _iobuf
+   size=32 align=4
+   base size=32 base align=4
+_iobuf (0x0x6aa49d8) 0
+
+Class _stat
+   size=36 align=4
+   base size=36 base align=4
+_stat (0x0x6aa4a10) 0
+
+Class stat
+   size=36 align=4
+   base size=36 base align=4
+stat (0x0x6aa4a80) 0
+
+Class _stati64
+   size=48 align=8
+   base size=48 base align=8
+_stati64 (0x0x6aa4af0) 0
+
+Class __stat64
+   size=56 align=8
+   base size=56 base align=8
+__stat64 (0x0x6aa4b60) 0
+
+Class _wfinddata_t
+   size=540 align=4
+   base size=540 base align=4
+_wfinddata_t (0x0x6aa4bd0) 0
+
+Class _wfinddatai64_t
+   size=544 align=8
+   base size=544 base align=8
+_wfinddatai64_t (0x0x6aa4c08) 0
+
+Class __wfinddata64_t
+   size=560 align=8
+   base size=560 base align=8
+__wfinddata64_t (0x0x6aa4c40) 0
+
+Vtable for std::exception
+std::exception::_ZTVSt9exception: 5u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTISt9exception)
+8     (int (*)(...))std::exception::~exception
+12    (int (*)(...))std::exception::~exception
+16    (int (*)(...))std::exception::what
+
+Class std::exception
+   size=4 align=4
+   base size=4 base align=4
+std::exception (0x0x6d070a8) 0 nearly-empty
+    vptr=((& std::exception::_ZTVSt9exception) + 8u)
+
+Vtable for std::bad_exception
+std::bad_exception::_ZTVSt13bad_exception: 5u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTISt13bad_exception)
+8     (int (*)(...))std::bad_exception::~bad_exception
+12    (int (*)(...))std::bad_exception::~bad_exception
+16    (int (*)(...))std::bad_exception::what
+
+Class std::bad_exception
+   size=4 align=4
+   base size=4 base align=4
+std::bad_exception (0x0x6cd7300) 0 nearly-empty
+    vptr=((& std::bad_exception::_ZTVSt13bad_exception) + 8u)
+  std::exception (0x0x6d071f8) 0 nearly-empty
+      primary-for std::bad_exception (0x0x6cd7300)
+
+Class std::__exception_ptr::exception_ptr
+   size=4 align=4
+   base size=4 base align=4
+std::__exception_ptr::exception_ptr (0x0x6d073f0) 0
+
+Class std::integral_constant<bool, false>
+   size=1 align=1
+   base size=0 base align=1
+std::integral_constant<bool, false> (0x0x6d07850) 0 empty
+
+Class std::__or_<>
+   size=1 align=1
+   base size=1 base align=1
+std::__or_<> (0x0x6cd7700) 0 empty
+  std::integral_constant<bool, false> (0x0x6d07888) 0 empty
+
+Class std::integral_constant<bool, true>
+   size=1 align=1
+   base size=0 base align=1
+std::integral_constant<bool, true> (0x0x6d07968) 0 empty
+
+Class std::__and_<>
+   size=1 align=1
+   base size=1 base align=1
+std::__and_<> (0x0x6cd7940) 0 empty
+  std::integral_constant<bool, true> (0x0x6d079a0) 0 empty
+
+Class std::__nonesuch
+   size=1 align=1
+   base size=0 base align=1
+std::__nonesuch (0x0x6d07ab8) 0 empty
+
+Class std::__failure_type
+   size=1 align=1
+   base size=0 base align=1
+std::__failure_type (0x0x6d07b28) 0 empty
+
+Class std::__is_void_helper<void>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_void_helper<void> (0x0x6cd7d00) 0 empty
+  std::integral_constant<bool, true> (0x0x6d07b98) 0 empty
+
+Class std::__is_integral_helper<bool>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_integral_helper<bool> (0x0x6cd7e80) 0 empty
+  std::integral_constant<bool, true> (0x0x6d07c40) 0 empty
+
+Class std::__is_integral_helper<char>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_integral_helper<char> (0x0x6cd7f00) 0 empty
+  std::integral_constant<bool, true> (0x0x6d07c78) 0 empty
+
+Class std::__is_integral_helper<signed char>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_integral_helper<signed char> (0x0x6cd7f80) 0 empty
+  std::integral_constant<bool, true> (0x0x6d07cb0) 0 empty
+
+Class std::__is_integral_helper<unsigned char>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_integral_helper<unsigned char> (0x0x6d37000) 0 empty
+  std::integral_constant<bool, true> (0x0x6d07ce8) 0 empty
+
+Class std::__is_integral_helper<wchar_t>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_integral_helper<wchar_t> (0x0x6d37080) 0 empty
+  std::integral_constant<bool, true> (0x0x6d07d20) 0 empty
+
+Class std::__is_integral_helper<char16_t>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_integral_helper<char16_t> (0x0x6d37100) 0 empty
+  std::integral_constant<bool, true> (0x0x6d07d58) 0 empty
+
+Class std::__is_integral_helper<char32_t>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_integral_helper<char32_t> (0x0x6d37180) 0 empty
+  std::integral_constant<bool, true> (0x0x6d07d90) 0 empty
+
+Class std::__is_integral_helper<short int>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_integral_helper<short int> (0x0x6d37200) 0 empty
+  std::integral_constant<bool, true> (0x0x6d07dc8) 0 empty
+
+Class std::__is_integral_helper<short unsigned int>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_integral_helper<short unsigned int> (0x0x6d37280) 0 empty
+  std::integral_constant<bool, true> (0x0x6d07e00) 0 empty
+
+Class std::__is_integral_helper<int>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_integral_helper<int> (0x0x6d37300) 0 empty
+  std::integral_constant<bool, true> (0x0x6d07e38) 0 empty
+
+Class std::__is_integral_helper<unsigned int>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_integral_helper<unsigned int> (0x0x6d37380) 0 empty
+  std::integral_constant<bool, true> (0x0x6d07e70) 0 empty
+
+Class std::__is_integral_helper<long int>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_integral_helper<long int> (0x0x6d37400) 0 empty
+  std::integral_constant<bool, true> (0x0x6d07ea8) 0 empty
+
+Class std::__is_integral_helper<long unsigned int>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_integral_helper<long unsigned int> (0x0x6d37480) 0 empty
+  std::integral_constant<bool, true> (0x0x6d07ee0) 0 empty
+
+Class std::__is_integral_helper<long long int>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_integral_helper<long long int> (0x0x6d37500) 0 empty
+  std::integral_constant<bool, true> (0x0x6d07f18) 0 empty
+
+Class std::__is_integral_helper<long long unsigned int>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_integral_helper<long long unsigned int> (0x0x6d37580) 0 empty
+  std::integral_constant<bool, true> (0x0x6d07f50) 0 empty
+
+Class std::__is_floating_point_helper<float>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_floating_point_helper<float> (0x0x6d37700) 0 empty
+  std::integral_constant<bool, true> (0x0x6d3c070) 0 empty
+
+Class std::__is_floating_point_helper<double>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_floating_point_helper<double> (0x0x6d37780) 0 empty
+  std::integral_constant<bool, true> (0x0x6d3c0a8) 0 empty
+
+Class std::__is_floating_point_helper<long double>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_floating_point_helper<long double> (0x0x6d37800) 0 empty
+  std::integral_constant<bool, true> (0x0x6d3c0e0) 0 empty
+
+Class std::__is_floating_point_helper<__float128>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_floating_point_helper<__float128> (0x0x6d37880) 0 empty
+  std::integral_constant<bool, true> (0x0x6d3c118) 0 empty
+
+Class std::__is_null_pointer_helper<std::nullptr_t>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_null_pointer_helper<std::nullptr_t> (0x0x7539000) 0 empty
+  std::integral_constant<bool, true> (0x0x6d3cb60) 0 empty
+
+Class std::__do_is_destructible_impl
+   size=1 align=1
+   base size=0 base align=1
+std::__do_is_destructible_impl (0x0x75482d8) 0 empty
+
+Class std::__do_is_nt_destructible_impl
+   size=1 align=1
+   base size=0 base align=1
+std::__do_is_nt_destructible_impl (0x0x7548428) 0 empty
+
+Class std::__do_is_default_constructible_impl
+   size=1 align=1
+   base size=0 base align=1
+std::__do_is_default_constructible_impl (0x0x7548578) 0 empty
+
+Class std::__do_is_static_castable_impl
+   size=1 align=1
+   base size=0 base align=1
+std::__do_is_static_castable_impl (0x0x75486c8) 0 empty
+
+Class std::__do_is_direct_constructible_impl
+   size=1 align=1
+   base size=0 base align=1
+std::__do_is_direct_constructible_impl (0x0x75487a8) 0 empty
+
+Class std::__do_is_nary_constructible_impl
+   size=1 align=1
+   base size=0 base align=1
+std::__do_is_nary_constructible_impl (0x0x75489d8) 0 empty
+
+Class std::__do_is_implicitly_default_constructible_impl
+   size=1 align=1
+   base size=0 base align=1
+std::__do_is_implicitly_default_constructible_impl (0x0x75853b8) 0 empty
+
+Class std::integral_constant<unsigned int, 0u>
+   size=1 align=1
+   base size=0 base align=1
+std::integral_constant<unsigned int, 0u> (0x0x7585770) 0 empty
+
+Class std::__make_unsigned<char>
+   size=1 align=1
+   base size=0 base align=1
+std::__make_unsigned<char> (0x0x7585f50) 0 empty
+
+Class std::__make_unsigned<signed char>
+   size=1 align=1
+   base size=0 base align=1
+std::__make_unsigned<signed char> (0x0x7585f88) 0 empty
+
+Class std::__make_unsigned<short int>
+   size=1 align=1
+   base size=0 base align=1
+std::__make_unsigned<short int> (0x0x7585fc0) 0 empty
+
+Class std::__make_unsigned<int>
+   size=1 align=1
+   base size=0 base align=1
+std::__make_unsigned<int> (0x0x75b5000) 0 empty
+
+Class std::__make_unsigned<long int>
+   size=1 align=1
+   base size=0 base align=1
+std::__make_unsigned<long int> (0x0x75b5038) 0 empty
+
+Class std::__make_unsigned<long long int>
+   size=1 align=1
+   base size=0 base align=1
+std::__make_unsigned<long long int> (0x0x75b5070) 0 empty
+
+Class std::__make_signed<char>
+   size=1 align=1
+   base size=0 base align=1
+std::__make_signed<char> (0x0x75b5188) 0 empty
+
+Class std::__make_signed<unsigned char>
+   size=1 align=1
+   base size=0 base align=1
+std::__make_signed<unsigned char> (0x0x75b51c0) 0 empty
+
+Class std::__make_signed<short unsigned int>
+   size=1 align=1
+   base size=0 base align=1
+std::__make_signed<short unsigned int> (0x0x75b51f8) 0 empty
+
+Class std::__make_signed<unsigned int>
+   size=1 align=1
+   base size=0 base align=1
+std::__make_signed<unsigned int> (0x0x75b5230) 0 empty
+
+Class std::__make_signed<long unsigned int>
+   size=1 align=1
+   base size=0 base align=1
+std::__make_signed<long unsigned int> (0x0x75b5268) 0 empty
+
+Class std::__make_signed<long long unsigned int>
+   size=1 align=1
+   base size=0 base align=1
+std::__make_signed<long long unsigned int> (0x0x75b52a0) 0 empty
+
+Class std::__make_signed<wchar_t>
+   size=1 align=1
+   base size=1 base align=1
+std::__make_signed<wchar_t> (0x0x759fcc0) 0 empty
+  std::__make_signed<short unsigned int> (0x0x75b52d8) 0 empty
+
+Class std::__make_signed<char16_t>
+   size=1 align=1
+   base size=1 base align=1
+std::__make_signed<char16_t> (0x0x759fd40) 0 empty
+  std::__make_signed<short unsigned int> (0x0x75b5310) 0 empty
+
+Class std::__make_signed<char32_t>
+   size=1 align=1
+   base size=1 base align=1
+std::__make_signed<char32_t> (0x0x759fdc0) 0 empty
+  std::__make_signed<unsigned int> (0x0x75b5348) 0 empty
+
+Class std::__do_common_type_impl
+   size=1 align=1
+   base size=0 base align=1
+std::__do_common_type_impl (0x0x75b5b28) 0 empty
+
+Class std::__do_member_type_wrapper
+   size=1 align=1
+   base size=0 base align=1
+std::__do_member_type_wrapper (0x0x75b5b98) 0 empty
+
+Class std::__invoke_memfun_ref
+   size=1 align=1
+   base size=0 base align=1
+std::__invoke_memfun_ref (0x0x75b5dc8) 0 empty
+
+Class std::__invoke_memfun_deref
+   size=1 align=1
+   base size=0 base align=1
+std::__invoke_memfun_deref (0x0x75b5e00) 0 empty
+
+Class std::__invoke_memobj_ref
+   size=1 align=1
+   base size=0 base align=1
+std::__invoke_memobj_ref (0x0x75b5e38) 0 empty
+
+Class std::__invoke_memobj_deref
+   size=1 align=1
+   base size=0 base align=1
+std::__invoke_memobj_deref (0x0x75b5e70) 0 empty
+
+Class std::__invoke_other
+   size=1 align=1
+   base size=0 base align=1
+std::__invoke_other (0x0x75b5ea8) 0 empty
+
+Class std::__result_of_memfun_ref_impl
+   size=1 align=1
+   base size=0 base align=1
+std::__result_of_memfun_ref_impl (0x0x75b5f18) 0 empty
+
+Class std::__result_of_memfun_deref_impl
+   size=1 align=1
+   base size=0 base align=1
+std::__result_of_memfun_deref_impl (0x0x75b5f88) 0 empty
+
+Class std::__result_of_memobj_ref_impl
+   size=1 align=1
+   base size=0 base align=1
+std::__result_of_memobj_ref_impl (0x0x75eb000) 0 empty
+
+Class std::__result_of_memobj_deref_impl
+   size=1 align=1
+   base size=0 base align=1
+std::__result_of_memobj_deref_impl (0x0x75eb070) 0 empty
+
+Class std::__result_of_other_impl
+   size=1 align=1
+   base size=0 base align=1
+std::__result_of_other_impl (0x0x75eb428) 0 empty
+
+Class std::__swappable_details::__do_is_swappable_impl
+   size=1 align=1
+   base size=0 base align=1
+std::__swappable_details::__do_is_swappable_impl (0x0x75eb540) 0 empty
+
+Class std::__swappable_details::__do_is_nothrow_swappable_impl
+   size=1 align=1
+   base size=0 base align=1
+std::__swappable_details::__do_is_nothrow_swappable_impl (0x0x75eb5e8) 0 empty
+
+Vtable for std::nested_exception
+std::nested_exception::_ZTVSt16nested_exception: 4u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTISt16nested_exception)
+8     (int (*)(...))std::nested_exception::~nested_exception
+12    (int (*)(...))std::nested_exception::~nested_exception
+
+Class std::nested_exception
+   size=8 align=4
+   base size=8 base align=4
+std::nested_exception (0x0x75eb930) 0
+    vptr=((& std::nested_exception::_ZTVSt16nested_exception) + 8u)
+
+Class std::__true_type
+   size=1 align=1
+   base size=0 base align=1
+std::__true_type (0x0x75ebe38) 0 empty
+
+Class std::__false_type
+   size=1 align=1
+   base size=0 base align=1
+std::__false_type (0x0x75ebe70) 0 empty
+
+Class std::__truth_type<true>
+   size=1 align=1
+   base size=0 base align=1
+std::__truth_type<true> (0x0x75ebee0) 0 empty
+
+Class std::__is_void<void>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_void<void> (0x0x7641000) 0 empty
+
+Class std::__is_integer<bool>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_integer<bool> (0x0x7641070) 0 empty
+
+Class std::__is_integer<char>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_integer<char> (0x0x76410a8) 0 empty
+
+Class std::__is_integer<signed char>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_integer<signed char> (0x0x76410e0) 0 empty
+
+Class std::__is_integer<unsigned char>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_integer<unsigned char> (0x0x7641118) 0 empty
+
+Class std::__is_integer<wchar_t>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_integer<wchar_t> (0x0x7641150) 0 empty
+
+Class std::__is_integer<char16_t>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_integer<char16_t> (0x0x7641188) 0 empty
+
+Class std::__is_integer<char32_t>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_integer<char32_t> (0x0x76411c0) 0 empty
+
+Class std::__is_integer<short int>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_integer<short int> (0x0x76411f8) 0 empty
+
+Class std::__is_integer<short unsigned int>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_integer<short unsigned int> (0x0x7641230) 0 empty
+
+Class std::__is_integer<int>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_integer<int> (0x0x7641268) 0 empty
+
+Class std::__is_integer<unsigned int>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_integer<unsigned int> (0x0x76412a0) 0 empty
+
+Class std::__is_integer<long int>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_integer<long int> (0x0x76412d8) 0 empty
+
+Class std::__is_integer<long unsigned int>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_integer<long unsigned int> (0x0x7641310) 0 empty
+
+Class std::__is_integer<long long int>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_integer<long long int> (0x0x7641348) 0 empty
+
+Class std::__is_integer<long long unsigned int>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_integer<long long unsigned int> (0x0x7641380) 0 empty
+
+Class std::__is_floating<float>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_floating<float> (0x0x76413f0) 0 empty
+
+Class std::__is_floating<double>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_floating<double> (0x0x7641428) 0 empty
+
+Class std::__is_floating<long double>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_floating<long double> (0x0x7641460) 0 empty
+
+Class std::__is_char<char>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_char<char> (0x0x76415b0) 0 empty
+
+Class std::__is_char<wchar_t>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_char<wchar_t> (0x0x76415e8) 0 empty
+
+Class std::__is_byte<char>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_byte<char> (0x0x7641658) 0 empty
+
+Class std::__is_byte<signed char>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_byte<signed char> (0x0x7641690) 0 empty
+
+Class std::__is_byte<unsigned char>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_byte<unsigned char> (0x0x76416c8) 0 empty
+
+Class __gnu_cxx::__add_unsigned<char>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__add_unsigned<char> (0x0x7641888) 0 empty
+
+Class __gnu_cxx::__add_unsigned<signed char>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__add_unsigned<signed char> (0x0x76418c0) 0 empty
+
+Class __gnu_cxx::__add_unsigned<short int>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__add_unsigned<short int> (0x0x76418f8) 0 empty
+
+Class __gnu_cxx::__add_unsigned<int>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__add_unsigned<int> (0x0x7641930) 0 empty
+
+Class __gnu_cxx::__add_unsigned<long int>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__add_unsigned<long int> (0x0x7641968) 0 empty
+
+Class __gnu_cxx::__add_unsigned<long long int>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__add_unsigned<long long int> (0x0x76419a0) 0 empty
+
+Class __gnu_cxx::__remove_unsigned<char>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__remove_unsigned<char> (0x0x7641a10) 0 empty
+
+Class __gnu_cxx::__remove_unsigned<unsigned char>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__remove_unsigned<unsigned char> (0x0x7641a48) 0 empty
+
+Class __gnu_cxx::__remove_unsigned<short unsigned int>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__remove_unsigned<short unsigned int> (0x0x7641a80) 0 empty
+
+Class __gnu_cxx::__remove_unsigned<unsigned int>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__remove_unsigned<unsigned int> (0x0x7641b28) 0 empty
+
+Class __gnu_cxx::__remove_unsigned<long unsigned int>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__remove_unsigned<long unsigned int> (0x0x7641b60) 0 empty
+
+Class __gnu_cxx::__remove_unsigned<long long unsigned int>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__remove_unsigned<long long unsigned int> (0x0x7641b98) 0 empty
+
+Class std::__is_integer<long double>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_integer<long double> (0x0x7641d58) 0 empty
+
+Class __gnu_cxx::__promote<long double>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__promote<long double> (0x0x7641d90) 0 empty
+
+Class std::__is_integer<double>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_integer<double> (0x0x7641dc8) 0 empty
+
+Class __gnu_cxx::__promote<double>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__promote<double> (0x0x7641e00) 0 empty
+
+Class std::__is_integer<float>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_integer<float> (0x0x7641e38) 0 empty
+
+Class __gnu_cxx::__promote<float>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__promote<float> (0x0x7641e70) 0 empty
+
+Class std::piecewise_construct_t
+   size=1 align=1
+   base size=0 base align=1
+std::piecewise_construct_t (0x0x766f000) 0 empty
+
+Class std::input_iterator_tag
+   size=1 align=1
+   base size=0 base align=1
+std::input_iterator_tag (0x0x766fa10) 0 empty
+
+Class std::output_iterator_tag
+   size=1 align=1
+   base size=0 base align=1
+std::output_iterator_tag (0x0x766fa48) 0 empty
+
+Class std::forward_iterator_tag
+   size=1 align=1
+   base size=1 base align=1
+std::forward_iterator_tag (0x0x7655cc0) 0 empty
+  std::input_iterator_tag (0x0x766fa80) 0 empty
+
+Class std::bidirectional_iterator_tag
+   size=1 align=1
+   base size=1 base align=1
+std::bidirectional_iterator_tag (0x0x7655d00) 0 empty
+  std::forward_iterator_tag (0x0x7655d40) 0 empty
+    std::input_iterator_tag (0x0x766fab8) 0 empty
+
+Class std::random_access_iterator_tag
+   size=1 align=1
+   base size=1 base align=1
+std::random_access_iterator_tag (0x0x7655d80) 0 empty
+  std::bidirectional_iterator_tag (0x0x7655dc0) 0 empty
+    std::forward_iterator_tag (0x0x7655e00) 0 empty
+      std::input_iterator_tag (0x0x766faf0) 0 empty
+
+Class std::iterator<std::output_iterator_tag, void, void, void, void>
+   size=1 align=1
+   base size=0 base align=1
+std::iterator<std::output_iterator_tag, void, void, void, void> (0x0x76cc888) 0 empty
+
+Class __gnu_cxx::__ops::_Iter_less_iter
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__ops::_Iter_less_iter (0x0x76f9d20) 0 empty
+
+Class __gnu_cxx::__ops::_Iter_less_val
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__ops::_Iter_less_val (0x0x76f9dc8) 0 empty
+
+Class __gnu_cxx::__ops::_Val_less_iter
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__ops::_Val_less_iter (0x0x76f9ea8) 0 empty
+
+Class __gnu_cxx::__ops::_Iter_equal_to_iter
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__ops::_Iter_equal_to_iter (0x0x76f9f88) 0 empty
+
+Class __gnu_cxx::__ops::_Iter_equal_to_val
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__ops::_Iter_equal_to_val (0x0x7737038) 0 empty
+
+Class std::__copy_move<false, false, std::random_access_iterator_tag>
+   size=1 align=1
+   base size=0 base align=1
+std::__copy_move<false, false, std::random_access_iterator_tag> (0x0x7737bd0) 0 empty
+
+Class std::__copy_move<true, false, std::random_access_iterator_tag>
+   size=1 align=1
+   base size=0 base align=1
+std::__copy_move<true, false, std::random_access_iterator_tag> (0x0x7737c78) 0 empty
+
+Class std::__copy_move_backward<false, false, std::random_access_iterator_tag>
+   size=1 align=1
+   base size=0 base align=1
+std::__copy_move_backward<false, false, std::random_access_iterator_tag> (0x0x7737f50) 0 empty
+
+Class std::__copy_move_backward<true, false, std::random_access_iterator_tag>
+   size=1 align=1
+   base size=0 base align=1
+std::__copy_move_backward<true, false, std::random_access_iterator_tag> (0x0x7737fc0) 0 empty
+
+Class std::__equal<true>
+   size=1 align=1
+   base size=0 base align=1
+std::__equal<true> (0x0x7769460) 0 empty
+
+Class std::__lc_rai<std::random_access_iterator_tag, std::random_access_iterator_tag>
+   size=1 align=1
+   base size=0 base align=1
+std::__lc_rai<std::random_access_iterator_tag, std::random_access_iterator_tag> (0x0x77695e8) 0 empty
+
+Class std::__lexicographical_compare<true>
+   size=1 align=1
+   base size=0 base align=1
+std::__lexicographical_compare<true> (0x0x7769738) 0 empty
+
+Class std::char_traits<char>
+   size=1 align=1
+   base size=0 base align=1
+std::char_traits<char> (0x0x77a1230) 0 empty
+
+Class std::char_traits<wchar_t>
+   size=1 align=1
+   base size=0 base align=1
+std::char_traits<wchar_t> (0x0x77a1578) 0 empty
+
+Class std::char_traits<char16_t>
+   size=1 align=1
+   base size=0 base align=1
+std::char_traits<char16_t> (0x0x77a18c0) 0 empty
+
+Class std::char_traits<char32_t>
+   size=1 align=1
+   base size=0 base align=1
+std::char_traits<char32_t> (0x0x77a1cb0) 0 empty
+
+Class lconv
+   size=48 align=4
+   base size=48 base align=4
+lconv (0x0x77d30a8) 0
+
+Class <anonymous struct>
+   size=8 align=4
+   base size=8 base align=4
+<anonymous struct> (0x0x77d31c0) 0
+
+Class <anonymous struct>
+   size=8 align=4
+   base size=8 base align=4
+<anonymous struct> (0x0x77d31f8) 0
+
+Class <anonymous struct>
+   size=16 align=4
+   base size=16 base align=4
+<anonymous struct> (0x0x77d3230) 0
+
+Vtable for std::bad_alloc
+std::bad_alloc::_ZTVSt9bad_alloc: 5u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTISt9bad_alloc)
+8     (int (*)(...))std::bad_alloc::~bad_alloc
+12    (int (*)(...))std::bad_alloc::~bad_alloc
+16    (int (*)(...))std::bad_alloc::what
+
+Class std::bad_alloc
+   size=4 align=4
+   base size=4 base align=4
+std::bad_alloc (0x0x777a500) 0 nearly-empty
+    vptr=((& std::bad_alloc::_ZTVSt9bad_alloc) + 8u)
+  std::exception (0x0x77d3738) 0 nearly-empty
+      primary-for std::bad_alloc (0x0x777a500)
+
+Vtable for std::bad_array_new_length
+std::bad_array_new_length::_ZTVSt20bad_array_new_length: 5u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTISt20bad_array_new_length)
+8     (int (*)(...))std::bad_array_new_length::~bad_array_new_length
+12    (int (*)(...))std::bad_array_new_length::~bad_array_new_length
+16    (int (*)(...))std::bad_array_new_length::what
+
+Class std::bad_array_new_length
+   size=4 align=4
+   base size=4 base align=4
+std::bad_array_new_length (0x0x777a5c0) 0 nearly-empty
+    vptr=((& std::bad_array_new_length::_ZTVSt20bad_array_new_length) + 8u)
+  std::bad_alloc (0x0x777a600) 0 nearly-empty
+      primary-for std::bad_array_new_length (0x0x777a5c0)
+    std::exception (0x0x77d3888) 0 nearly-empty
+        primary-for std::bad_alloc (0x0x777a600)
+
+Class std::nothrow_t
+   size=1 align=1
+   base size=0 base align=1
+std::nothrow_t (0x0x77d3a10) 0 empty
+
+Class std::allocator<void>
+   size=1 align=1
+   base size=0 base align=1
+std::allocator<void> (0x0x77d3e70) 0 empty
+
+Class __gnu_cxx::new_allocator<char>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::new_allocator<char> (0x0x7813188) 0 empty
+
+Class std::allocator<char>
+   size=1 align=1
+   base size=1 base align=1
+std::allocator<char> (0x0x777aa80) 0 empty
+  __gnu_cxx::new_allocator<char> (0x0x78131c0) 0 empty
+
+Class __gnu_cxx::new_allocator<wchar_t>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::new_allocator<wchar_t> (0x0x7813230) 0 empty
+
+Class std::allocator<wchar_t>
+   size=1 align=1
+   base size=1 base align=1
+std::allocator<wchar_t> (0x0x777aac0) 0 empty
+  __gnu_cxx::new_allocator<wchar_t> (0x0x7813268) 0 empty
+
+Vtable for __cxxabiv1::__forced_unwind
+__cxxabiv1::__forced_unwind::_ZTVN10__cxxabiv115__forced_unwindE: 5u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTIN10__cxxabiv115__forced_unwindE)
+8     0u
+12    0u
+16    (int (*)(...))__cxa_pure_virtual
+
+Class __cxxabiv1::__forced_unwind
+   size=4 align=4
+   base size=4 base align=4
+__cxxabiv1::__forced_unwind (0x0x7813578) 0 nearly-empty
+    vptr=((& __cxxabiv1::__forced_unwind::_ZTVN10__cxxabiv115__forced_unwindE) + 8u)
+
+Class std::plus<void>
+   size=1 align=1
+   base size=0 base align=1
+std::plus<void> (0x0x7813b60) 0 empty
+
+Class std::minus<void>
+   size=1 align=1
+   base size=0 base align=1
+std::minus<void> (0x0x7813bd0) 0 empty
+
+Class std::multiplies<void>
+   size=1 align=1
+   base size=0 base align=1
+std::multiplies<void> (0x0x7813c40) 0 empty
+
+Class std::divides<void>
+   size=1 align=1
+   base size=0 base align=1
+std::divides<void> (0x0x7813cb0) 0 empty
+
+Class std::modulus<void>
+   size=1 align=1
+   base size=0 base align=1
+std::modulus<void> (0x0x7813d20) 0 empty
+
+Class std::negate<void>
+   size=1 align=1
+   base size=0 base align=1
+std::negate<void> (0x0x7813d90) 0 empty
+
+Class std::equal_to<void>
+   size=1 align=1
+   base size=0 base align=1
+std::equal_to<void> (0x0x785a0a8) 0 empty
+
+Class std::not_equal_to<void>
+   size=1 align=1
+   base size=0 base align=1
+std::not_equal_to<void> (0x0x785a118) 0 empty
+
+Class std::greater<void>
+   size=1 align=1
+   base size=0 base align=1
+std::greater<void> (0x0x785a188) 0 empty
+
+Class std::less<void>
+   size=1 align=1
+   base size=0 base align=1
+std::less<void> (0x0x785a1f8) 0 empty
+
+Class std::greater_equal<void>
+   size=1 align=1
+   base size=0 base align=1
+std::greater_equal<void> (0x0x785a268) 0 empty
+
+Class std::less_equal<void>
+   size=1 align=1
+   base size=0 base align=1
+std::less_equal<void> (0x0x785a2d8) 0 empty
+
+Class std::logical_and<void>
+   size=1 align=1
+   base size=0 base align=1
+std::logical_and<void> (0x0x785a498) 0 empty
+
+Class std::logical_or<void>
+   size=1 align=1
+   base size=0 base align=1
+std::logical_or<void> (0x0x785a508) 0 empty
+
+Class std::logical_not<void>
+   size=1 align=1
+   base size=0 base align=1
+std::logical_not<void> (0x0x785a578) 0 empty
+
+Class std::bit_and<void>
+   size=1 align=1
+   base size=0 base align=1
+std::bit_and<void> (0x0x785a7a8) 0 empty
+
+Class std::bit_or<void>
+   size=1 align=1
+   base size=0 base align=1
+std::bit_or<void> (0x0x785a818) 0 empty
+
+Class std::bit_xor<void>
+   size=1 align=1
+   base size=0 base align=1
+std::bit_xor<void> (0x0x785a888) 0 empty
+
+Class std::bit_not<void>
+   size=1 align=1
+   base size=0 base align=1
+std::bit_not<void> (0x0x785a8f8) 0 empty
+
+Class std::__allocator_traits_base
+   size=1 align=1
+   base size=0 base align=1
+std::__allocator_traits_base (0x0x7890ea8) 0 empty
+
+Class __gnu_cxx::__conditional_type<true, __gnu_cxx::__numeric_traits_integer<int>, __gnu_cxx::__numeric_traits_floating<int> >
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__conditional_type<true, __gnu_cxx::__numeric_traits_integer<int>, __gnu_cxx::__numeric_traits_floating<int> > (0x0x7963188) 0 empty
+
+Class __gnu_cxx::__numeric_traits_integer<int>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__numeric_traits_integer<int> (0x0x79631c0) 0 empty
+
+Class __gnu_cxx::__numeric_traits<int>
+   size=1 align=1
+   base size=1 base align=1
+__gnu_cxx::__numeric_traits<int> (0x0x788adc0) 0 empty
+  __gnu_cxx::__numeric_traits_integer<int> (0x0x79631f8) 0 empty
+
+Class <anonymous struct>
+   size=8 align=4
+   base size=8 base align=4
+<anonymous struct> (0x0x79bc3b8) 0
+
+Class <anonymous struct>
+   size=8 align=4
+   base size=8 base align=4
+<anonymous struct> (0x0x79bc3f0) 0
+
+Class <anonymous struct>
+   size=16 align=8
+   base size=16 base align=8
+<anonymous struct> (0x0x79bc428) 0
+
+Class std::allocator_traits<std::allocator<char> >
+   size=1 align=1
+   base size=0 base align=1
+std::allocator_traits<std::allocator<char> > (0x0x79bca10) 0 empty
+
+Class __gnu_cxx::__alloc_traits<std::allocator<char> >
+   size=1 align=1
+   base size=1 base align=1
+__gnu_cxx::__alloc_traits<std::allocator<char> > (0x0x796d280) 0 empty
+  std::allocator_traits<std::allocator<char> > (0x0x79bca48) 0 empty
+
+Class __gnu_cxx::__alloc_traits<std::allocator<char> >::rebind<char>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__alloc_traits<std::allocator<char> >::rebind<char> (0x0x79bcb28) 0 empty
+
+Class std::__cxx11::basic_string<char>::_Alloc_hider
+   size=4 align=4
+   base size=4 base align=4
+std::__cxx11::basic_string<char>::_Alloc_hider (0x0x796d3c0) 0
+  std::allocator<char> (0x0x796d400) 0 empty
+    __gnu_cxx::new_allocator<char> (0x0x79bcb98) 0 empty
+
+Class std::__cxx11::basic_string<char>::<anonymous union>
+   size=16 align=4
+   base size=16 base align=4
+std::__cxx11::basic_string<char>::<anonymous union> (0x0x79bcbd0) 0
+
+Class std::__cxx11::basic_string<char>
+   size=24 align=4
+   base size=24 base align=4
+std::__cxx11::basic_string<char> (0x0x79bc9d8) 0
+
+Class std::initializer_list<char>
+   size=8 align=4
+   base size=8 base align=4
+std::initializer_list<char> (0x0x79bce38) 0
+
+Class __gnu_cxx::__conditional_type<false, __gnu_cxx::__numeric_traits_integer<float>, __gnu_cxx::__numeric_traits_floating<float> >
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__conditional_type<false, __gnu_cxx::__numeric_traits_integer<float>, __gnu_cxx::__numeric_traits_floating<float> > (0x0x79bcfc0) 0 empty
+
+Class __gnu_cxx::__numeric_traits_floating<float>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__numeric_traits_floating<float> (0x0x79bca80) 0 empty
+
+Class __gnu_cxx::__numeric_traits<float>
+   size=1 align=1
+   base size=1 base align=1
+__gnu_cxx::__numeric_traits<float> (0x0x796d7c0) 0 empty
+  __gnu_cxx::__numeric_traits_floating<float> (0x0x79bcb60) 0 empty
+
+Class std::__are_same<float, float>
+   size=1 align=1
+   base size=0 base align=1
+std::__are_same<float, float> (0x0x7a76000) 0 empty
+
+Class std::__are_same<float, double>
+   size=1 align=1
+   base size=0 base align=1
+std::__are_same<float, double> (0x0x7a76038) 0 empty
+
+Class __gnu_cxx::__conditional_type<false, __gnu_cxx::__numeric_traits_integer<double>, __gnu_cxx::__numeric_traits_floating<double> >
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__conditional_type<false, __gnu_cxx::__numeric_traits_integer<double>, __gnu_cxx::__numeric_traits_floating<double> > (0x0x7a760a8) 0 empty
+
+Class __gnu_cxx::__numeric_traits_floating<double>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__numeric_traits_floating<double> (0x0x7a760e0) 0 empty
+
+Class __gnu_cxx::__numeric_traits<double>
+   size=1 align=1
+   base size=1 base align=1
+__gnu_cxx::__numeric_traits<double> (0x0x796d980) 0 empty
+  __gnu_cxx::__numeric_traits_floating<double> (0x0x7a76118) 0 empty
+
+Class std::__are_same<double, float>
+   size=1 align=1
+   base size=0 base align=1
+std::__are_same<double, float> (0x0x7a76150) 0 empty
+
+Class std::__are_same<double, double>
+   size=1 align=1
+   base size=0 base align=1
+std::__are_same<double, double> (0x0x7a76188) 0 empty
+
+Class __gnu_cxx::__conditional_type<false, __gnu_cxx::__numeric_traits_integer<long double>, __gnu_cxx::__numeric_traits_floating<long double> >
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__conditional_type<false, __gnu_cxx::__numeric_traits_integer<long double>, __gnu_cxx::__numeric_traits_floating<long double> > (0x0x7a761f8) 0 empty
+
+Class __gnu_cxx::__numeric_traits_floating<long double>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__numeric_traits_floating<long double> (0x0x7a76230) 0 empty
+
+Class __gnu_cxx::__numeric_traits<long double>
+   size=1 align=1
+   base size=1 base align=1
+__gnu_cxx::__numeric_traits<long double> (0x0x796db40) 0 empty
+  __gnu_cxx::__numeric_traits_floating<long double> (0x0x7a762d8) 0 empty
+
+Class std::__are_same<long double, float>
+   size=1 align=1
+   base size=0 base align=1
+std::__are_same<long double, float> (0x0x7a76348) 0 empty
+
+Class std::__are_same<long double, double>
+   size=1 align=1
+   base size=0 base align=1
+std::__are_same<long double, double> (0x0x7a76380) 0 empty
+
+Class std::allocator_traits<std::allocator<wchar_t> >
+   size=1 align=1
+   base size=0 base align=1
+std::allocator_traits<std::allocator<wchar_t> > (0x0x7a76428) 0 empty
+
+Class __gnu_cxx::__alloc_traits<std::allocator<wchar_t> >
+   size=1 align=1
+   base size=1 base align=1
+__gnu_cxx::__alloc_traits<std::allocator<wchar_t> > (0x0x796dd00) 0 empty
+  std::allocator_traits<std::allocator<wchar_t> > (0x0x7a76460) 0 empty
+
+Class __gnu_cxx::__alloc_traits<std::allocator<wchar_t> >::rebind<wchar_t>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__alloc_traits<std::allocator<wchar_t> >::rebind<wchar_t> (0x0x7a76540) 0 empty
+
+Class std::__cxx11::basic_string<wchar_t>::_Alloc_hider
+   size=4 align=4
+   base size=4 base align=4
+std::__cxx11::basic_string<wchar_t>::_Alloc_hider (0x0x796dec0) 0
+  std::allocator<wchar_t> (0x0x796df00) 0 empty
+    __gnu_cxx::new_allocator<wchar_t> (0x0x7a765b0) 0 empty
+
+Class std::__cxx11::basic_string<wchar_t>::<anonymous union>
+   size=16 align=4
+   base size=16 base align=4
+std::__cxx11::basic_string<wchar_t>::<anonymous union> (0x0x7a76658) 0
+
+Class std::__cxx11::basic_string<wchar_t>
+   size=24 align=4
+   base size=24 base align=4
+std::__cxx11::basic_string<wchar_t> (0x0x7a763f0) 0
+
+Class std::__hash_base<unsigned int, bool>
+   size=1 align=1
+   base size=0 base align=1
+std::__hash_base<unsigned int, bool> (0x0x7a76a48) 0 empty
+
+Class std::hash<bool>
+   size=1 align=1
+   base size=1 base align=1
+std::hash<bool> (0x0x7a93280) 0 empty
+  std::__hash_base<unsigned int, bool> (0x0x7a76a80) 0 empty
+
+Class std::__hash_base<unsigned int, char>
+   size=1 align=1
+   base size=0 base align=1
+std::__hash_base<unsigned int, char> (0x0x7a76af0) 0 empty
+
+Class std::hash<char>
+   size=1 align=1
+   base size=1 base align=1
+std::hash<char> (0x0x7a93340) 0 empty
+  std::__hash_base<unsigned int, char> (0x0x7a76b28) 0 empty
+
+Class std::__hash_base<unsigned int, signed char>
+   size=1 align=1
+   base size=0 base align=1
+std::__hash_base<unsigned int, signed char> (0x0x7a76b98) 0 empty
+
+Class std::hash<signed char>
+   size=1 align=1
+   base size=1 base align=1
+std::hash<signed char> (0x0x7a93400) 0 empty
+  std::__hash_base<unsigned int, signed char> (0x0x7a76bd0) 0 empty
+
+Class std::__hash_base<unsigned int, unsigned char>
+   size=1 align=1
+   base size=0 base align=1
+std::__hash_base<unsigned int, unsigned char> (0x0x7a76c40) 0 empty
+
+Class std::hash<unsigned char>
+   size=1 align=1
+   base size=1 base align=1
+std::hash<unsigned char> (0x0x7a934c0) 0 empty
+  std::__hash_base<unsigned int, unsigned char> (0x0x7a76c78) 0 empty
+
+Class std::__hash_base<unsigned int, wchar_t>
+   size=1 align=1
+   base size=0 base align=1
+std::__hash_base<unsigned int, wchar_t> (0x0x7a76ce8) 0 empty
+
+Class std::hash<wchar_t>
+   size=1 align=1
+   base size=1 base align=1
+std::hash<wchar_t> (0x0x7a93580) 0 empty
+  std::__hash_base<unsigned int, wchar_t> (0x0x7a76d20) 0 empty
+
+Class std::__hash_base<unsigned int, char16_t>
+   size=1 align=1
+   base size=0 base align=1
+std::__hash_base<unsigned int, char16_t> (0x0x7a76d90) 0 empty
+
+Class std::hash<char16_t>
+   size=1 align=1
+   base size=1 base align=1
+std::hash<char16_t> (0x0x7a93640) 0 empty
+  std::__hash_base<unsigned int, char16_t> (0x0x7a76dc8) 0 empty
+
+Class std::__hash_base<unsigned int, char32_t>
+   size=1 align=1
+   base size=0 base align=1
+std::__hash_base<unsigned int, char32_t> (0x0x7a76e38) 0 empty
+
+Class std::hash<char32_t>
+   size=1 align=1
+   base size=1 base align=1
+std::hash<char32_t> (0x0x7a93700) 0 empty
+  std::__hash_base<unsigned int, char32_t> (0x0x7a76e70) 0 empty
+
+Class std::__hash_base<unsigned int, short int>
+   size=1 align=1
+   base size=0 base align=1
+std::__hash_base<unsigned int, short int> (0x0x7a76ee0) 0 empty
+
+Class std::hash<short int>
+   size=1 align=1
+   base size=1 base align=1
+std::hash<short int> (0x0x7a937c0) 0 empty
+  std::__hash_base<unsigned int, short int> (0x0x7a76f18) 0 empty
+
+Class std::__hash_base<unsigned int, int>
+   size=1 align=1
+   base size=0 base align=1
+std::__hash_base<unsigned int, int> (0x0x7a76f88) 0 empty
+
+Class std::hash<int>
+   size=1 align=1
+   base size=1 base align=1
+std::hash<int> (0x0x7a93880) 0 empty
+  std::__hash_base<unsigned int, int> (0x0x7a76fc0) 0 empty
+
+Class std::__hash_base<unsigned int, long int>
+   size=1 align=1
+   base size=0 base align=1
+std::__hash_base<unsigned int, long int> (0x0x7a76578) 0 empty
+
+Class std::hash<long int>
+   size=1 align=1
+   base size=1 base align=1
+std::hash<long int> (0x0x7a93940) 0 empty
+  std::__hash_base<unsigned int, long int> (0x0x7aef000) 0 empty
+
+Class std::__hash_base<unsigned int, long long int>
+   size=1 align=1
+   base size=0 base align=1
+std::__hash_base<unsigned int, long long int> (0x0x7aef070) 0 empty
+
+Class std::hash<long long int>
+   size=1 align=1
+   base size=1 base align=1
+std::hash<long long int> (0x0x7a93a00) 0 empty
+  std::__hash_base<unsigned int, long long int> (0x0x7aef0a8) 0 empty
+
+Class std::__hash_base<unsigned int, short unsigned int>
+   size=1 align=1
+   base size=0 base align=1
+std::__hash_base<unsigned int, short unsigned int> (0x0x7aef118) 0 empty
+
+Class std::hash<short unsigned int>
+   size=1 align=1
+   base size=1 base align=1
+std::hash<short unsigned int> (0x0x7a93ac0) 0 empty
+  std::__hash_base<unsigned int, short unsigned int> (0x0x7aef1c0) 0 empty
+
+Class std::__hash_base<unsigned int, unsigned int>
+   size=1 align=1
+   base size=0 base align=1
+std::__hash_base<unsigned int, unsigned int> (0x0x7aef268) 0 empty
+
+Class std::hash<unsigned int>
+   size=1 align=1
+   base size=1 base align=1
+std::hash<unsigned int> (0x0x7a93b80) 0 empty
+  std::__hash_base<unsigned int, unsigned int> (0x0x7aef2a0) 0 empty
+
+Class std::__hash_base<unsigned int, long unsigned int>
+   size=1 align=1
+   base size=0 base align=1
+std::__hash_base<unsigned int, long unsigned int> (0x0x7aef310) 0 empty
+
+Class std::hash<long unsigned int>
+   size=1 align=1
+   base size=1 base align=1
+std::hash<long unsigned int> (0x0x7a93c40) 0 empty
+  std::__hash_base<unsigned int, long unsigned int> (0x0x7aef3b8) 0 empty
+
+Class std::__hash_base<unsigned int, long long unsigned int>
+   size=1 align=1
+   base size=0 base align=1
+std::__hash_base<unsigned int, long long unsigned int> (0x0x7aef460) 0 empty
+
+Class std::hash<long long unsigned int>
+   size=1 align=1
+   base size=1 base align=1
+std::hash<long long unsigned int> (0x0x7a93d00) 0 empty
+  std::__hash_base<unsigned int, long long unsigned int> (0x0x7aef508) 0 empty
+
+Class std::_Hash_impl
+   size=1 align=1
+   base size=0 base align=1
+std::_Hash_impl (0x0x7aef5b0) 0 empty
+
+Class std::_Fnv_hash_impl
+   size=1 align=1
+   base size=0 base align=1
+std::_Fnv_hash_impl (0x0x7aef690) 0 empty
+
+Class std::__hash_base<unsigned int, float>
+   size=1 align=1
+   base size=0 base align=1
+std::__hash_base<unsigned int, float> (0x0x7aef770) 0 empty
+
+Class std::hash<float>
+   size=1 align=1
+   base size=1 base align=1
+std::hash<float> (0x0x7a93e40) 0 empty
+  std::__hash_base<unsigned int, float> (0x0x7aef7a8) 0 empty
+
+Class std::__hash_base<unsigned int, double>
+   size=1 align=1
+   base size=0 base align=1
+std::__hash_base<unsigned int, double> (0x0x7aef818) 0 empty
+
+Class std::hash<double>
+   size=1 align=1
+   base size=1 base align=1
+std::hash<double> (0x0x7a93fc0) 0 empty
+  std::__hash_base<unsigned int, double> (0x0x7aef850) 0 empty
+
+Class std::__hash_base<unsigned int, long double>
+   size=1 align=1
+   base size=0 base align=1
+std::__hash_base<unsigned int, long double> (0x0x7aef8c0) 0 empty
+
+Class std::hash<long double>
+   size=1 align=1
+   base size=1 base align=1
+std::hash<long double> (0x0x7afd140) 0 empty
+  std::__hash_base<unsigned int, long double> (0x0x7aef8f8) 0 empty
+
+Class std::__is_fast_hash<std::hash<long double> >
+   size=1 align=1
+   base size=1 base align=1
+std::__is_fast_hash<std::hash<long double> > (0x0x7afd240) 0 empty
+  std::integral_constant<bool, false> (0x0x7aef968) 0 empty
+
+Class std::__hash_base<unsigned int, std::__cxx11::basic_string<char> >
+   size=1 align=1
+   base size=0 base align=1
+std::__hash_base<unsigned int, std::__cxx11::basic_string<char> > (0x0x7aef9a0) 0 empty
+
+Class std::hash<std::__cxx11::basic_string<char> >
+   size=1 align=1
+   base size=1 base align=1
+std::hash<std::__cxx11::basic_string<char> > (0x0x7afd300) 0 empty
+  std::__hash_base<unsigned int, std::__cxx11::basic_string<char> > (0x0x7aef9d8) 0 empty
+
+Class std::__is_fast_hash<std::hash<std::__cxx11::basic_string<char> > >
+   size=1 align=1
+   base size=1 base align=1
+std::__is_fast_hash<std::hash<std::__cxx11::basic_string<char> > > (0x0x7afd3c0) 0 empty
+  std::integral_constant<bool, false> (0x0x7aefa48) 0 empty
+
+Class std::__hash_base<unsigned int, std::__cxx11::basic_string<wchar_t> >
+   size=1 align=1
+   base size=0 base align=1
+std::__hash_base<unsigned int, std::__cxx11::basic_string<wchar_t> > (0x0x7aefa80) 0 empty
+
+Class std::hash<std::__cxx11::basic_string<wchar_t> >
+   size=1 align=1
+   base size=1 base align=1
+std::hash<std::__cxx11::basic_string<wchar_t> > (0x0x7afd440) 0 empty
+  std::__hash_base<unsigned int, std::__cxx11::basic_string<wchar_t> > (0x0x7aefab8) 0 empty
+
+Class std::__is_fast_hash<std::hash<std::__cxx11::basic_string<wchar_t> > >
+   size=1 align=1
+   base size=1 base align=1
+std::__is_fast_hash<std::hash<std::__cxx11::basic_string<wchar_t> > > (0x0x7afd500) 0 empty
+  std::integral_constant<bool, false> (0x0x7aefb28) 0 empty
+
+Class std::__hash_base<unsigned int, std::__cxx11::basic_string<char16_t> >
+   size=1 align=1
+   base size=0 base align=1
+std::__hash_base<unsigned int, std::__cxx11::basic_string<char16_t> > (0x0x7aefb60) 0 empty
+
+Class std::hash<std::__cxx11::basic_string<char16_t> >
+   size=1 align=1
+   base size=1 base align=1
+std::hash<std::__cxx11::basic_string<char16_t> > (0x0x7afd580) 0 empty
+  std::__hash_base<unsigned int, std::__cxx11::basic_string<char16_t> > (0x0x7aefb98) 0 empty
+
+Class std::allocator_traits<std::allocator<char16_t> >
+   size=1 align=1
+   base size=0 base align=1
+std::allocator_traits<std::allocator<char16_t> > (0x0x7aefc78) 0 empty
+
+Class __gnu_cxx::__alloc_traits<std::allocator<char16_t> >
+   size=1 align=1
+   base size=1 base align=1
+__gnu_cxx::__alloc_traits<std::allocator<char16_t> > (0x0x7afd6c0) 0 empty
+  std::allocator_traits<std::allocator<char16_t> > (0x0x7aefd20) 0 empty
+
+Class __gnu_cxx::__alloc_traits<std::allocator<char16_t> >::rebind<char16_t>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__alloc_traits<std::allocator<char16_t> >::rebind<char16_t> (0x0x7aefe38) 0 empty
+
+Class __gnu_cxx::new_allocator<char16_t>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::new_allocator<char16_t> (0x0x7aefea8) 0 empty
+
+Class std::allocator<char16_t>
+   size=1 align=1
+   base size=1 base align=1
+std::allocator<char16_t> (0x0x7afd8c0) 0 empty
+  __gnu_cxx::new_allocator<char16_t> (0x0x7aefee0) 0 empty
+
+Class std::__cxx11::basic_string<char16_t>::_Alloc_hider
+   size=4 align=4
+   base size=4 base align=4
+std::__cxx11::basic_string<char16_t>::_Alloc_hider (0x0x7afd940) 0
+  std::allocator<char16_t> (0x0x7afd980) 0 empty
+    __gnu_cxx::new_allocator<char16_t> (0x0x7aeff50) 0 empty
+
+Class std::__cxx11::basic_string<char16_t>::<anonymous union>
+   size=16 align=4
+   base size=16 base align=4
+std::__cxx11::basic_string<char16_t>::<anonymous union> (0x0x7aefd58) 0
+
+Class std::__cxx11::basic_string<char16_t>
+   size=24 align=4
+   base size=24 base align=4
+std::__cxx11::basic_string<char16_t> (0x0x7aefc40) 0
+
+Class std::__is_fast_hash<std::hash<std::__cxx11::basic_string<char16_t> > >
+   size=1 align=1
+   base size=1 base align=1
+std::__is_fast_hash<std::hash<std::__cxx11::basic_string<char16_t> > > (0x0x7afdac0) 0 empty
+  std::integral_constant<bool, false> (0x0x7b28070) 0 empty
+
+Class std::__hash_base<unsigned int, std::__cxx11::basic_string<char32_t> >
+   size=1 align=1
+   base size=0 base align=1
+std::__hash_base<unsigned int, std::__cxx11::basic_string<char32_t> > (0x0x7b280a8) 0 empty
+
+Class std::hash<std::__cxx11::basic_string<char32_t> >
+   size=1 align=1
+   base size=1 base align=1
+std::hash<std::__cxx11::basic_string<char32_t> > (0x0x7afdb40) 0 empty
+  std::__hash_base<unsigned int, std::__cxx11::basic_string<char32_t> > (0x0x7b280e0) 0 empty
+
+Class std::allocator_traits<std::allocator<char32_t> >
+   size=1 align=1
+   base size=0 base align=1
+std::allocator_traits<std::allocator<char32_t> > (0x0x7b281c0) 0 empty
+
+Class __gnu_cxx::__alloc_traits<std::allocator<char32_t> >
+   size=1 align=1
+   base size=1 base align=1
+__gnu_cxx::__alloc_traits<std::allocator<char32_t> > (0x0x7afdc80) 0 empty
+  std::allocator_traits<std::allocator<char32_t> > (0x0x7b28268) 0 empty
+
+Class __gnu_cxx::__alloc_traits<std::allocator<char32_t> >::rebind<char32_t>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__alloc_traits<std::allocator<char32_t> >::rebind<char32_t> (0x0x7b28380) 0 empty
+
+Class __gnu_cxx::new_allocator<char32_t>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::new_allocator<char32_t> (0x0x7b283f0) 0 empty
+
+Class std::allocator<char32_t>
+   size=1 align=1
+   base size=1 base align=1
+std::allocator<char32_t> (0x0x7afde80) 0 empty
+  __gnu_cxx::new_allocator<char32_t> (0x0x7b28428) 0 empty
+
+Class std::__cxx11::basic_string<char32_t>::_Alloc_hider
+   size=4 align=4
+   base size=4 base align=4
+std::__cxx11::basic_string<char32_t>::_Alloc_hider (0x0x7afdf00) 0
+  std::allocator<char32_t> (0x0x7afdf40) 0 empty
+    __gnu_cxx::new_allocator<char32_t> (0x0x7b28498) 0 empty
+
+Class std::__cxx11::basic_string<char32_t>::<anonymous union>
+   size=16 align=4
+   base size=16 base align=4
+std::__cxx11::basic_string<char32_t>::<anonymous union> (0x0x7b28540) 0
+
+Class std::__cxx11::basic_string<char32_t>
+   size=24 align=4
+   base size=24 base align=4
+std::__cxx11::basic_string<char32_t> (0x0x7b28188) 0
+
+Class std::__is_fast_hash<std::hash<std::__cxx11::basic_string<char32_t> > >
+   size=1 align=1
+   base size=1 base align=1
+std::__is_fast_hash<std::hash<std::__cxx11::basic_string<char32_t> > > (0x0x7b87080) 0 empty
+  std::integral_constant<bool, false> (0x0x7b28620) 0 empty
+
+Class std::initializer_list<wchar_t>
+   size=8 align=4
+   base size=8 base align=4
+std::initializer_list<wchar_t> (0x0x7b28690) 0
+
+Class std::initializer_list<char16_t>
+   size=8 align=4
+   base size=8 base align=4
+std::initializer_list<char16_t> (0x0x7b28700) 0
+
+Class std::initializer_list<char32_t>
+   size=8 align=4
+   base size=8 base align=4
+std::initializer_list<char32_t> (0x0x7b28770) 0
+
+Class std::locale
+   size=4 align=4
+   base size=4 base align=4
+std::locale (0x0x7bed968) 0
+
+Vtable for std::locale::facet
+std::locale::facet::_ZTVNSt6locale5facetE: 4u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTINSt6locale5facetE)
+8     (int (*)(...))std::locale::facet::~facet
+12    (int (*)(...))std::locale::facet::~facet
+
+Class std::locale::facet
+   size=8 align=4
+   base size=8 base align=4
+std::locale::facet (0x0x7bedc08) 0
+    vptr=((& std::locale::facet::_ZTVNSt6locale5facetE) + 8u)
+
+Class std::locale::id
+   size=4 align=4
+   base size=4 base align=4
+std::locale::id (0x0x7bede00) 0
+
+Class std::locale::_Impl
+   size=20 align=4
+   base size=20 base align=4
+std::locale::_Impl (0x0x7bedf50) 0
+
+Vtable for std::__cxx11::collate<char>
+std::__cxx11::collate<char>::_ZTVNSt7__cxx117collateIcEE: 7u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTINSt7__cxx117collateIcEE)
+8     (int (*)(...))std::__cxx11::collate<_CharT>::~collate<char>
+12    (int (*)(...))std::__cxx11::collate<_CharT>::~collate<char>
+16    (int (*)(...))std::__cxx11::collate<_CharT>::do_compare<char>
+20    (int (*)(...))std::__cxx11::collate<_CharT>::do_transform<char>
+24    (int (*)(...))std::__cxx11::collate<_CharT>::do_hash<char>
+
+Class std::__cxx11::collate<char>
+   size=12 align=4
+   base size=12 base align=4
+std::__cxx11::collate<char> (0x0x7c3c040) 0
+    vptr=((& std::__cxx11::collate<char>::_ZTVNSt7__cxx117collateIcEE) + 8u)
+  std::locale::facet (0x0x7c34348) 0
+      primary-for std::__cxx11::collate<char> (0x0x7c3c040)
+
+Vtable for std::__cxx11::collate<wchar_t>
+std::__cxx11::collate<wchar_t>::_ZTVNSt7__cxx117collateIwEE: 7u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTINSt7__cxx117collateIwEE)
+8     (int (*)(...))std::__cxx11::collate<_CharT>::~collate<wchar_t>
+12    (int (*)(...))std::__cxx11::collate<_CharT>::~collate<wchar_t>
+16    (int (*)(...))std::__cxx11::collate<_CharT>::do_compare<wchar_t>
+20    (int (*)(...))std::__cxx11::collate<_CharT>::do_transform<wchar_t>
+24    (int (*)(...))std::__cxx11::collate<_CharT>::do_hash<wchar_t>
+
+Class std::__cxx11::collate<wchar_t>
+   size=12 align=4
+   base size=12 base align=4
+std::__cxx11::collate<wchar_t> (0x0x7c3c280) 0
+    vptr=((& std::__cxx11::collate<wchar_t>::_ZTVNSt7__cxx117collateIwEE) + 8u)
+  std::locale::facet (0x0x7c34380) 0
+      primary-for std::__cxx11::collate<wchar_t> (0x0x7c3c280)
+
+Class __gnu_cxx::__conditional_type<true, __gnu_cxx::__numeric_traits_integer<long unsigned int>, __gnu_cxx::__numeric_traits_floating<long unsigned int> >
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__conditional_type<true, __gnu_cxx::__numeric_traits_integer<long unsigned int>, __gnu_cxx::__numeric_traits_floating<long unsigned int> > (0x0x7c347e0) 0 empty
+
+Class __gnu_cxx::__numeric_traits_integer<long unsigned int>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__numeric_traits_integer<long unsigned int> (0x0x7c34818) 0 empty
+
+Class __gnu_cxx::__numeric_traits<long unsigned int>
+   size=1 align=1
+   base size=1 base align=1
+__gnu_cxx::__numeric_traits<long unsigned int> (0x0x7c3c800) 0 empty
+  __gnu_cxx::__numeric_traits_integer<long unsigned int> (0x0x7c348c0) 0 empty
+
+Vtable for std::__cxx11::collate_byname<char>
+std::__cxx11::collate_byname<char>::_ZTVNSt7__cxx1114collate_bynameIcEE: 7u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTINSt7__cxx1114collate_bynameIcEE)
+8     (int (*)(...))std::__cxx11::collate_byname<_CharT>::~collate_byname<char>
+12    (int (*)(...))std::__cxx11::collate_byname<_CharT>::~collate_byname<char>
+16    (int (*)(...))std::__cxx11::collate<_CharT>::do_compare<char>
+20    (int (*)(...))std::__cxx11::collate<_CharT>::do_transform<char>
+24    (int (*)(...))std::__cxx11::collate<_CharT>::do_hash<char>
+
+Class std::__cxx11::collate_byname<char>
+   size=12 align=4
+   base size=12 base align=4
+std::__cxx11::collate_byname<char> (0x0x7c3c840) 0
+    vptr=((& std::__cxx11::collate_byname<char>::_ZTVNSt7__cxx1114collate_bynameIcEE) + 8u)
+  std::__cxx11::collate<char> (0x0x7c3c880) 0
+      primary-for std::__cxx11::collate_byname<char> (0x0x7c3c840)
+    std::locale::facet (0x0x7c349a0) 0
+        primary-for std::__cxx11::collate<char> (0x0x7c3c880)
+
+Vtable for std::__cxx11::collate_byname<wchar_t>
+std::__cxx11::collate_byname<wchar_t>::_ZTVNSt7__cxx1114collate_bynameIwEE: 7u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTINSt7__cxx1114collate_bynameIwEE)
+8     (int (*)(...))std::__cxx11::collate_byname<_CharT>::~collate_byname<wchar_t>
+12    (int (*)(...))std::__cxx11::collate_byname<_CharT>::~collate_byname<wchar_t>
+16    (int (*)(...))std::__cxx11::collate<_CharT>::do_compare<wchar_t>
+20    (int (*)(...))std::__cxx11::collate<_CharT>::do_transform<wchar_t>
+24    (int (*)(...))std::__cxx11::collate<_CharT>::do_hash<wchar_t>
+
+Class std::__cxx11::collate_byname<wchar_t>
+   size=12 align=4
+   base size=12 base align=4
+std::__cxx11::collate_byname<wchar_t> (0x0x7c3ca00) 0
+    vptr=((& std::__cxx11::collate_byname<wchar_t>::_ZTVNSt7__cxx1114collate_bynameIwEE) + 8u)
+  std::__cxx11::collate<wchar_t> (0x0x7c3ca40) 0
+      primary-for std::__cxx11::collate_byname<wchar_t> (0x0x7c3ca00)
+    std::locale::facet (0x0x7c34a10) 0
+        primary-for std::__cxx11::collate<wchar_t> (0x0x7c3ca40)
+
+Class std::__cow_string::<anonymous union>
+   size=4 align=4
+   base size=4 base align=4
+std::__cow_string::<anonymous union> (0x0x7c34ab8) 0
+
+Class std::__cow_string
+   size=4 align=4
+   base size=4 base align=4
+std::__cow_string (0x0x7c34a80) 0
+
+Vtable for std::logic_error
+std::logic_error::_ZTVSt11logic_error: 5u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTISt11logic_error)
+8     (int (*)(...))std::logic_error::~logic_error
+12    (int (*)(...))std::logic_error::~logic_error
+16    (int (*)(...))std::logic_error::what
+
+Class std::logic_error
+   size=8 align=4
+   base size=8 base align=4
+std::logic_error (0x0x7c3cb80) 0
+    vptr=((& std::logic_error::_ZTVSt11logic_error) + 8u)
+  std::exception (0x0x7c34af0) 0 nearly-empty
+      primary-for std::logic_error (0x0x7c3cb80)
+
+Vtable for std::domain_error
+std::domain_error::_ZTVSt12domain_error: 5u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTISt12domain_error)
+8     (int (*)(...))std::domain_error::~domain_error
+12    (int (*)(...))std::domain_error::~domain_error
+16    (int (*)(...))std::logic_error::what
+
+Class std::domain_error
+   size=8 align=4
+   base size=8 base align=4
+std::domain_error (0x0x7c3cc80) 0
+    vptr=((& std::domain_error::_ZTVSt12domain_error) + 8u)
+  std::logic_error (0x0x7c3ccc0) 0
+      primary-for std::domain_error (0x0x7c3cc80)
+    std::exception (0x0x7c34b60) 0 nearly-empty
+        primary-for std::logic_error (0x0x7c3ccc0)
+
+Vtable for std::invalid_argument
+std::invalid_argument::_ZTVSt16invalid_argument: 5u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTISt16invalid_argument)
+8     (int (*)(...))std::invalid_argument::~invalid_argument
+12    (int (*)(...))std::invalid_argument::~invalid_argument
+16    (int (*)(...))std::logic_error::what
+
+Class std::invalid_argument
+   size=8 align=4
+   base size=8 base align=4
+std::invalid_argument (0x0x7c3cdc0) 0
+    vptr=((& std::invalid_argument::_ZTVSt16invalid_argument) + 8u)
+  std::logic_error (0x0x7c3ce00) 0
+      primary-for std::invalid_argument (0x0x7c3cdc0)
+    std::exception (0x0x7c34bd0) 0 nearly-empty
+        primary-for std::logic_error (0x0x7c3ce00)
+
+Vtable for std::length_error
+std::length_error::_ZTVSt12length_error: 5u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTISt12length_error)
+8     (int (*)(...))std::length_error::~length_error
+12    (int (*)(...))std::length_error::~length_error
+16    (int (*)(...))std::logic_error::what
+
+Class std::length_error
+   size=8 align=4
+   base size=8 base align=4
+std::length_error (0x0x7c3cf40) 0
+    vptr=((& std::length_error::_ZTVSt12length_error) + 8u)
+  std::logic_error (0x0x7c3cf80) 0
+      primary-for std::length_error (0x0x7c3cf40)
+    std::exception (0x0x7c34c78) 0 nearly-empty
+        primary-for std::logic_error (0x0x7c3cf80)
+
+Vtable for std::out_of_range
+std::out_of_range::_ZTVSt12out_of_range: 5u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTISt12out_of_range)
+8     (int (*)(...))std::out_of_range::~out_of_range
+12    (int (*)(...))std::out_of_range::~out_of_range
+16    (int (*)(...))std::logic_error::what
+
+Class std::out_of_range
+   size=8 align=4
+   base size=8 base align=4
+std::out_of_range (0x0x7c79080) 0
+    vptr=((& std::out_of_range::_ZTVSt12out_of_range) + 8u)
+  std::logic_error (0x0x7c790c0) 0
+      primary-for std::out_of_range (0x0x7c79080)
+    std::exception (0x0x7c34ce8) 0 nearly-empty
+        primary-for std::logic_error (0x0x7c790c0)
+
+Vtable for std::runtime_error
+std::runtime_error::_ZTVSt13runtime_error: 5u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTISt13runtime_error)
+8     (int (*)(...))std::runtime_error::~runtime_error
+12    (int (*)(...))std::runtime_error::~runtime_error
+16    (int (*)(...))std::runtime_error::what
+
+Class std::runtime_error
+   size=8 align=4
+   base size=8 base align=4
+std::runtime_error (0x0x7c791c0) 0
+    vptr=((& std::runtime_error::_ZTVSt13runtime_error) + 8u)
+  std::exception (0x0x7c34d58) 0 nearly-empty
+      primary-for std::runtime_error (0x0x7c791c0)
+
+Vtable for std::range_error
+std::range_error::_ZTVSt11range_error: 5u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTISt11range_error)
+8     (int (*)(...))std::range_error::~range_error
+12    (int (*)(...))std::range_error::~range_error
+16    (int (*)(...))std::runtime_error::what
+
+Class std::range_error
+   size=8 align=4
+   base size=8 base align=4
+std::range_error (0x0x7c792c0) 0
+    vptr=((& std::range_error::_ZTVSt11range_error) + 8u)
+  std::runtime_error (0x0x7c79300) 0
+      primary-for std::range_error (0x0x7c792c0)
+    std::exception (0x0x7c34e38) 0 nearly-empty
+        primary-for std::runtime_error (0x0x7c79300)
+
+Vtable for std::overflow_error
+std::overflow_error::_ZTVSt14overflow_error: 5u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTISt14overflow_error)
+8     (int (*)(...))std::overflow_error::~overflow_error
+12    (int (*)(...))std::overflow_error::~overflow_error
+16    (int (*)(...))std::runtime_error::what
+
+Class std::overflow_error
+   size=8 align=4
+   base size=8 base align=4
+std::overflow_error (0x0x7c79400) 0
+    vptr=((& std::overflow_error::_ZTVSt14overflow_error) + 8u)
+  std::runtime_error (0x0x7c79440) 0
+      primary-for std::overflow_error (0x0x7c79400)
+    std::exception (0x0x7c34ea8) 0 nearly-empty
+        primary-for std::runtime_error (0x0x7c79440)
+
+Vtable for std::underflow_error
+std::underflow_error::_ZTVSt15underflow_error: 5u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTISt15underflow_error)
+8     (int (*)(...))std::underflow_error::~underflow_error
+12    (int (*)(...))std::underflow_error::~underflow_error
+16    (int (*)(...))std::runtime_error::what
+
+Class std::underflow_error
+   size=8 align=4
+   base size=8 base align=4
+std::underflow_error (0x0x7c79540) 0
+    vptr=((& std::underflow_error::_ZTVSt15underflow_error) + 8u)
+  std::runtime_error (0x0x7c79580) 0
+      primary-for std::underflow_error (0x0x7c79540)
+    std::exception (0x0x7c34f88) 0 nearly-empty
+        primary-for std::runtime_error (0x0x7c79580)
+
+Class std::is_error_condition_enum<std::errc>
+   size=1 align=1
+   base size=1 base align=1
+std::is_error_condition_enum<std::errc> (0x0x7c79800) 0 empty
+  std::integral_constant<bool, true> (0x0x7c88038) 0 empty
+
+Vtable for std::_V2::error_category
+std::_V2::error_category::_ZTVNSt3_V214error_categoryE: 10u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTINSt3_V214error_categoryE)
+8     0u
+12    0u
+16    (int (*)(...))__cxa_pure_virtual
+20    (int (*)(...))std::_V2::error_category::_M_message
+24    (int (*)(...))__cxa_pure_virtual
+28    (int (*)(...))std::_V2::error_category::default_error_condition
+32    (int (*)(...))std::_V2::error_category::equivalent
+36    (int (*)(...))std::_V2::error_category::equivalent
+
+Class std::_V2::error_category
+   size=4 align=4
+   base size=4 base align=4
+std::_V2::error_category (0x0x7c88070) 0 nearly-empty
+    vptr=((& std::_V2::error_category::_ZTVNSt3_V214error_categoryE) + 8u)
+
+Class std::binary_function<const std::_V2::error_category*, const std::_V2::error_category*, bool>
+   size=1 align=1
+   base size=0 base align=1
+std::binary_function<const std::_V2::error_category*, const std::_V2::error_category*, bool> (0x0x7c88188) 0 empty
+
+Class std::less<const std::_V2::error_category*>
+   size=1 align=1
+   base size=1 base align=1
+std::less<const std::_V2::error_category*> (0x0x7c79a40) 0 empty
+  std::binary_function<const std::_V2::error_category*, const std::_V2::error_category*, bool> (0x0x7c881c0) 0 empty
+
+Class std::error_code
+   size=8 align=4
+   base size=8 base align=4
+std::error_code (0x0x7c882d8) 0
+
+Class std::is_error_code_enum<std::_V2::error_category>
+   size=1 align=1
+   base size=1 base align=1
+std::is_error_code_enum<std::_V2::error_category> (0x0x7c79e80) 0 empty
+  std::integral_constant<bool, false> (0x0x7c88738) 0 empty
+
+Class std::enable_if<false, void>
+   size=1 align=1
+   base size=0 base align=1
+std::enable_if<false, void> (0x0x7c887e0) 0 empty
+
+Class std::error_condition
+   size=8 align=4
+   base size=8 base align=4
+std::error_condition (0x0x7c88888) 0
+
+Class std::is_error_condition_enum<std::_V2::error_category>
+   size=1 align=1
+   base size=1 base align=1
+std::is_error_condition_enum<std::_V2::error_category> (0x0x7ca7040) 0 empty
+  std::integral_constant<bool, false> (0x0x7c88ce8) 0 empty
+
+Class std::is_error_code_enum<int>
+   size=1 align=1
+   base size=1 base align=1
+std::is_error_code_enum<int> (0x0x7ca7080) 0 empty
+  std::integral_constant<bool, false> (0x0x7c88e00) 0 empty
+
+Class std::is_error_condition_enum<std::error_code>
+   size=1 align=1
+   base size=1 base align=1
+std::is_error_condition_enum<std::error_code> (0x0x7ca70c0) 0 empty
+  std::integral_constant<bool, false> (0x0x7c88ee0) 0 empty
+
+Class std::is_error_code_enum<std::error_condition>
+   size=1 align=1
+   base size=1 base align=1
+std::is_error_code_enum<std::error_condition> (0x0x7ca7140) 0 empty
+  std::integral_constant<bool, false> (0x0x7c88f50) 0 empty
+
+Vtable for std::system_error
+std::system_error::_ZTVSt12system_error: 5u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTISt12system_error)
+8     (int (*)(...))std::system_error::~system_error
+12    (int (*)(...))std::system_error::~system_error
+16    (int (*)(...))std::runtime_error::what
+
+Class std::system_error
+   size=16 align=4
+   base size=16 base align=4
+std::system_error (0x0x7ca71c0) 0
+    vptr=((& std::system_error::_ZTVSt12system_error) + 8u)
+  std::runtime_error (0x0x7ca7200) 0
+      primary-for std::system_error (0x0x7ca71c0)
+    std::exception (0x0x7cba038) 0 nearly-empty
+        primary-for std::runtime_error (0x0x7ca7200)
+
+Class std::__hash_base<unsigned int, std::error_code>
+   size=1 align=1
+   base size=0 base align=1
+std::__hash_base<unsigned int, std::error_code> (0x0x7cbac78) 0 empty
+
+Class std::hash<std::error_code>
+   size=1 align=1
+   base size=1 base align=1
+std::hash<std::error_code> (0x0x7ca7500) 0 empty
+  std::__hash_base<unsigned int, std::error_code> (0x0x7cbacb0) 0 empty
+
+Class std::is_error_code_enum<std::io_errc>
+   size=1 align=1
+   base size=1 base align=1
+std::is_error_code_enum<std::io_errc> (0x0x7ca7740) 0 empty
+  std::integral_constant<bool, true> (0x0x7cde1c0) 0 empty
+
+Vtable for std::ios_base::failure
+std::ios_base::failure::_ZTVNSt8ios_base7failureB5cxx11E: 5u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTINSt8ios_base7failureB5cxx11E)
+8     (int (*)(...))std::ios_base::failure::~failure
+12    (int (*)(...))std::ios_base::failure::~failure
+16    (int (*)(...))std::ios_base::failure::what
+
+Class std::ios_base::failure
+   size=16 align=4
+   base size=16 base align=4
+std::ios_base::failure (0x0x7ca7780) 0
+    vptr=((& std::ios_base::failure::_ZTVNSt8ios_base7failureB5cxx11E) + 8u)
+  std::system_error (0x0x7ca77c0) 0
+      primary-for std::ios_base::failure (0x0x7ca7780)
+    std::runtime_error (0x0x7ca7800) 0
+        primary-for std::system_error (0x0x7ca77c0)
+      std::exception (0x0x7cde2a0) 0 nearly-empty
+          primary-for std::runtime_error (0x0x7ca7800)
+
+Class std::ios_base::_Callback_list
+   size=16 align=4
+   base size=16 base align=4
+std::ios_base::_Callback_list (0x0x7cde310) 0
+
+Class std::ios_base::_Words
+   size=8 align=4
+   base size=8 base align=4
+std::ios_base::_Words (0x0x7cde348) 0
+
+Class std::ios_base::Init
+   size=1 align=1
+   base size=0 base align=1
+std::ios_base::Init (0x0x7cde380) 0 empty
+
+Vtable for std::ios_base
+std::ios_base::_ZTVSt8ios_base: 4u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTISt8ios_base)
+8     (int (*)(...))std::ios_base::~ios_base
+12    (int (*)(...))std::ios_base::~ios_base
+
+Class std::ios_base
+   size=112 align=4
+   base size=112 base align=4
+std::ios_base (0x0x7cde268) 0
+    vptr=((& std::ios_base::_ZTVSt8ios_base) + 8u)
+
+Class std::enable_if<true, void>
+   size=1 align=1
+   base size=0 base align=1
+std::enable_if<true, void> (0x0x7cde3b8) 0 empty
+
+Vtable for std::basic_streambuf<char>
+std::basic_streambuf<char>::_ZTVSt15basic_streambufIcSt11char_traitsIcEE: 16u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTISt15basic_streambufIcSt11char_traitsIcEE)
+8     (int (*)(...))std::basic_streambuf<_CharT, _Traits>::~basic_streambuf<char, std::char_traits<char> >
+12    (int (*)(...))std::basic_streambuf<_CharT, _Traits>::~basic_streambuf<char, std::char_traits<char> >
+16    (int (*)(...))std::basic_streambuf<_CharT, _Traits>::imbue<char, std::char_traits<char> >
+20    (int (*)(...))std::basic_streambuf<_CharT, _Traits>::setbuf<char, std::char_traits<char> >
+24    (int (*)(...))std::basic_streambuf<_CharT, _Traits>::seekoff<char, std::char_traits<char> >
+28    (int (*)(...))std::basic_streambuf<_CharT, _Traits>::seekpos<char, std::char_traits<char> >
+32    (int (*)(...))std::basic_streambuf<_CharT, _Traits>::sync<char, std::char_traits<char> >
+36    (int (*)(...))std::basic_streambuf<_CharT, _Traits>::showmanyc<char, std::char_traits<char> >
+40    (int (*)(...))std::basic_streambuf<_CharT, _Traits>::xsgetn<char, std::char_traits<char> >
+44    (int (*)(...))std::basic_streambuf<_CharT, _Traits>::underflow<char, std::char_traits<char> >
+48    (int (*)(...))std::basic_streambuf<_CharT, _Traits>::uflow<char, std::char_traits<char> >
+52    (int (*)(...))std::basic_streambuf<_CharT, _Traits>::pbackfail<char, std::char_traits<char> >
+56    (int (*)(...))std::basic_streambuf<_CharT, _Traits>::xsputn<char, std::char_traits<char> >
+60    (int (*)(...))std::basic_streambuf<_CharT, _Traits>::overflow<char, std::char_traits<char> >
+
+Class std::basic_streambuf<char>
+   size=32 align=4
+   base size=32 base align=4
+std::basic_streambuf<char> (0x0x7d23c08) 0
+    vptr=((& std::basic_streambuf<char>::_ZTVSt15basic_streambufIcSt11char_traitsIcEE) + 8u)
+
+Vtable for std::basic_streambuf<wchar_t>
+std::basic_streambuf<wchar_t>::_ZTVSt15basic_streambufIwSt11char_traitsIwEE: 16u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTISt15basic_streambufIwSt11char_traitsIwEE)
+8     (int (*)(...))std::basic_streambuf<_CharT, _Traits>::~basic_streambuf<wchar_t, std::char_traits<wchar_t> >
+12    (int (*)(...))std::basic_streambuf<_CharT, _Traits>::~basic_streambuf<wchar_t, std::char_traits<wchar_t> >
+16    (int (*)(...))std::basic_streambuf<_CharT, _Traits>::imbue<wchar_t, std::char_traits<wchar_t> >
+20    (int (*)(...))std::basic_streambuf<_CharT, _Traits>::setbuf<wchar_t, std::char_traits<wchar_t> >
+24    (int (*)(...))std::basic_streambuf<_CharT, _Traits>::seekoff<wchar_t, std::char_traits<wchar_t> >
+28    (int (*)(...))std::basic_streambuf<_CharT, _Traits>::seekpos<wchar_t, std::char_traits<wchar_t> >
+32    (int (*)(...))std::basic_streambuf<_CharT, _Traits>::sync<wchar_t, std::char_traits<wchar_t> >
+36    (int (*)(...))std::basic_streambuf<_CharT, _Traits>::showmanyc<wchar_t, std::char_traits<wchar_t> >
+40    (int (*)(...))std::basic_streambuf<_CharT, _Traits>::xsgetn<wchar_t, std::char_traits<wchar_t> >
+44    (int (*)(...))std::basic_streambuf<_CharT, _Traits>::underflow<wchar_t, std::char_traits<wchar_t> >
+48    (int (*)(...))std::basic_streambuf<_CharT, _Traits>::uflow<wchar_t, std::char_traits<wchar_t> >
+52    (int (*)(...))std::basic_streambuf<_CharT, _Traits>::pbackfail<wchar_t, std::char_traits<wchar_t> >
+56    (int (*)(...))std::basic_streambuf<_CharT, _Traits>::xsputn<wchar_t, std::char_traits<wchar_t> >
+60    (int (*)(...))std::basic_streambuf<_CharT, _Traits>::overflow<wchar_t, std::char_traits<wchar_t> >
+
+Class std::basic_streambuf<wchar_t>
+   size=32 align=4
+   base size=32 base align=4
+std::basic_streambuf<wchar_t> (0x0x7d23c78) 0
+    vptr=((& std::basic_streambuf<wchar_t>::_ZTVSt15basic_streambufIwSt11char_traitsIwEE) + 8u)
+
+Class std::ctype_base
+   size=1 align=1
+   base size=0 base align=1
+std::ctype_base (0x0x7d23ce8) 0 empty
+
+Vtable for std::ctype<char>
+std::ctype<char>::_ZTVSt5ctypeIcE: 12u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTISt5ctypeIcE)
+8     (int (*)(...))std::ctype<char>::~ctype
+12    (int (*)(...))std::ctype<char>::~ctype
+16    (int (*)(...))std::ctype<char>::do_toupper
+20    (int (*)(...))std::ctype<char>::do_toupper
+24    (int (*)(...))std::ctype<char>::do_tolower
+28    (int (*)(...))std::ctype<char>::do_tolower
+32    (int (*)(...))std::ctype<char>::do_widen
+36    (int (*)(...))std::ctype<char>::do_widen
+40    (int (*)(...))std::ctype<char>::do_narrow
+44    (int (*)(...))std::ctype<char>::do_narrow
+
+Class std::ctype<char>
+   size=544 align=4
+   base size=542 base align=4
+std::ctype<char> (0x0x7d13640) 0
+    vptr=((& std::ctype<char>::_ZTVSt5ctypeIcE) + 8u)
+  std::locale::facet (0x0x7d84968) 0
+      primary-for std::ctype<char> (0x0x7d13640)
+  std::ctype_base (0x0x7d849a0) 0 empty
+
+Vtable for std::__ctype_abstract_base<wchar_t>
+std::__ctype_abstract_base<wchar_t>::_ZTVSt21__ctype_abstract_baseIwE: 16u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTISt21__ctype_abstract_baseIwE)
+8     0u
+12    0u
+16    (int (*)(...))__cxa_pure_virtual
+20    (int (*)(...))__cxa_pure_virtual
+24    (int (*)(...))__cxa_pure_virtual
+28    (int (*)(...))__cxa_pure_virtual
+32    (int (*)(...))__cxa_pure_virtual
+36    (int (*)(...))__cxa_pure_virtual
+40    (int (*)(...))__cxa_pure_virtual
+44    (int (*)(...))__cxa_pure_virtual
+48    (int (*)(...))__cxa_pure_virtual
+52    (int (*)(...))__cxa_pure_virtual
+56    (int (*)(...))__cxa_pure_virtual
+60    (int (*)(...))__cxa_pure_virtual
+
+Class std::__ctype_abstract_base<wchar_t>
+   size=8 align=4
+   base size=8 base align=4
+std::__ctype_abstract_base<wchar_t> (0x0x7d13800) 0
+    vptr=((& std::__ctype_abstract_base<wchar_t>::_ZTVSt21__ctype_abstract_baseIwE) + 8u)
+  std::locale::facet (0x0x7d84ce8) 0
+      primary-for std::__ctype_abstract_base<wchar_t> (0x0x7d13800)
+  std::ctype_base (0x0x7d84d20) 0 empty
+
+Vtable for std::ctype<wchar_t>
+std::ctype<wchar_t>::_ZTVSt5ctypeIwE: 16u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTISt5ctypeIwE)
+8     (int (*)(...))std::ctype<wchar_t>::~ctype
+12    (int (*)(...))std::ctype<wchar_t>::~ctype
+16    (int (*)(...))std::ctype<wchar_t>::do_is
+20    (int (*)(...))std::ctype<wchar_t>::do_is
+24    (int (*)(...))std::ctype<wchar_t>::do_scan_is
+28    (int (*)(...))std::ctype<wchar_t>::do_scan_not
+32    (int (*)(...))std::ctype<wchar_t>::do_toupper
+36    (int (*)(...))std::ctype<wchar_t>::do_toupper
+40    (int (*)(...))std::ctype<wchar_t>::do_tolower
+44    (int (*)(...))std::ctype<wchar_t>::do_tolower
+48    (int (*)(...))std::ctype<wchar_t>::do_widen
+52    (int (*)(...))std::ctype<wchar_t>::do_widen
+56    (int (*)(...))std::ctype<wchar_t>::do_narrow
+60    (int (*)(...))std::ctype<wchar_t>::do_narrow
+
+Class std::ctype<wchar_t>
+   size=720 align=4
+   base size=718 base align=4
+std::ctype<wchar_t> (0x0x7d138c0) 0
+    vptr=((& std::ctype<wchar_t>::_ZTVSt5ctypeIwE) + 8u)
+  std::__ctype_abstract_base<wchar_t> (0x0x7d13900) 0
+      primary-for std::ctype<wchar_t> (0x0x7d138c0)
+    std::locale::facet (0x0x7d84d90) 0
+        primary-for std::__ctype_abstract_base<wchar_t> (0x0x7d13900)
+    std::ctype_base (0x0x7d84dc8) 0 empty
+
+Vtable for std::ctype_byname<char>
+std::ctype_byname<char>::_ZTVSt12ctype_bynameIcE: 12u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTISt12ctype_bynameIcE)
+8     (int (*)(...))std::ctype_byname<char>::~ctype_byname
+12    (int (*)(...))std::ctype_byname<char>::~ctype_byname
+16    (int (*)(...))std::ctype<char>::do_toupper
+20    (int (*)(...))std::ctype<char>::do_toupper
+24    (int (*)(...))std::ctype<char>::do_tolower
+28    (int (*)(...))std::ctype<char>::do_tolower
+32    (int (*)(...))std::ctype<char>::do_widen
+36    (int (*)(...))std::ctype<char>::do_widen
+40    (int (*)(...))std::ctype<char>::do_narrow
+44    (int (*)(...))std::ctype<char>::do_narrow
+
+Class std::ctype_byname<char>
+   size=544 align=4
+   base size=542 base align=4
+std::ctype_byname<char> (0x0x7d13a80) 0
+    vptr=((& std::ctype_byname<char>::_ZTVSt12ctype_bynameIcE) + 8u)
+  std::ctype<char> (0x0x7d13ac0) 0
+      primary-for std::ctype_byname<char> (0x0x7d13a80)
+    std::locale::facet (0x0x7d84f18) 0
+        primary-for std::ctype<char> (0x0x7d13ac0)
+    std::ctype_base (0x0x7d84f50) 0 empty
+
+Vtable for std::ctype_byname<wchar_t>
+std::ctype_byname<wchar_t>::_ZTVSt12ctype_bynameIwE: 16u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTISt12ctype_bynameIwE)
+8     (int (*)(...))std::ctype_byname<wchar_t>::~ctype_byname
+12    (int (*)(...))std::ctype_byname<wchar_t>::~ctype_byname
+16    (int (*)(...))std::ctype<wchar_t>::do_is
+20    (int (*)(...))std::ctype<wchar_t>::do_is
+24    (int (*)(...))std::ctype<wchar_t>::do_scan_is
+28    (int (*)(...))std::ctype<wchar_t>::do_scan_not
+32    (int (*)(...))std::ctype<wchar_t>::do_toupper
+36    (int (*)(...))std::ctype<wchar_t>::do_toupper
+40    (int (*)(...))std::ctype<wchar_t>::do_tolower
+44    (int (*)(...))std::ctype<wchar_t>::do_tolower
+48    (int (*)(...))std::ctype<wchar_t>::do_widen
+52    (int (*)(...))std::ctype<wchar_t>::do_widen
+56    (int (*)(...))std::ctype<wchar_t>::do_narrow
+60    (int (*)(...))std::ctype<wchar_t>::do_narrow
+
+Class std::ctype_byname<wchar_t>
+   size=720 align=4
+   base size=718 base align=4
+std::ctype_byname<wchar_t> (0x0x7d13bc0) 0
+    vptr=((& std::ctype_byname<wchar_t>::_ZTVSt12ctype_bynameIwE) + 8u)
+  std::ctype<wchar_t> (0x0x7d13c00) 0
+      primary-for std::ctype_byname<wchar_t> (0x0x7d13bc0)
+    std::__ctype_abstract_base<wchar_t> (0x0x7d13c40) 0
+        primary-for std::ctype<wchar_t> (0x0x7d13c00)
+      std::locale::facet (0x0x7dce038) 0
+          primary-for std::__ctype_abstract_base<wchar_t> (0x0x7d13c40)
+      std::ctype_base (0x0x7dce070) 0 empty
+
+Class std::__num_base
+   size=1 align=1
+   base size=0 base align=1
+std::__num_base (0x0x7dce230) 0 empty
+
+Vtable for std::__cxx11::numpunct<char>
+std::__cxx11::numpunct<char>::_ZTVNSt7__cxx118numpunctIcEE: 9u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTINSt7__cxx118numpunctIcEE)
+8     (int (*)(...))std::__cxx11::numpunct<_CharT>::~numpunct<char>
+12    (int (*)(...))std::__cxx11::numpunct<_CharT>::~numpunct<char>
+16    (int (*)(...))std::__cxx11::numpunct<_CharT>::do_decimal_point<char>
+20    (int (*)(...))std::__cxx11::numpunct<_CharT>::do_thousands_sep<char>
+24    (int (*)(...))std::__cxx11::numpunct<_CharT>::do_grouping<char>
+28    (int (*)(...))std::__cxx11::numpunct<_CharT>::do_truename<char>
+32    (int (*)(...))std::__cxx11::numpunct<_CharT>::do_falsename<char>
+
+Class std::__cxx11::numpunct<char>
+   size=12 align=4
+   base size=12 base align=4
+std::__cxx11::numpunct<char> (0x0x7de0000) 0
+    vptr=((& std::__cxx11::numpunct<char>::_ZTVNSt7__cxx118numpunctIcEE) + 8u)
+  std::locale::facet (0x0x7dce700) 0
+      primary-for std::__cxx11::numpunct<char> (0x0x7de0000)
+
+Vtable for std::__cxx11::numpunct<wchar_t>
+std::__cxx11::numpunct<wchar_t>::_ZTVNSt7__cxx118numpunctIwEE: 9u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTINSt7__cxx118numpunctIwEE)
+8     (int (*)(...))std::__cxx11::numpunct<_CharT>::~numpunct<wchar_t>
+12    (int (*)(...))std::__cxx11::numpunct<_CharT>::~numpunct<wchar_t>
+16    (int (*)(...))std::__cxx11::numpunct<_CharT>::do_decimal_point<wchar_t>
+20    (int (*)(...))std::__cxx11::numpunct<_CharT>::do_thousands_sep<wchar_t>
+24    (int (*)(...))std::__cxx11::numpunct<_CharT>::do_grouping<wchar_t>
+28    (int (*)(...))std::__cxx11::numpunct<_CharT>::do_truename<wchar_t>
+32    (int (*)(...))std::__cxx11::numpunct<_CharT>::do_falsename<wchar_t>
+
+Class std::__cxx11::numpunct<wchar_t>
+   size=12 align=4
+   base size=12 base align=4
+std::__cxx11::numpunct<wchar_t> (0x0x7de0200) 0
+    vptr=((& std::__cxx11::numpunct<wchar_t>::_ZTVNSt7__cxx118numpunctIwEE) + 8u)
+  std::locale::facet (0x0x7dce738) 0
+      primary-for std::__cxx11::numpunct<wchar_t> (0x0x7de0200)
+
+Class __gnu_cxx::__conditional_type<true, __gnu_cxx::__numeric_traits_integer<char>, __gnu_cxx::__numeric_traits_floating<char> >
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__conditional_type<true, __gnu_cxx::__numeric_traits_integer<char>, __gnu_cxx::__numeric_traits_floating<char> > (0x0x7e0d5e8) 0 empty
+
+Class __gnu_cxx::__numeric_traits_integer<char>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__numeric_traits_integer<char> (0x0x7e0d620) 0 empty
+
+Class __gnu_cxx::__numeric_traits<char>
+   size=1 align=1
+   base size=1 base align=1
+__gnu_cxx::__numeric_traits<char> (0x0x7de0700) 0 empty
+  __gnu_cxx::__numeric_traits_integer<char> (0x0x7e0d658) 0 empty
+
+Class std::is_error_condition_enum<std::_Ios_Fmtflags>
+   size=1 align=1
+   base size=1 base align=1
+std::is_error_condition_enum<std::_Ios_Fmtflags> (0x0x7de0b40) 0 empty
+  std::integral_constant<bool, false> (0x0x7e0dce8) 0 empty
+
+Class std::is_error_code_enum<std::_Ios_Fmtflags>
+   size=1 align=1
+   base size=1 base align=1
+std::is_error_code_enum<std::_Ios_Fmtflags> (0x0x7de0b80) 0 empty
+  std::integral_constant<bool, false> (0x0x7e0dd90) 0 empty
+
+Class __gnu_cxx::__conditional_type<true, long unsigned int, long long unsigned int>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__conditional_type<true, long unsigned int, long long unsigned int> (0x0x7e3e188) 0 empty
+
+Vtable for std::__cxx11::numpunct_byname<char>
+std::__cxx11::numpunct_byname<char>::_ZTVNSt7__cxx1115numpunct_bynameIcEE: 9u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTINSt7__cxx1115numpunct_bynameIcEE)
+8     (int (*)(...))std::__cxx11::numpunct_byname<_CharT>::~numpunct_byname<char>
+12    (int (*)(...))std::__cxx11::numpunct_byname<_CharT>::~numpunct_byname<char>
+16    (int (*)(...))std::__cxx11::numpunct<_CharT>::do_decimal_point<char>
+20    (int (*)(...))std::__cxx11::numpunct<_CharT>::do_thousands_sep<char>
+24    (int (*)(...))std::__cxx11::numpunct<_CharT>::do_grouping<char>
+28    (int (*)(...))std::__cxx11::numpunct<_CharT>::do_truename<char>
+32    (int (*)(...))std::__cxx11::numpunct<_CharT>::do_falsename<char>
+
+Class std::__cxx11::numpunct_byname<char>
+   size=12 align=4
+   base size=12 base align=4
+std::__cxx11::numpunct_byname<char> (0x0x7de0bc0) 0
+    vptr=((& std::__cxx11::numpunct_byname<char>::_ZTVNSt7__cxx1115numpunct_bynameIcEE) + 8u)
+  std::__cxx11::numpunct<char> (0x0x7de0c00) 0
+      primary-for std::__cxx11::numpunct_byname<char> (0x0x7de0bc0)
+    std::locale::facet (0x0x7e3edc8) 0
+        primary-for std::__cxx11::numpunct<char> (0x0x7de0c00)
+
+Vtable for std::num_get<char>
+std::num_get<char>::_ZTVSt7num_getIcSt19istreambuf_iteratorIcSt11char_traitsIcEEE: 15u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTISt7num_getIcSt19istreambuf_iteratorIcSt11char_traitsIcEEE)
+8     (int (*)(...))std::num_get<_CharT, _InIter>::~num_get<char, std::istreambuf_iterator<char, std::char_traits<char> > >
+12    (int (*)(...))std::num_get<_CharT, _InIter>::~num_get<char, std::istreambuf_iterator<char, std::char_traits<char> > >
+16    (int (*)(...))std::num_get<_CharT, _InIter>::do_get<char, std::istreambuf_iterator<char, std::char_traits<char> > >
+20    (int (*)(...))std::num_get<_CharT, _InIter>::do_get<char, std::istreambuf_iterator<char, std::char_traits<char> > >
+24    (int (*)(...))std::num_get<_CharT, _InIter>::do_get<char, std::istreambuf_iterator<char, std::char_traits<char> > >
+28    (int (*)(...))std::num_get<_CharT, _InIter>::do_get<char, std::istreambuf_iterator<char, std::char_traits<char> > >
+32    (int (*)(...))std::num_get<_CharT, _InIter>::do_get<char, std::istreambuf_iterator<char, std::char_traits<char> > >
+36    (int (*)(...))std::num_get<_CharT, _InIter>::do_get<char, std::istreambuf_iterator<char, std::char_traits<char> > >
+40    (int (*)(...))std::num_get<_CharT, _InIter>::do_get<char, std::istreambuf_iterator<char, std::char_traits<char> > >
+44    (int (*)(...))std::num_get<_CharT, _InIter>::do_get<char, std::istreambuf_iterator<char, std::char_traits<char> > >
+48    (int (*)(...))std::num_get<_CharT, _InIter>::do_get<char, std::istreambuf_iterator<char, std::char_traits<char> > >
+52    (int (*)(...))std::num_get<_CharT, _InIter>::do_get<char, std::istreambuf_iterator<char, std::char_traits<char> > >
+56    (int (*)(...))std::num_get<_CharT, _InIter>::do_get<char, std::istreambuf_iterator<char, std::char_traits<char> > >
+
+Class std::num_get<char>
+   size=8 align=4
+   base size=8 base align=4
+std::num_get<char> (0x0x7de0d40) 0
+    vptr=((& std::num_get<char>::_ZTVSt7num_getIcSt19istreambuf_iteratorIcSt11char_traitsIcEEE) + 8u)
+  std::locale::facet (0x0x7e3ee38) 0
+      primary-for std::num_get<char> (0x0x7de0d40)
+
+Vtable for std::num_put<char>
+std::num_put<char>::_ZTVSt7num_putIcSt19ostreambuf_iteratorIcSt11char_traitsIcEEE: 12u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTISt7num_putIcSt19ostreambuf_iteratorIcSt11char_traitsIcEEE)
+8     (int (*)(...))std::num_put<_CharT, _OutIter>::~num_put<char, std::ostreambuf_iterator<char, std::char_traits<char> > >
+12    (int (*)(...))std::num_put<_CharT, _OutIter>::~num_put<char, std::ostreambuf_iterator<char, std::char_traits<char> > >
+16    (int (*)(...))std::num_put<_CharT, _OutIter>::do_put<char, std::ostreambuf_iterator<char, std::char_traits<char> > >
+20    (int (*)(...))std::num_put<_CharT, _OutIter>::do_put<char, std::ostreambuf_iterator<char, std::char_traits<char> > >
+24    (int (*)(...))std::num_put<_CharT, _OutIter>::do_put<char, std::ostreambuf_iterator<char, std::char_traits<char> > >
+28    (int (*)(...))std::num_put<_CharT, _OutIter>::do_put<char, std::ostreambuf_iterator<char, std::char_traits<char> > >
+32    (int (*)(...))std::num_put<_CharT, _OutIter>::do_put<char, std::ostreambuf_iterator<char, std::char_traits<char> > >
+36    (int (*)(...))std::num_put<_CharT, _OutIter>::do_put<char, std::ostreambuf_iterator<char, std::char_traits<char> > >
+40    (int (*)(...))std::num_put<_CharT, _OutIter>::do_put<char, std::ostreambuf_iterator<char, std::char_traits<char> > >
+44    (int (*)(...))std::num_put<_CharT, _OutIter>::do_put<char, std::ostreambuf_iterator<char, std::char_traits<char> > >
+
+Class std::num_put<char>
+   size=8 align=4
+   base size=8 base align=4
+std::num_put<char> (0x0x7de0e80) 0
+    vptr=((& std::num_put<char>::_ZTVSt7num_putIcSt19ostreambuf_iteratorIcSt11char_traitsIcEEE) + 8u)
+  std::locale::facet (0x0x7e3ee70) 0
+      primary-for std::num_put<char> (0x0x7de0e80)
+
+Vtable for std::__cxx11::numpunct_byname<wchar_t>
+std::__cxx11::numpunct_byname<wchar_t>::_ZTVNSt7__cxx1115numpunct_bynameIwEE: 9u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTINSt7__cxx1115numpunct_bynameIwEE)
+8     (int (*)(...))std::__cxx11::numpunct_byname<_CharT>::~numpunct_byname<wchar_t>
+12    (int (*)(...))std::__cxx11::numpunct_byname<_CharT>::~numpunct_byname<wchar_t>
+16    (int (*)(...))std::__cxx11::numpunct<_CharT>::do_decimal_point<wchar_t>
+20    (int (*)(...))std::__cxx11::numpunct<_CharT>::do_thousands_sep<wchar_t>
+24    (int (*)(...))std::__cxx11::numpunct<_CharT>::do_grouping<wchar_t>
+28    (int (*)(...))std::__cxx11::numpunct<_CharT>::do_truename<wchar_t>
+32    (int (*)(...))std::__cxx11::numpunct<_CharT>::do_falsename<wchar_t>
+
+Class std::__cxx11::numpunct_byname<wchar_t>
+   size=12 align=4
+   base size=12 base align=4
+std::__cxx11::numpunct_byname<wchar_t> (0x0x7de0fc0) 0
+    vptr=((& std::__cxx11::numpunct_byname<wchar_t>::_ZTVNSt7__cxx1115numpunct_bynameIwEE) + 8u)
+  std::__cxx11::numpunct<wchar_t> (0x0x7e8b000) 0
+      primary-for std::__cxx11::numpunct_byname<wchar_t> (0x0x7de0fc0)
+    std::locale::facet (0x0x7e3eea8) 0
+        primary-for std::__cxx11::numpunct<wchar_t> (0x0x7e8b000)
+
+Vtable for std::num_get<wchar_t>
+std::num_get<wchar_t>::_ZTVSt7num_getIwSt19istreambuf_iteratorIwSt11char_traitsIwEEE: 15u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTISt7num_getIwSt19istreambuf_iteratorIwSt11char_traitsIwEEE)
+8     (int (*)(...))std::num_get<_CharT, _InIter>::~num_get<wchar_t, std::istreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >
+12    (int (*)(...))std::num_get<_CharT, _InIter>::~num_get<wchar_t, std::istreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >
+16    (int (*)(...))std::num_get<_CharT, _InIter>::do_get<wchar_t, std::istreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >
+20    (int (*)(...))std::num_get<_CharT, _InIter>::do_get<wchar_t, std::istreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >
+24    (int (*)(...))std::num_get<_CharT, _InIter>::do_get<wchar_t, std::istreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >
+28    (int (*)(...))std::num_get<_CharT, _InIter>::do_get<wchar_t, std::istreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >
+32    (int (*)(...))std::num_get<_CharT, _InIter>::do_get<wchar_t, std::istreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >
+36    (int (*)(...))std::num_get<_CharT, _InIter>::do_get<wchar_t, std::istreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >
+40    (int (*)(...))std::num_get<_CharT, _InIter>::do_get<wchar_t, std::istreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >
+44    (int (*)(...))std::num_get<_CharT, _InIter>::do_get<wchar_t, std::istreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >
+48    (int (*)(...))std::num_get<_CharT, _InIter>::do_get<wchar_t, std::istreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >
+52    (int (*)(...))std::num_get<_CharT, _InIter>::do_get<wchar_t, std::istreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >
+56    (int (*)(...))std::num_get<_CharT, _InIter>::do_get<wchar_t, std::istreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >
+
+Class std::num_get<wchar_t>
+   size=8 align=4
+   base size=8 base align=4
+std::num_get<wchar_t> (0x0x7e8b0c0) 0
+    vptr=((& std::num_get<wchar_t>::_ZTVSt7num_getIwSt19istreambuf_iteratorIwSt11char_traitsIwEEE) + 8u)
+  std::locale::facet (0x0x7e3ef18) 0
+      primary-for std::num_get<wchar_t> (0x0x7e8b0c0)
+
+Vtable for std::num_put<wchar_t>
+std::num_put<wchar_t>::_ZTVSt7num_putIwSt19ostreambuf_iteratorIwSt11char_traitsIwEEE: 12u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTISt7num_putIwSt19ostreambuf_iteratorIwSt11char_traitsIwEEE)
+8     (int (*)(...))std::num_put<_CharT, _OutIter>::~num_put<wchar_t, std::ostreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >
+12    (int (*)(...))std::num_put<_CharT, _OutIter>::~num_put<wchar_t, std::ostreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >
+16    (int (*)(...))std::num_put<_CharT, _OutIter>::do_put<wchar_t, std::ostreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >
+20    (int (*)(...))std::num_put<_CharT, _OutIter>::do_put<wchar_t, std::ostreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >
+24    (int (*)(...))std::num_put<_CharT, _OutIter>::do_put<wchar_t, std::ostreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >
+28    (int (*)(...))std::num_put<_CharT, _OutIter>::do_put<wchar_t, std::ostreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >
+32    (int (*)(...))std::num_put<_CharT, _OutIter>::do_put<wchar_t, std::ostreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >
+36    (int (*)(...))std::num_put<_CharT, _OutIter>::do_put<wchar_t, std::ostreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >
+40    (int (*)(...))std::num_put<_CharT, _OutIter>::do_put<wchar_t, std::ostreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >
+44    (int (*)(...))std::num_put<_CharT, _OutIter>::do_put<wchar_t, std::ostreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >
+
+Class std::num_put<wchar_t>
+   size=8 align=4
+   base size=8 base align=4
+std::num_put<wchar_t> (0x0x7e8b200) 0
+    vptr=((& std::num_put<wchar_t>::_ZTVSt7num_putIwSt19ostreambuf_iteratorIwSt11char_traitsIwEEE) + 8u)
+  std::locale::facet (0x0x7e3ef50) 0
+      primary-for std::num_put<wchar_t> (0x0x7e8b200)
+
+Vtable for std::basic_ios<char>
+std::basic_ios<char>::_ZTVSt9basic_iosIcSt11char_traitsIcEE: 4u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTISt9basic_iosIcSt11char_traitsIcEE)
+8     (int (*)(...))std::basic_ios<_CharT, _Traits>::~basic_ios<char, std::char_traits<char> >
+12    (int (*)(...))std::basic_ios<_CharT, _Traits>::~basic_ios<char, std::char_traits<char> >
+
+Class std::basic_ios<char>
+   size=136 align=4
+   base size=136 base align=4
+std::basic_ios<char> (0x0x7e8b3c0) 0
+    vptr=((& std::basic_ios<char>::_ZTVSt9basic_iosIcSt11char_traitsIcEE) + 8u)
+  std::ios_base (0x0x7eae8f8) 0
+      primary-for std::basic_ios<char> (0x0x7e8b3c0)
+
+Vtable for std::basic_ios<wchar_t>
+std::basic_ios<wchar_t>::_ZTVSt9basic_iosIwSt11char_traitsIwEE: 4u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTISt9basic_iosIwSt11char_traitsIwEE)
+8     (int (*)(...))std::basic_ios<_CharT, _Traits>::~basic_ios<wchar_t, std::char_traits<wchar_t> >
+12    (int (*)(...))std::basic_ios<_CharT, _Traits>::~basic_ios<wchar_t, std::char_traits<wchar_t> >
+
+Class std::basic_ios<wchar_t>
+   size=136 align=4
+   base size=136 base align=4
+std::basic_ios<wchar_t> (0x0x7e8b4c0) 0
+    vptr=((& std::basic_ios<wchar_t>::_ZTVSt9basic_iosIwSt11char_traitsIwEE) + 8u)
+  std::ios_base (0x0x7eae9a0) 0
+      primary-for std::basic_ios<wchar_t> (0x0x7e8b4c0)
+
+Vtable for std::basic_ostream<char>
+std::basic_ostream<char>::_ZTVSo: 10u entries
+0     4u
+4     (int (*)(...))0
+8     (int (*)(...))(& _ZTISo)
+12    (int (*)(...))std::basic_ostream<_CharT, _Traits>::~basic_ostream<char, std::char_traits<char> >
+16    (int (*)(...))std::basic_ostream<_CharT, _Traits>::~basic_ostream<char, std::char_traits<char> >
+20    4294967292u
+24    (int (*)(...))-4
+28    (int (*)(...))(& _ZTISo)
+32    (int (*)(...))std::basic_ostream<char>::_ZTv0_n12_NSoD1Ev
+36    (int (*)(...))std::basic_ostream<char>::_ZTv0_n12_NSoD0Ev
+
+VTT for std::basic_ostream<char>
+std::basic_ostream<char>::_ZTTSo: 2u entries
+0     ((& std::basic_ostream<char>::_ZTVSo) + 12u)
+4     ((& std::basic_ostream<char>::_ZTVSo) + 32u)
+
+Class std::basic_ostream<char>
+   size=140 align=4
+   base size=4 base align=4
+std::basic_ostream<char> (0x0x7e8ba80) 0 nearly-empty
+    vptridx=0u vptr=((& std::basic_ostream<char>::_ZTVSo) + 12u)
+  std::basic_ios<char> (0x0x7e8bac0) 4 virtual
+      vptridx=4u vbaseoffset=-12 vptr=((& std::basic_ostream<char>::_ZTVSo) + 32u)
+    std::ios_base (0x0x7ee9ea8) 4
+        primary-for std::basic_ios<char> (0x0x7e8bac0)
+
+Class std::basic_ostream<char>::sentry
+   size=8 align=4
+   base size=8 base align=4
+std::basic_ostream<char>::sentry (0x0x7ee9f50) 0
+
+Vtable for std::basic_ostream<wchar_t>
+std::basic_ostream<wchar_t>::_ZTVSt13basic_ostreamIwSt11char_traitsIwEE: 10u entries
+0     4u
+4     (int (*)(...))0
+8     (int (*)(...))(& _ZTISt13basic_ostreamIwSt11char_traitsIwEE)
+12    (int (*)(...))std::basic_ostream<_CharT, _Traits>::~basic_ostream<wchar_t, std::char_traits<wchar_t> >
+16    (int (*)(...))std::basic_ostream<_CharT, _Traits>::~basic_ostream<wchar_t, std::char_traits<wchar_t> >
+20    4294967292u
+24    (int (*)(...))-4
+28    (int (*)(...))(& _ZTISt13basic_ostreamIwSt11char_traitsIwEE)
+32    (int (*)(...))std::basic_ostream<wchar_t>::_ZTv0_n12_NSt13basic_ostreamIwSt11char_traitsIwEED1Ev
+36    (int (*)(...))std::basic_ostream<wchar_t>::_ZTv0_n12_NSt13basic_ostreamIwSt11char_traitsIwEED0Ev
+
+VTT for std::basic_ostream<wchar_t>
+std::basic_ostream<wchar_t>::_ZTTSt13basic_ostreamIwSt11char_traitsIwEE: 2u entries
+0     ((& std::basic_ostream<wchar_t>::_ZTVSt13basic_ostreamIwSt11char_traitsIwEE) + 12u)
+4     ((& std::basic_ostream<wchar_t>::_ZTVSt13basic_ostreamIwSt11char_traitsIwEE) + 32u)
+
+Class std::basic_ostream<wchar_t>
+   size=140 align=4
+   base size=4 base align=4
+std::basic_ostream<wchar_t> (0x0x7e8be40) 0 nearly-empty
+    vptridx=0u vptr=((& std::basic_ostream<wchar_t>::_ZTVSt13basic_ostreamIwSt11char_traitsIwEE) + 12u)
+  std::basic_ios<wchar_t> (0x0x7e8be80) 4 virtual
+      vptridx=4u vbaseoffset=-12 vptr=((& std::basic_ostream<wchar_t>::_ZTVSt13basic_ostreamIwSt11char_traitsIwEE) + 32u)
+    std::ios_base (0x0x7ee9f88) 4
+        primary-for std::basic_ios<wchar_t> (0x0x7e8be80)
+
+Class std::basic_ostream<wchar_t>::sentry
+   size=8 align=4
+   base size=8 base align=4
+std::basic_ostream<wchar_t>::sentry (0x0x7f71038) 0
+
+Vtable for std::basic_istream<char>
+std::basic_istream<char>::_ZTVSi: 10u entries
+0     8u
+4     (int (*)(...))0
+8     (int (*)(...))(& _ZTISi)
+12    (int (*)(...))std::basic_istream<_CharT, _Traits>::~basic_istream<char, std::char_traits<char> >
+16    (int (*)(...))std::basic_istream<_CharT, _Traits>::~basic_istream<char, std::char_traits<char> >
+20    4294967288u
+24    (int (*)(...))-8
+28    (int (*)(...))(& _ZTISi)
+32    (int (*)(...))std::basic_istream<char>::_ZTv0_n12_NSiD1Ev
+36    (int (*)(...))std::basic_istream<char>::_ZTv0_n12_NSiD0Ev
+
+VTT for std::basic_istream<char>
+std::basic_istream<char>::_ZTTSi: 2u entries
+0     ((& std::basic_istream<char>::_ZTVSi) + 12u)
+4     ((& std::basic_istream<char>::_ZTVSi) + 32u)
+
+Class std::basic_istream<char>
+   size=144 align=4
+   base size=8 base align=4
+std::basic_istream<char> (0x0x7f70540) 0
+    vptridx=0u vptr=((& std::basic_istream<char>::_ZTVSi) + 12u)
+  std::basic_ios<char> (0x0x7f70580) 8 virtual
+      vptridx=4u vbaseoffset=-12 vptr=((& std::basic_istream<char>::_ZTVSi) + 32u)
+    std::ios_base (0x0x7f71620) 8
+        primary-for std::basic_ios<char> (0x0x7f70580)
+
+Vtable for std::basic_istream<wchar_t>
+std::basic_istream<wchar_t>::_ZTVSt13basic_istreamIwSt11char_traitsIwEE: 10u entries
+0     8u
+4     (int (*)(...))0
+8     (int (*)(...))(& _ZTISt13basic_istreamIwSt11char_traitsIwEE)
+12    (int (*)(...))std::basic_istream<_CharT, _Traits>::~basic_istream<wchar_t, std::char_traits<wchar_t> >
+16    (int (*)(...))std::basic_istream<_CharT, _Traits>::~basic_istream<wchar_t, std::char_traits<wchar_t> >
+20    4294967288u
+24    (int (*)(...))-8
+28    (int (*)(...))(& _ZTISt13basic_istreamIwSt11char_traitsIwEE)
+32    (int (*)(...))std::basic_istream<wchar_t>::_ZTv0_n12_NSt13basic_istreamIwSt11char_traitsIwEED1Ev
+36    (int (*)(...))std::basic_istream<wchar_t>::_ZTv0_n12_NSt13basic_istreamIwSt11char_traitsIwEED0Ev
+
+VTT for std::basic_istream<wchar_t>
+std::basic_istream<wchar_t>::_ZTTSt13basic_istreamIwSt11char_traitsIwEE: 2u entries
+0     ((& std::basic_istream<wchar_t>::_ZTVSt13basic_istreamIwSt11char_traitsIwEE) + 12u)
+4     ((& std::basic_istream<wchar_t>::_ZTVSt13basic_istreamIwSt11char_traitsIwEE) + 32u)
+
+Class std::basic_istream<wchar_t>
+   size=144 align=4
+   base size=8 base align=4
+std::basic_istream<wchar_t> (0x0x7f707c0) 0
+    vptridx=0u vptr=((& std::basic_istream<wchar_t>::_ZTVSt13basic_istreamIwSt11char_traitsIwEE) + 12u)
+  std::basic_ios<wchar_t> (0x0x7f70800) 8 virtual
+      vptridx=4u vbaseoffset=-12 vptr=((& std::basic_istream<wchar_t>::_ZTVSt13basic_istreamIwSt11char_traitsIwEE) + 32u)
+    std::ios_base (0x0x7f716c8) 8
+        primary-for std::basic_ios<wchar_t> (0x0x7f70800)
+
+Class std::is_error_condition_enum<std::_Ios_Iostate>
+   size=1 align=1
+   base size=1 base align=1
+std::is_error_condition_enum<std::_Ios_Iostate> (0x0x7f70f40) 0 empty
+  std::integral_constant<bool, false> (0x0x7f71c78) 0 empty
+
+Class std::is_error_code_enum<std::_Ios_Iostate>
+   size=1 align=1
+   base size=1 base align=1
+std::is_error_code_enum<std::_Ios_Iostate> (0x0x7f70f80) 0 empty
+  std::integral_constant<bool, false> (0x0x7f71ce8) 0 empty
+
+Class __gnu_cxx::__conditional_type<true, __gnu_cxx::__numeric_traits_integer<short int>, __gnu_cxx::__numeric_traits_floating<short int> >
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__conditional_type<true, __gnu_cxx::__numeric_traits_integer<short int>, __gnu_cxx::__numeric_traits_floating<short int> > (0x0x7f71f50) 0 empty
+
+Class __gnu_cxx::__numeric_traits_integer<short int>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__numeric_traits_integer<short int> (0x0x7f71f88) 0 empty
+
+Class __gnu_cxx::__numeric_traits<short int>
+   size=1 align=1
+   base size=1 base align=1
+__gnu_cxx::__numeric_traits<short int> (0x0x7fc8000) 0 empty
+  __gnu_cxx::__numeric_traits_integer<short int> (0x0x7f71fc0) 0 empty
+
+Class std::basic_istream<char>::sentry
+   size=1 align=1
+   base size=1 base align=1
+std::basic_istream<char>::sentry (0x0x7fe7b98) 0
+
+Vtable for std::basic_iostream<char>
+std::basic_iostream<char>::_ZTVSd: 15u entries
+0     12u
+4     (int (*)(...))0
+8     (int (*)(...))(& _ZTISd)
+12    (int (*)(...))std::basic_iostream<_CharT, _Traits>::~basic_iostream<char, std::char_traits<char> >
+16    (int (*)(...))std::basic_iostream<_CharT, _Traits>::~basic_iostream<char, std::char_traits<char> >
+20    4u
+24    (int (*)(...))-8
+28    (int (*)(...))(& _ZTISd)
+32    (int (*)(...))std::basic_iostream<char>::_ZThn8_NSdD1Ev
+36    (int (*)(...))std::basic_iostream<char>::_ZThn8_NSdD0Ev
+40    4294967284u
+44    (int (*)(...))-12
+48    (int (*)(...))(& _ZTISd)
+52    (int (*)(...))std::basic_iostream<char>::_ZTv0_n12_NSdD1Ev
+56    (int (*)(...))std::basic_iostream<char>::_ZTv0_n12_NSdD0Ev
+
+Construction vtable for std::basic_istream<char> (0x0x7fc8380 instance) in std::basic_iostream<char>
+std::basic_iostream<char>::_ZTCSd0_Si: 10u entries
+0     12u
+4     (int (*)(...))0
+8     (int (*)(...))(& _ZTISi)
+12    0u
+16    0u
+20    4294967284u
+24    (int (*)(...))-12
+28    (int (*)(...))(& _ZTISi)
+32    0u
+36    0u
+
+Construction vtable for std::basic_ostream<char> (0x0x7fc8400 instance) in std::basic_iostream<char>
+std::basic_iostream<char>::_ZTCSd8_So: 10u entries
+0     4u
+4     (int (*)(...))0
+8     (int (*)(...))(& _ZTISo)
+12    0u
+16    0u
+20    4294967292u
+24    (int (*)(...))-4
+28    (int (*)(...))(& _ZTISo)
+32    0u
+36    0u
+
+VTT for std::basic_iostream<char>
+std::basic_iostream<char>::_ZTTSd: 7u entries
+0     ((& std::basic_iostream<char>::_ZTVSd) + 12u)
+4     ((& std::basic_iostream<char>::_ZTCSd0_Si) + 12u)
+8     ((& std::basic_iostream<char>::_ZTCSd0_Si) + 32u)
+12    ((& std::basic_iostream<char>::_ZTCSd8_So) + 12u)
+16    ((& std::basic_iostream<char>::_ZTCSd8_So) + 32u)
+20    ((& std::basic_iostream<char>::_ZTVSd) + 52u)
+24    ((& std::basic_iostream<char>::_ZTVSd) + 32u)
+
+Class std::basic_iostream<char>
+   size=148 align=4
+   base size=12 base align=4
+std::basic_iostream<char> (0x0x7fc8340) 0
+    vptridx=0u vptr=((& std::basic_iostream<char>::_ZTVSd) + 12u)
+  std::basic_istream<char> (0x0x7fc8380) 0
+      primary-for std::basic_iostream<char> (0x0x7fc8340)
+      subvttidx=4u
+    std::basic_ios<char> (0x0x7fc83c0) 12 virtual
+        vptridx=20u vbaseoffset=-12 vptr=((& std::basic_iostream<char>::_ZTVSd) + 52u)
+      std::ios_base (0x0x7fe7c08) 12
+          primary-for std::basic_ios<char> (0x0x7fc83c0)
+  std::basic_ostream<char> (0x0x7fc8400) 8 nearly-empty
+      subvttidx=12u vptridx=24u vptr=((& std::basic_iostream<char>::_ZTVSd) + 32u)
+    std::basic_ios<char> (0x0x7fc83c0) alternative-path
+
+Class std::basic_istream<wchar_t>::sentry
+   size=1 align=1
+   base size=1 base align=1
+std::basic_istream<wchar_t>::sentry (0x0x7fe7ea8) 0
+
+Vtable for std::basic_iostream<wchar_t>
+std::basic_iostream<wchar_t>::_ZTVSt14basic_iostreamIwSt11char_traitsIwEE: 15u entries
+0     12u
+4     (int (*)(...))0
+8     (int (*)(...))(& _ZTISt14basic_iostreamIwSt11char_traitsIwEE)
+12    (int (*)(...))std::basic_iostream<_CharT, _Traits>::~basic_iostream<wchar_t, std::char_traits<wchar_t> >
+16    (int (*)(...))std::basic_iostream<_CharT, _Traits>::~basic_iostream<wchar_t, std::char_traits<wchar_t> >
+20    4u
+24    (int (*)(...))-8
+28    (int (*)(...))(& _ZTISt14basic_iostreamIwSt11char_traitsIwEE)
+32    (int (*)(...))std::basic_iostream<wchar_t>::_ZThn8_NSt14basic_iostreamIwSt11char_traitsIwEED1Ev
+36    (int (*)(...))std::basic_iostream<wchar_t>::_ZThn8_NSt14basic_iostreamIwSt11char_traitsIwEED0Ev
+40    4294967284u
+44    (int (*)(...))-12
+48    (int (*)(...))(& _ZTISt14basic_iostreamIwSt11char_traitsIwEE)
+52    (int (*)(...))std::basic_iostream<wchar_t>::_ZTv0_n12_NSt14basic_iostreamIwSt11char_traitsIwEED1Ev
+56    (int (*)(...))std::basic_iostream<wchar_t>::_ZTv0_n12_NSt14basic_iostreamIwSt11char_traitsIwEED0Ev
+
+Construction vtable for std::basic_istream<wchar_t> (0x0x7fc8b00 instance) in std::basic_iostream<wchar_t>
+std::basic_iostream<wchar_t>::_ZTCSt14basic_iostreamIwSt11char_traitsIwEE0_St13basic_istreamIwS1_E: 10u entries
+0     12u
+4     (int (*)(...))0
+8     (int (*)(...))(& _ZTISt13basic_istreamIwSt11char_traitsIwEE)
+12    0u
+16    0u
+20    4294967284u
+24    (int (*)(...))-12
+28    (int (*)(...))(& _ZTISt13basic_istreamIwSt11char_traitsIwEE)
+32    0u
+36    0u
+
+Construction vtable for std::basic_ostream<wchar_t> (0x0x7fc8b80 instance) in std::basic_iostream<wchar_t>
+std::basic_iostream<wchar_t>::_ZTCSt14basic_iostreamIwSt11char_traitsIwEE8_St13basic_ostreamIwS1_E: 10u entries
+0     4u
+4     (int (*)(...))0
+8     (int (*)(...))(& _ZTISt13basic_ostreamIwSt11char_traitsIwEE)
+12    0u
+16    0u
+20    4294967292u
+24    (int (*)(...))-4
+28    (int (*)(...))(& _ZTISt13basic_ostreamIwSt11char_traitsIwEE)
+32    0u
+36    0u
+
+VTT for std::basic_iostream<wchar_t>
+std::basic_iostream<wchar_t>::_ZTTSt14basic_iostreamIwSt11char_traitsIwEE: 7u entries
+0     ((& std::basic_iostream<wchar_t>::_ZTVSt14basic_iostreamIwSt11char_traitsIwEE) + 12u)
+4     ((& std::basic_iostream<wchar_t>::_ZTCSt14basic_iostreamIwSt11char_traitsIwEE0_St13basic_istreamIwS1_E) + 12u)
+8     ((& std::basic_iostream<wchar_t>::_ZTCSt14basic_iostreamIwSt11char_traitsIwEE0_St13basic_istreamIwS1_E) + 32u)
+12    ((& std::basic_iostream<wchar_t>::_ZTCSt14basic_iostreamIwSt11char_traitsIwEE8_St13basic_ostreamIwS1_E) + 12u)
+16    ((& std::basic_iostream<wchar_t>::_ZTCSt14basic_iostreamIwSt11char_traitsIwEE8_St13basic_ostreamIwS1_E) + 32u)
+20    ((& std::basic_iostream<wchar_t>::_ZTVSt14basic_iostreamIwSt11char_traitsIwEE) + 52u)
+24    ((& std::basic_iostream<wchar_t>::_ZTVSt14basic_iostreamIwSt11char_traitsIwEE) + 32u)
+
+Class std::basic_iostream<wchar_t>
+   size=148 align=4
+   base size=12 base align=4
+std::basic_iostream<wchar_t> (0x0x7fc8ac0) 0
+    vptridx=0u vptr=((& std::basic_iostream<wchar_t>::_ZTVSt14basic_iostreamIwSt11char_traitsIwEE) + 12u)
+  std::basic_istream<wchar_t> (0x0x7fc8b00) 0
+      primary-for std::basic_iostream<wchar_t> (0x0x7fc8ac0)
+      subvttidx=4u
+    std::basic_ios<wchar_t> (0x0x7fc8b40) 12 virtual
+        vptridx=20u vbaseoffset=-12 vptr=((& std::basic_iostream<wchar_t>::_ZTVSt14basic_iostreamIwSt11char_traitsIwEE) + 52u)
+      std::ios_base (0x0x7fe7f18) 12
+          primary-for std::basic_ios<wchar_t> (0x0x7fc8b40)
+  std::basic_ostream<wchar_t> (0x0x7fc8b80) 8 nearly-empty
+      subvttidx=12u vptridx=24u vptr=((& std::basic_iostream<wchar_t>::_ZTVSt14basic_iostreamIwSt11char_traitsIwEE) + 32u)
+    std::basic_ios<wchar_t> (0x0x7fc8b40) alternative-path
+
+Vtable for Package
+Package::_ZTV7Package: 5u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTI7Package)
+8     (int (*)(...))Package::calculateCost
+12    (int (*)(...))Package::~Package
+16    (int (*)(...))Package::~Package
+
+Class Package
+   size=176 align=8
+   base size=176 base align=8
+Package (0x0x801d070) 0
+    vptr=((& Package::_ZTV7Package) + 8u)
+
+Vtable for TwoDayPackage
+TwoDayPackage::_ZTV13TwoDayPackage: 5u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTI13TwoDayPackage)
+8     (int (*)(...))TwoDayPackage::calculateCost
+12    (int (*)(...))TwoDayPackage::~TwoDayPackage
+16    (int (*)(...))TwoDayPackage::~TwoDayPackage
+
+Class TwoDayPackage
+   size=184 align=8
+   base size=184 base align=8
+TwoDayPackage (0x0x801e200) 0
+    vptr=((& TwoDayPackage::_ZTV13TwoDayPackage) + 8u)
+  Package (0x0x801d540) 0
+      primary-for TwoDayPackage (0x0x801e200)
+
+Vtable for OvernightPackage
+OvernightPackage::_ZTV16OvernightPackage: 5u entries
+0     (int (*)(...))0
+4     (int (*)(...))(& _ZTI16OvernightPackage)
+8     (int (*)(...))OvernightPackage::calculateCost
+12    (int (*)(...))OvernightPackage::~OvernightPackage
+16    (int (*)(...))OvernightPackage::~OvernightPackage
+
+Class OvernightPackage
+   size=184 align=8
+   base size=184 base align=8
+OvernightPackage (0x0x801e300) 0
+    vptr=((& OvernightPackage::_ZTV16OvernightPackage) + 8u)
+  Package (0x0x801d578) 0
+      primary-for OvernightPackage (0x0x801e300)
+
+Class std::_Destroy_aux<true>
+   size=1 align=1
+   base size=0 base align=1
+std::_Destroy_aux<true> (0x0x801d738) 0 empty
+
+Class std::__uninitialized_copy<true>
+   size=1 align=1
+   base size=0 base align=1
+std::__uninitialized_copy<true> (0x0x801d8c0) 0 empty
+
+Class std::__uninitialized_fill<true>
+   size=1 align=1
+   base size=0 base align=1
+std::__uninitialized_fill<true> (0x0x801d9d8) 0 empty
+
+Class std::__uninitialized_fill_n<true>
+   size=1 align=1
+   base size=0 base align=1
+std::__uninitialized_fill_n<true> (0x0x801daf0) 0 empty
+
+Class std::__uninitialized_default_1<true>
+   size=1 align=1
+   base size=0 base align=1
+std::__uninitialized_default_1<true> (0x0x801df50) 0 empty
+
+Class std::__uninitialized_default_n_1<true>
+   size=1 align=1
+   base size=0 base align=1
+std::__uninitialized_default_n_1<true> (0x0x801d038) 0 empty
+
+Class std::_Bit_reference
+   size=8 align=4
+   base size=8 base align=4
+std::_Bit_reference (0x0x80959a0) 0
+
+Class std::iterator<std::random_access_iterator_tag, bool>
+   size=1 align=1
+   base size=0 base align=1
+std::iterator<std::random_access_iterator_tag, bool> (0x0x8095e00) 0 empty
+
+Class std::_Bit_iterator_base
+   size=8 align=4
+   base size=8 base align=4
+std::_Bit_iterator_base (0x0x801eb40) 0
+  std::iterator<std::random_access_iterator_tag, bool> (0x0x8095ea8) 0 empty
+
+Class std::is_error_condition_enum<std::_Bit_iterator_base>
+   size=1 align=1
+   base size=1 base align=1
+std::is_error_condition_enum<std::_Bit_iterator_base> (0x0x801ee80) 0 empty
+  std::integral_constant<bool, false> (0x0x80b7268) 0 empty
+
+Class std::is_error_code_enum<std::_Bit_iterator_base>
+   size=1 align=1
+   base size=1 base align=1
+std::is_error_code_enum<std::_Bit_iterator_base> (0x0x801eec0) 0 empty
+  std::integral_constant<bool, false> (0x0x80b7310) 0 empty
+
+Class std::_Bit_iterator
+   size=8 align=4
+   base size=8 base align=4
+std::_Bit_iterator (0x0x801ef00) 0
+  std::_Bit_iterator_base (0x0x801ef40) 0
+    std::iterator<std::random_access_iterator_tag, bool> (0x0x80b74d0) 0 empty
+
+Class std::_Bit_const_iterator
+   size=8 align=4
+   base size=8 base align=4
+std::_Bit_const_iterator (0x0x80c8200) 0
+  std::_Bit_iterator_base (0x0x80c8240) 0
+    std::iterator<std::random_access_iterator_tag, bool> (0x0x80b7a10) 0 empty
+
+Class std::is_error_condition_enum<std::_Bit_iterator>
+   size=1 align=1
+   base size=1 base align=1
+std::is_error_condition_enum<std::_Bit_iterator> (0x0x80c84c0) 0 empty
+  std::integral_constant<bool, false> (0x0x80e2070) 0 empty
+
+Class std::is_error_code_enum<std::_Bit_iterator>
+   size=1 align=1
+   base size=1 base align=1
+std::is_error_code_enum<std::_Bit_iterator> (0x0x80c8540) 0 empty
+  std::integral_constant<bool, false> (0x0x80e2118) 0 empty
+
+Class std::initializer_list<bool>
+   size=8 align=4
+   base size=8 base align=4
+std::initializer_list<bool> (0x0x80e27e0) 0
+
+Class std::__iterator_traits<std::_Bit_iterator, void>
+   size=1 align=1
+   base size=0 base align=1
+std::__iterator_traits<std::_Bit_iterator, void> (0x0x80e2af0) 0 empty
+
+Class std::iterator_traits<std::_Bit_iterator>
+   size=1 align=1
+   base size=1 base align=1
+std::iterator_traits<std::_Bit_iterator> (0x0x80c8940) 0 empty
+  std::__iterator_traits<std::_Bit_iterator, void> (0x0x80e2bd0) 0 empty
+
+Class std::iterator<std::random_access_iterator_tag, bool, int, std::_Bit_reference*, std::_Bit_reference>
+   size=1 align=1
+   base size=0 base align=1
+std::iterator<std::random_access_iterator_tag, bool, int, std::_Bit_reference*, std::_Bit_reference> (0x0x80e2c40) 0 empty
+
+Class std::reverse_iterator<std::_Bit_iterator>
+   size=8 align=4
+   base size=8 base align=4
+std::reverse_iterator<std::_Bit_iterator> (0x0x80c8980) 0
+  std::iterator<std::random_access_iterator_tag, bool, int, std::_Bit_reference*, std::_Bit_reference> (0x0x80e2c78) 0 empty
+
+Class std::__iterator_traits<std::_Bit_const_iterator, void>
+   size=1 align=1
+   base size=0 base align=1
+std::__iterator_traits<std::_Bit_const_iterator, void> (0x0x80e2d20) 0 empty
+
+Class std::iterator_traits<std::_Bit_const_iterator>
+   size=1 align=1
+   base size=1 base align=1
+std::iterator_traits<std::_Bit_const_iterator> (0x0x80c89c0) 0 empty
+  std::__iterator_traits<std::_Bit_const_iterator, void> (0x0x80e2e00) 0 empty
+
+Class std::iterator<std::random_access_iterator_tag, bool, int, const bool*, bool>
+   size=1 align=1
+   base size=0 base align=1
+std::iterator<std::random_access_iterator_tag, bool, int, const bool*, bool> (0x0x80e2e70) 0 empty
+
+Class std::reverse_iterator<std::_Bit_const_iterator>
+   size=8 align=4
+   base size=8 base align=4
+std::reverse_iterator<std::_Bit_const_iterator> (0x0x80c8a40) 0
+  std::iterator<std::random_access_iterator_tag, bool, int, const bool*, bool> (0x0x80e2ea8) 0 empty
+
+Class std::is_error_code_enum<const char*>
+   size=1 align=1
+   base size=1 base align=1
+std::is_error_code_enum<const char*> (0x0x80c8e00) 0 empty
+  std::integral_constant<bool, false> (0x0x815ac08) 0 empty
+
+Class std::is_error_code_enum<double>
+   size=1 align=1
+   base size=1 base align=1
+std::is_error_code_enum<double> (0x0x80c8e40) 0 empty
+  std::integral_constant<bool, false> (0x0x815ac40) 0 empty
+
+Class std::allocator_traits<std::allocator<Package*> >
+   size=1 align=1
+   base size=0 base align=1
+std::allocator_traits<std::allocator<Package*> > (0x0x815ace8) 0 empty
+
+Class __gnu_cxx::__alloc_traits<std::allocator<Package*> >
+   size=1 align=1
+   base size=1 base align=1
+__gnu_cxx::__alloc_traits<std::allocator<Package*> > (0x0x80c8f80) 0 empty
+  std::allocator_traits<std::allocator<Package*> > (0x0x815ad90) 0 empty
+
+Class __gnu_cxx::__alloc_traits<std::allocator<Package*> >::rebind<Package*>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__alloc_traits<std::allocator<Package*> >::rebind<Package*> (0x0x815aea8) 0 empty
+
+Class __gnu_cxx::new_allocator<Package*>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::new_allocator<Package*> (0x0x815af18) 0 empty
+
+Class std::allocator<Package*>
+   size=1 align=1
+   base size=1 base align=1
+std::allocator<Package*> (0x0x81a3180) 0 empty
+  __gnu_cxx::new_allocator<Package*> (0x0x815af50) 0 empty
+
+Class std::_Vector_base<Package*, std::allocator<Package*> >::_Vector_impl
+   size=12 align=4
+   base size=12 base align=4
+std::_Vector_base<Package*, std::allocator<Package*> >::_Vector_impl (0x0x81a3200) 0
+  std::allocator<Package*> (0x0x81a3240) 0 empty
+    __gnu_cxx::new_allocator<Package*> (0x0x815afc0) 0 empty
+
+Class std::_Vector_base<Package*, std::allocator<Package*> >
+   size=12 align=4
+   base size=12 base align=4
+std::_Vector_base<Package*, std::allocator<Package*> > (0x0x815acb0) 0
+
+Class std::vector<Package*>
+   size=12 align=4
+   base size=12 base align=4
+std::vector<Package*> (0x0x81a3300) 0
+  std::_Vector_base<Package*, std::allocator<Package*> > (0x0x815a770) 0
+
+Class std::is_array<std::allocator<Package*> >
+   size=1 align=1
+   base size=1 base align=1
+std::is_array<std::allocator<Package*> > (0x0x81a3580) 0 empty
+  std::integral_constant<bool, false> (0x0x81e3000) 0 empty
+
+Class std::remove_volatile<std::allocator<Package*> >
+   size=1 align=1
+   base size=0 base align=1
+std::remove_volatile<std::allocator<Package*> > (0x0x81e3070) 0 empty
+
+Class std::remove_const<std::allocator<Package*> >
+   size=1 align=1
+   base size=0 base align=1
+std::remove_const<std::allocator<Package*> > (0x0x81e30e0) 0 empty
+
+Class std::remove_cv<std::allocator<Package*> >
+   size=1 align=1
+   base size=0 base align=1
+std::remove_cv<std::allocator<Package*> > (0x0x81e3038) 0 empty
+
+Class std::__is_void_helper<std::allocator<Package*> >
+   size=1 align=1
+   base size=1 base align=1
+std::__is_void_helper<std::allocator<Package*> > (0x0x81a36c0) 0 empty
+  std::integral_constant<bool, false> (0x0x81e3118) 0 empty
+
+Class std::is_void<std::allocator<Package*> >
+   size=1 align=1
+   base size=1 base align=1
+std::is_void<std::allocator<Package*> > (0x0x81a3740) 0 empty
+  std::integral_constant<bool, false> (0x0x81e31c0) 0 empty
+
+Class std::__not_<std::is_void<std::allocator<Package*> > >
+   size=1 align=1
+   base size=1 base align=1
+std::__not_<std::is_void<std::allocator<Package*> > > (0x0x81a37c0) 0 empty
+  std::integral_constant<bool, true> (0x0x81e31f8) 0 empty
+
+Class std::conditional<true, std::__is_default_constructible_impl<std::allocator<Package*> >, std::__not_<std::is_void<std::allocator<Package*> > > >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<true, std::__is_default_constructible_impl<std::allocator<Package*> >, std::__not_<std::is_void<std::allocator<Package*> > > > (0x0x81e32a0) 0 empty
+
+Class std::__is_default_constructible_impl<std::allocator<Package*> >
+   size=1 align=1
+   base size=1 base align=1
+std::__is_default_constructible_impl<std::allocator<Package*> > (0x0x81a3880) 0 empty
+  std::__do_is_default_constructible_impl (0x0x81e32d8) 0 empty
+
+Class std::__and_<std::__not_<std::is_void<std::allocator<Package*> > >, std::__is_default_constructible_impl<std::allocator<Package*> > >
+   size=1 align=1
+   base size=1 base align=1
+std::__and_<std::__not_<std::is_void<std::allocator<Package*> > >, std::__is_default_constructible_impl<std::allocator<Package*> > > (0x0x81a3b00) 0 empty
+  std::__is_default_constructible_impl<std::allocator<Package*> > (0x0x81a3b40) 0 empty
+    std::__do_is_default_constructible_impl (0x0x81e3310) 0 empty
+
+Class std::__is_default_constructible_atom<std::allocator<Package*> >
+   size=1 align=1
+   base size=1 base align=1
+std::__is_default_constructible_atom<std::allocator<Package*> > (0x0x81a3c00) 0 empty
+  std::__and_<std::__not_<std::is_void<std::allocator<Package*> > >, std::__is_default_constructible_impl<std::allocator<Package*> > > (0x0x81a3c40) 0 empty
+    std::__is_default_constructible_impl<std::allocator<Package*> > (0x0x81a3c80) 0 empty
+      std::__do_is_default_constructible_impl (0x0x81e3348) 0 empty
+
+Class std::__is_default_constructible_safe<std::allocator<Package*>, false>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_default_constructible_safe<std::allocator<Package*>, false> (0x0x81a3dc0) 0 empty
+  std::integral_constant<bool, true> (0x0x81e3380) 0 empty
+
+Class std::is_default_constructible<std::allocator<Package*> >
+   size=1 align=1
+   base size=1 base align=1
+std::is_default_constructible<std::allocator<Package*> > (0x0x81a3e40) 0 empty
+  std::integral_constant<bool, true> (0x0x81e33b8) 0 empty
+
+Class std::conditional<true, std::__is_nt_default_constructible_impl<std::allocator<Package*>, false>, std::is_default_constructible<std::allocator<Package*> > >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<true, std::__is_nt_default_constructible_impl<std::allocator<Package*>, false>, std::is_default_constructible<std::allocator<Package*> > > (0x0x81e33f0) 0 empty
+
+Class std::__is_nt_default_constructible_atom<std::allocator<Package*> >
+   size=1 align=1
+   base size=1 base align=1
+std::__is_nt_default_constructible_atom<std::allocator<Package*> > (0x0x81a3f80) 0 empty
+  std::integral_constant<bool, true> (0x0x81e3428) 0 empty
+
+Class std::__is_nt_default_constructible_impl<std::allocator<Package*>, false>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_nt_default_constructible_impl<std::allocator<Package*>, false> (0x0x81eb000) 0 empty
+  std::__is_nt_default_constructible_atom<std::allocator<Package*> > (0x0x81eb040) 0 empty
+    std::integral_constant<bool, true> (0x0x81e3460) 0 empty
+
+Class std::__and_<std::is_default_constructible<std::allocator<Package*> >, std::__is_nt_default_constructible_impl<std::allocator<Package*>, false> >
+   size=1 align=1
+   base size=1 base align=1
+std::__and_<std::is_default_constructible<std::allocator<Package*> >, std::__is_nt_default_constructible_impl<std::allocator<Package*>, false> > (0x0x81eb0c0) 0 empty
+  std::__is_nt_default_constructible_impl<std::allocator<Package*>, false> (0x0x81eb100) 0 empty
+    std::__is_nt_default_constructible_atom<std::allocator<Package*> > (0x0x81eb140) 0 empty
+      std::integral_constant<bool, true> (0x0x81e3498) 0 empty
+
+Class std::is_nothrow_default_constructible<std::allocator<Package*> >
+   size=1 align=1
+   base size=1 base align=1
+std::is_nothrow_default_constructible<std::allocator<Package*> > (0x0x81eb1c0) 0 empty
+  std::__and_<std::is_default_constructible<std::allocator<Package*> >, std::__is_nt_default_constructible_impl<std::allocator<Package*>, false> > (0x0x81eb200) 0 empty
+    std::__is_nt_default_constructible_impl<std::allocator<Package*>, false> (0x0x81eb240) 0 empty
+      std::__is_nt_default_constructible_atom<std::allocator<Package*> > (0x0x81eb280) 0 empty
+        std::integral_constant<bool, true> (0x0x81e34d0) 0 empty
+
+Class std::iterator_traits<Package**>
+   size=1 align=1
+   base size=0 base align=1
+std::iterator_traits<Package**> (0x0x81e35b0) 0 empty
+
+Class __gnu_cxx::__normal_iterator<Package**, std::vector<Package*> >
+   size=4 align=4
+   base size=4 base align=4
+__gnu_cxx::__normal_iterator<Package**, std::vector<Package*> > (0x0x81e3540) 0
+
+Class std::__are_same<Package**, Package**>
+   size=1 align=1
+   base size=0 base align=1
+std::__are_same<Package**, Package**> (0x0x81e3620) 0 empty
+
+Class __gnu_cxx::__enable_if<true, std::vector<Package*> >
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__enable_if<true, std::vector<Package*> > (0x0x81e3658) 0 empty
+
+Class std::is_error_code_enum<__gnu_cxx::__normal_iterator<Package**, std::vector<Package*> > >
+   size=1 align=1
+   base size=1 base align=1
+std::is_error_code_enum<__gnu_cxx::__normal_iterator<Package**, std::vector<Package*> > > (0x0x81eb680) 0 empty
+  std::integral_constant<bool, false> (0x0x81e3738) 0 empty
+
+Class std::is_error_condition_enum<__gnu_cxx::__normal_iterator<Package**, std::vector<Package*> > >
+   size=1 align=1
+   base size=1 base align=1
+std::is_error_condition_enum<__gnu_cxx::__normal_iterator<Package**, std::vector<Package*> > > (0x0x81eb700) 0 empty
+  std::integral_constant<bool, false> (0x0x81e37a8) 0 empty
+
+Class std::is_error_code_enum<std::__cxx11::basic_string<char> >
+   size=1 align=1
+   base size=1 base align=1
+std::is_error_code_enum<std::__cxx11::basic_string<char> > (0x0x81eb780) 0 empty
+  std::integral_constant<bool, false> (0x0x81e3af0) 0 empty
+
+Class __gnu_cxx::__stoa(_TRet (*)(const _CharT*, _CharT**, _Base ...), const char*, const _CharT*, std::size_t*, _Base ...) [with _TRet = long int; _Ret = int; _CharT = char; _Base = {int}; std::size_t = unsigned int]::_Save_errno
+   size=4 align=4
+   base size=4 base align=4
+__gnu_cxx::__stoa(_TRet (*)(const _CharT*, _CharT**, _Base ...), const char*, const _CharT*, std::size_t*, _Base ...) [with _TRet = long int; _Ret = int; _CharT = char; _Base = {int}; std::size_t = unsigned int]::_Save_errno (0x0x81e3888) 0
+
+Class std::__are_same<int, int>
+   size=1 align=1
+   base size=0 base align=1
+std::__are_same<int, int> (0x0x81e3b28) 0 empty
+
+Class __gnu_cxx::__stoa(_TRet (*)(const _CharT*, _CharT**, _Base ...), const char*, const _CharT*, std::size_t*, _Base ...) [with _TRet = long int; _Ret = long int; _CharT = char; _Base = {int}; std::size_t = unsigned int]::_Save_errno
+   size=4 align=4
+   base size=4 base align=4
+__gnu_cxx::__stoa(_TRet (*)(const _CharT*, _CharT**, _Base ...), const char*, const _CharT*, std::size_t*, _Base ...) [with _TRet = long int; _Ret = long int; _CharT = char; _Base = {int}; std::size_t = unsigned int]::_Save_errno (0x0x81e3b98) 0
+
+Class std::__are_same<long int, int>
+   size=1 align=1
+   base size=0 base align=1
+std::__are_same<long int, int> (0x0x81e3e00) 0 empty
+
+Class __gnu_cxx::__stoa(_TRet (*)(const _CharT*, _CharT**, _Base ...), const char*, const _CharT*, std::size_t*, _Base ...) [with _TRet = long unsigned int; _Ret = long unsigned int; _CharT = char; _Base = {int}; std::size_t = unsigned int]::_Save_errno
+   size=4 align=4
+   base size=4 base align=4
+__gnu_cxx::__stoa(_TRet (*)(const _CharT*, _CharT**, _Base ...), const char*, const _CharT*, std::size_t*, _Base ...) [with _TRet = long unsigned int; _Ret = long unsigned int; _CharT = char; _Base = {int}; std::size_t = unsigned int]::_Save_errno (0x0x81e3e70) 0
+
+Class std::__are_same<long unsigned int, int>
+   size=1 align=1
+   base size=0 base align=1
+std::__are_same<long unsigned int, int> (0x0x82590e0) 0 empty
+
+Class __gnu_cxx::__stoa(_TRet (*)(const _CharT*, _CharT**, _Base ...), const char*, const _CharT*, std::size_t*, _Base ...) [with _TRet = long long int; _Ret = long long int; _CharT = char; _Base = {int}; std::size_t = unsigned int]::_Save_errno
+   size=4 align=4
+   base size=4 base align=4
+__gnu_cxx::__stoa(_TRet (*)(const _CharT*, _CharT**, _Base ...), const char*, const _CharT*, std::size_t*, _Base ...) [with _TRet = long long int; _Ret = long long int; _CharT = char; _Base = {int}; std::size_t = unsigned int]::_Save_errno (0x0x8259150) 0
+
+Class std::__are_same<long long int, int>
+   size=1 align=1
+   base size=0 base align=1
+std::__are_same<long long int, int> (0x0x82593b8) 0 empty
+
+Class __gnu_cxx::__stoa(_TRet (*)(const _CharT*, _CharT**, _Base ...), const char*, const _CharT*, std::size_t*, _Base ...) [with _TRet = long long unsigned int; _Ret = long long unsigned int; _CharT = char; _Base = {int}; std::size_t = unsigned int]::_Save_errno
+   size=4 align=4
+   base size=4 base align=4
+__gnu_cxx::__stoa(_TRet (*)(const _CharT*, _CharT**, _Base ...), const char*, const _CharT*, std::size_t*, _Base ...) [with _TRet = long long unsigned int; _Ret = long long unsigned int; _CharT = char; _Base = {int}; std::size_t = unsigned int]::_Save_errno (0x0x8259428) 0
+
+Class std::__are_same<long long unsigned int, int>
+   size=1 align=1
+   base size=0 base align=1
+std::__are_same<long long unsigned int, int> (0x0x8259690) 0 empty
+
+Class __gnu_cxx::__stoa(_TRet (*)(const _CharT*, _CharT**, _Base ...), const char*, const _CharT*, std::size_t*, _Base ...) [with _TRet = float; _Ret = float; _CharT = char; _Base = {}; std::size_t = unsigned int]::_Save_errno
+   size=4 align=4
+   base size=4 base align=4
+__gnu_cxx::__stoa(_TRet (*)(const _CharT*, _CharT**, _Base ...), const char*, const _CharT*, std::size_t*, _Base ...) [with _TRet = float; _Ret = float; _CharT = char; _Base = {}; std::size_t = unsigned int]::_Save_errno (0x0x8259700) 0
+
+Class std::__are_same<float, int>
+   size=1 align=1
+   base size=0 base align=1
+std::__are_same<float, int> (0x0x8259968) 0 empty
+
+Class __gnu_cxx::__stoa(_TRet (*)(const _CharT*, _CharT**, _Base ...), const char*, const _CharT*, std::size_t*, _Base ...) [with _TRet = double; _Ret = double; _CharT = char; _Base = {}; std::size_t = unsigned int]::_Save_errno
+   size=4 align=4
+   base size=4 base align=4
+__gnu_cxx::__stoa(_TRet (*)(const _CharT*, _CharT**, _Base ...), const char*, const _CharT*, std::size_t*, _Base ...) [with _TRet = double; _Ret = double; _CharT = char; _Base = {}; std::size_t = unsigned int]::_Save_errno (0x0x82599d8) 0
+
+Class std::__are_same<double, int>
+   size=1 align=1
+   base size=0 base align=1
+std::__are_same<double, int> (0x0x8259c40) 0 empty
+
+Class __gnu_cxx::__stoa(_TRet (*)(const _CharT*, _CharT**, _Base ...), const char*, const _CharT*, std::size_t*, _Base ...) [with _TRet = long double; _Ret = long double; _CharT = char; _Base = {}; std::size_t = unsigned int]::_Save_errno
+   size=4 align=4
+   base size=4 base align=4
+__gnu_cxx::__stoa(_TRet (*)(const _CharT*, _CharT**, _Base ...), const char*, const _CharT*, std::size_t*, _Base ...) [with _TRet = long double; _Ret = long double; _CharT = char; _Base = {}; std::size_t = unsigned int]::_Save_errno (0x0x8259cb0) 0
+
+Class std::__are_same<long double, int>
+   size=1 align=1
+   base size=0 base align=1
+std::__are_same<long double, int> (0x0x8259f18) 0 empty
+
+Class std::iterator_traits<char*>
+   size=1 align=1
+   base size=0 base align=1
+std::iterator_traits<char*> (0x0x8259f88) 0 empty
+
+Class std::remove_volatile<std::random_access_iterator_tag>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_volatile<std::random_access_iterator_tag> (0x0x828b000) 0 empty
+
+Class std::remove_const<std::random_access_iterator_tag>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_const<std::random_access_iterator_tag> (0x0x828b0e0) 0 empty
+
+Class std::remove_cv<std::random_access_iterator_tag>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_cv<std::random_access_iterator_tag> (0x0x8259fc0) 0 empty
+
+Class std::__is_void_helper<std::random_access_iterator_tag>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_void_helper<std::random_access_iterator_tag> (0x0x82743c0) 0 empty
+  std::integral_constant<bool, false> (0x0x828b188) 0 empty
+
+Class std::is_void<std::random_access_iterator_tag>
+   size=1 align=1
+   base size=1 base align=1
+std::is_void<std::random_access_iterator_tag> (0x0x8274440) 0 empty
+  std::integral_constant<bool, false> (0x0x828b230) 0 empty
+
+Class std::conditional<false, std::is_void<std::random_access_iterator_tag>, std::__or_<std::is_function<std::input_iterator_tag>, std::is_array<std::input_iterator_tag> > >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<false, std::is_void<std::random_access_iterator_tag>, std::__or_<std::is_function<std::input_iterator_tag>, std::is_array<std::input_iterator_tag> > > (0x0x828b268) 0 empty
+
+Class std::is_function<std::input_iterator_tag>
+   size=1 align=1
+   base size=1 base align=1
+std::is_function<std::input_iterator_tag> (0x0x8274500) 0 empty
+  std::integral_constant<bool, false> (0x0x828b2a0) 0 empty
+
+Class std::conditional<false, std::is_function<std::input_iterator_tag>, std::is_array<std::input_iterator_tag> >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<false, std::is_function<std::input_iterator_tag>, std::is_array<std::input_iterator_tag> > (0x0x828b2d8) 0 empty
+
+Class std::is_array<std::input_iterator_tag>
+   size=1 align=1
+   base size=1 base align=1
+std::is_array<std::input_iterator_tag> (0x0x82745c0) 0 empty
+  std::integral_constant<bool, false> (0x0x828b310) 0 empty
+
+Class std::__or_<std::is_function<std::input_iterator_tag>, std::is_array<std::input_iterator_tag> >
+   size=1 align=1
+   base size=1 base align=1
+std::__or_<std::is_function<std::input_iterator_tag>, std::is_array<std::input_iterator_tag> > (0x0x8274640) 0 empty
+  std::is_array<std::input_iterator_tag> (0x0x8274680) 0 empty
+    std::integral_constant<bool, false> (0x0x828b348) 0 empty
+
+Class std::__or_<std::is_void<std::random_access_iterator_tag>, std::is_function<std::input_iterator_tag>, std::is_array<std::input_iterator_tag> >
+   size=1 align=1
+   base size=1 base align=1
+std::__or_<std::is_void<std::random_access_iterator_tag>, std::is_function<std::input_iterator_tag>, std::is_array<std::input_iterator_tag> > (0x0x8274700) 0 empty
+  std::__or_<std::is_function<std::input_iterator_tag>, std::is_array<std::input_iterator_tag> > (0x0x8274740) 0 empty
+    std::is_array<std::input_iterator_tag> (0x0x8274780) 0 empty
+      std::integral_constant<bool, false> (0x0x828b380) 0 empty
+
+Class std::is_function<std::random_access_iterator_tag>
+   size=1 align=1
+   base size=1 base align=1
+std::is_function<std::random_access_iterator_tag> (0x0x8274900) 0 empty
+  std::integral_constant<bool, false> (0x0x828b3f0) 0 empty
+
+Class std::conditional<false, std::is_function<std::random_access_iterator_tag>, std::__or_<std::is_reference<std::random_access_iterator_tag>, std::is_void<std::random_access_iterator_tag> > >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<false, std::is_function<std::random_access_iterator_tag>, std::__or_<std::is_reference<std::random_access_iterator_tag>, std::is_void<std::random_access_iterator_tag> > > (0x0x828b498) 0 empty
+
+Class std::is_lvalue_reference<std::random_access_iterator_tag>
+   size=1 align=1
+   base size=1 base align=1
+std::is_lvalue_reference<std::random_access_iterator_tag> (0x0x82749c0) 0 empty
+  std::integral_constant<bool, false> (0x0x828b4d0) 0 empty
+
+Class std::conditional<false, std::is_lvalue_reference<std::random_access_iterator_tag>, std::is_rvalue_reference<std::random_access_iterator_tag> >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<false, std::is_lvalue_reference<std::random_access_iterator_tag>, std::is_rvalue_reference<std::random_access_iterator_tag> > (0x0x828b508) 0 empty
+
+Class std::is_rvalue_reference<std::random_access_iterator_tag>
+   size=1 align=1
+   base size=1 base align=1
+std::is_rvalue_reference<std::random_access_iterator_tag> (0x0x8274b00) 0 empty
+  std::integral_constant<bool, false> (0x0x828b540) 0 empty
+
+Class std::__or_<std::is_lvalue_reference<std::random_access_iterator_tag>, std::is_rvalue_reference<std::random_access_iterator_tag> >
+   size=1 align=1
+   base size=1 base align=1
+std::__or_<std::is_lvalue_reference<std::random_access_iterator_tag>, std::is_rvalue_reference<std::random_access_iterator_tag> > (0x0x8274c00) 0 empty
+  std::is_rvalue_reference<std::random_access_iterator_tag> (0x0x8274c40) 0 empty
+    std::integral_constant<bool, false> (0x0x828b578) 0 empty
+
+Class std::is_reference<std::random_access_iterator_tag>
+   size=1 align=1
+   base size=1 base align=1
+std::is_reference<std::random_access_iterator_tag> (0x0x8274d00) 0 empty
+  std::integral_constant<bool, false> (0x0x828b5b0) 0 empty
+
+Class std::conditional<false, std::is_reference<std::random_access_iterator_tag>, std::is_void<std::random_access_iterator_tag> >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<false, std::is_reference<std::random_access_iterator_tag>, std::is_void<std::random_access_iterator_tag> > (0x0x828b658) 0 empty
+
+Class std::__or_<std::is_reference<std::random_access_iterator_tag>, std::is_void<std::random_access_iterator_tag> >
+   size=1 align=1
+   base size=1 base align=1
+std::__or_<std::is_reference<std::random_access_iterator_tag>, std::is_void<std::random_access_iterator_tag> > (0x0x8274dc0) 0 empty
+  std::is_void<std::random_access_iterator_tag> (0x0x8274e00) 0 empty
+    std::integral_constant<bool, false> (0x0x828b690) 0 empty
+
+Class std::__or_<std::is_function<std::random_access_iterator_tag>, std::is_reference<std::random_access_iterator_tag>, std::is_void<std::random_access_iterator_tag> >
+   size=1 align=1
+   base size=1 base align=1
+std::__or_<std::is_function<std::random_access_iterator_tag>, std::is_reference<std::random_access_iterator_tag>, std::is_void<std::random_access_iterator_tag> > (0x0x8274e80) 0 empty
+  std::__or_<std::is_reference<std::random_access_iterator_tag>, std::is_void<std::random_access_iterator_tag> > (0x0x8274ec0) 0 empty
+    std::is_void<std::random_access_iterator_tag> (0x0x8274f00) 0 empty
+      std::integral_constant<bool, false> (0x0x828b6c8) 0 empty
+
+Class std::__not_<std::__or_<std::is_function<std::random_access_iterator_tag>, std::is_reference<std::random_access_iterator_tag>, std::is_void<std::random_access_iterator_tag> > >
+   size=1 align=1
+   base size=1 base align=1
+std::__not_<std::__or_<std::is_function<std::random_access_iterator_tag>, std::is_reference<std::random_access_iterator_tag>, std::is_void<std::random_access_iterator_tag> > > (0x0x8274f80) 0 empty
+  std::integral_constant<bool, true> (0x0x828b700) 0 empty
+
+Class std::is_object<std::random_access_iterator_tag>
+   size=1 align=1
+   base size=1 base align=1
+std::is_object<std::random_access_iterator_tag> (0x0x829e000) 0 empty
+  std::integral_constant<bool, true> (0x0x828b738) 0 empty
+
+Class std::conditional<true, std::is_object<std::random_access_iterator_tag>, std::is_reference<std::random_access_iterator_tag> >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<true, std::is_object<std::random_access_iterator_tag>, std::is_reference<std::random_access_iterator_tag> > (0x0x828b770) 0 empty
+
+Class std::__or_<std::is_object<std::random_access_iterator_tag>, std::is_reference<std::random_access_iterator_tag> >
+   size=1 align=1
+   base size=1 base align=1
+std::__or_<std::is_object<std::random_access_iterator_tag>, std::is_reference<std::random_access_iterator_tag> > (0x0x829e0c0) 0 empty
+  std::is_object<std::random_access_iterator_tag> (0x0x829e100) 0 empty
+    std::integral_constant<bool, true> (0x0x828b7a8) 0 empty
+
+Class std::__is_referenceable<std::random_access_iterator_tag>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_referenceable<std::random_access_iterator_tag> (0x0x829e180) 0 empty
+  std::integral_constant<bool, true> (0x0x828b7e0) 0 empty
+
+Class std::__add_rvalue_reference_helper<std::random_access_iterator_tag, true>
+   size=1 align=1
+   base size=0 base align=1
+std::__add_rvalue_reference_helper<std::random_access_iterator_tag, true> (0x0x828b818) 0 empty
+
+Class std::add_rvalue_reference<std::random_access_iterator_tag>
+   size=1 align=1
+   base size=1 base align=1
+std::add_rvalue_reference<std::random_access_iterator_tag> (0x0x829e2c0) 0 empty
+  std::__add_rvalue_reference_helper<std::random_access_iterator_tag, true> (0x0x828b850) 0 empty
+
+Class std::__is_convertible_helper<std::random_access_iterator_tag, std::input_iterator_tag, false>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_convertible_helper<std::random_access_iterator_tag, std::input_iterator_tag, false> (0x0x828b3b8) 0 empty
+
+Class std::is_convertible<std::random_access_iterator_tag, std::input_iterator_tag>
+   size=1 align=1
+   base size=1 base align=1
+std::is_convertible<std::random_access_iterator_tag, std::input_iterator_tag> (0x0x829e640) 0 empty
+  std::integral_constant<bool, true> (0x0x828b8c0) 0 empty
+
+Class std::remove_reference<std::allocator<char>&>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_reference<std::allocator<char>&> (0x0x828bb28) 0 empty
+
+Class __gnu_cxx::__stoa(_TRet (*)(const _CharT*, _CharT**, _Base ...), const char*, const _CharT*, std::size_t*, _Base ...) [with _TRet = long int; _Ret = int; _CharT = wchar_t; _Base = {int}; std::size_t = unsigned int]::_Save_errno
+   size=4 align=4
+   base size=4 base align=4
+__gnu_cxx::__stoa(_TRet (*)(const _CharT*, _CharT**, _Base ...), const char*, const _CharT*, std::size_t*, _Base ...) [with _TRet = long int; _Ret = int; _CharT = wchar_t; _Base = {int}; std::size_t = unsigned int]::_Save_errno (0x0x828bce8) 0
+
+Class __gnu_cxx::__stoa(_TRet (*)(const _CharT*, _CharT**, _Base ...), const char*, const _CharT*, std::size_t*, _Base ...) [with _TRet = long int; _Ret = long int; _CharT = wchar_t; _Base = {int}; std::size_t = unsigned int]::_Save_errno
+   size=4 align=4
+   base size=4 base align=4
+__gnu_cxx::__stoa(_TRet (*)(const _CharT*, _CharT**, _Base ...), const char*, const _CharT*, std::size_t*, _Base ...) [with _TRet = long int; _Ret = long int; _CharT = wchar_t; _Base = {int}; std::size_t = unsigned int]::_Save_errno (0x0x828bf88) 0
+
+Class __gnu_cxx::__stoa(_TRet (*)(const _CharT*, _CharT**, _Base ...), const char*, const _CharT*, std::size_t*, _Base ...) [with _TRet = long unsigned int; _Ret = long unsigned int; _CharT = wchar_t; _Base = {int}; std::size_t = unsigned int]::_Save_errno
+   size=4 align=4
+   base size=4 base align=4
+__gnu_cxx::__stoa(_TRet (*)(const _CharT*, _CharT**, _Base ...), const char*, const _CharT*, std::size_t*, _Base ...) [with _TRet = long unsigned int; _Ret = long unsigned int; _CharT = wchar_t; _Base = {int}; std::size_t = unsigned int]::_Save_errno (0x0x82b9230) 0
+
+Class __gnu_cxx::__stoa(_TRet (*)(const _CharT*, _CharT**, _Base ...), const char*, const _CharT*, std::size_t*, _Base ...) [with _TRet = long long int; _Ret = long long int; _CharT = wchar_t; _Base = {int}; std::size_t = unsigned int]::_Save_errno
+   size=4 align=4
+   base size=4 base align=4
+__gnu_cxx::__stoa(_TRet (*)(const _CharT*, _CharT**, _Base ...), const char*, const _CharT*, std::size_t*, _Base ...) [with _TRet = long long int; _Ret = long long int; _CharT = wchar_t; _Base = {int}; std::size_t = unsigned int]::_Save_errno (0x0x82b94d0) 0
+
+Class __gnu_cxx::__stoa(_TRet (*)(const _CharT*, _CharT**, _Base ...), const char*, const _CharT*, std::size_t*, _Base ...) [with _TRet = long long unsigned int; _Ret = long long unsigned int; _CharT = wchar_t; _Base = {int}; std::size_t = unsigned int]::_Save_errno
+   size=4 align=4
+   base size=4 base align=4
+__gnu_cxx::__stoa(_TRet (*)(const _CharT*, _CharT**, _Base ...), const char*, const _CharT*, std::size_t*, _Base ...) [with _TRet = long long unsigned int; _Ret = long long unsigned int; _CharT = wchar_t; _Base = {int}; std::size_t = unsigned int]::_Save_errno (0x0x82b9770) 0
+
+Class __gnu_cxx::__stoa(_TRet (*)(const _CharT*, _CharT**, _Base ...), const char*, const _CharT*, std::size_t*, _Base ...) [with _TRet = float; _Ret = float; _CharT = wchar_t; _Base = {}; std::size_t = unsigned int]::_Save_errno
+   size=4 align=4
+   base size=4 base align=4
+__gnu_cxx::__stoa(_TRet (*)(const _CharT*, _CharT**, _Base ...), const char*, const _CharT*, std::size_t*, _Base ...) [with _TRet = float; _Ret = float; _CharT = wchar_t; _Base = {}; std::size_t = unsigned int]::_Save_errno (0x0x82b9a10) 0
+
+Class __gnu_cxx::__stoa(_TRet (*)(const _CharT*, _CharT**, _Base ...), const char*, const _CharT*, std::size_t*, _Base ...) [with _TRet = double; _Ret = double; _CharT = wchar_t; _Base = {}; std::size_t = unsigned int]::_Save_errno
+   size=4 align=4
+   base size=4 base align=4
+__gnu_cxx::__stoa(_TRet (*)(const _CharT*, _CharT**, _Base ...), const char*, const _CharT*, std::size_t*, _Base ...) [with _TRet = double; _Ret = double; _CharT = wchar_t; _Base = {}; std::size_t = unsigned int]::_Save_errno (0x0x82b9cb0) 0
+
+Class __gnu_cxx::__stoa(_TRet (*)(const _CharT*, _CharT**, _Base ...), const char*, const _CharT*, std::size_t*, _Base ...) [with _TRet = long double; _Ret = long double; _CharT = wchar_t; _Base = {}; std::size_t = unsigned int]::_Save_errno
+   size=4 align=4
+   base size=4 base align=4
+__gnu_cxx::__stoa(_TRet (*)(const _CharT*, _CharT**, _Base ...), const char*, const _CharT*, std::size_t*, _Base ...) [with _TRet = long double; _Ret = long double; _CharT = wchar_t; _Base = {}; std::size_t = unsigned int]::_Save_errno (0x0x82b9f50) 0
+
+Class std::remove_reference<std::allocator<wchar_t>&>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_reference<std::allocator<wchar_t>&> (0x0x82e9b60) 0 empty
+
+Class std::remove_reference<std::allocator<char16_t>&>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_reference<std::allocator<char16_t>&> (0x0x8308268) 0 empty
+
+Class std::remove_reference<std::allocator<char32_t>&>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_reference<std::allocator<char32_t>&> (0x0x8308a10) 0 empty
+
+Class std::iterator_traits<const char*>
+   size=1 align=1
+   base size=0 base align=1
+std::iterator_traits<const char*> (0x0x8308d20) 0 empty
+
+Class __gnu_cxx::__normal_iterator<const char*, std::__cxx11::basic_string<char> >
+   size=4 align=4
+   base size=4 base align=4
+__gnu_cxx::__normal_iterator<const char*, std::__cxx11::basic_string<char> > (0x0x8308cb0) 0
+
+Class __gnu_cxx::__normal_iterator<char*, std::__cxx11::basic_string<char> >
+   size=4 align=4
+   base size=4 base align=4
+__gnu_cxx::__normal_iterator<char*, std::__cxx11::basic_string<char> > (0x0x8308dc8) 0
+
+Class std::remove_reference<std::__cxx11::basic_string<char>&>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_reference<std::__cxx11::basic_string<char>&> (0x0x8308e70) 0 empty
+
+Class std::is_error_condition_enum<std::allocator<char> >
+   size=1 align=1
+   base size=1 base align=1
+std::is_error_condition_enum<std::allocator<char> > (0x0x8334440) 0 empty
+  std::integral_constant<bool, false> (0x0x8338348) 0 empty
+
+Class std::is_error_code_enum<std::allocator<char> >
+   size=1 align=1
+   base size=1 base align=1
+std::is_error_code_enum<std::allocator<char> > (0x0x8334480) 0 empty
+  std::integral_constant<bool, false> (0x0x8338428) 0 empty
+
+Class std::__is_floating<int>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_floating<int> (0x0x8338658) 0 empty
+
+Class std::__traitor<std::__is_integer<int>, std::__is_floating<int> >
+   size=1 align=1
+   base size=0 base align=1
+std::__traitor<std::__is_integer<int>, std::__is_floating<int> > (0x0x8338620) 0 empty
+
+Class std::__is_arithmetic<int>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_arithmetic<int> (0x0x8334500) 0 empty
+  std::__traitor<std::__is_integer<int>, std::__is_floating<int> > (0x0x83386c8) 0 empty
+
+Class std::__is_pointer<int>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_pointer<int> (0x0x8338700) 0 empty
+
+Class std::__traitor<std::__is_arithmetic<int>, std::__is_pointer<int> >
+   size=1 align=1
+   base size=0 base align=1
+std::__traitor<std::__is_arithmetic<int>, std::__is_pointer<int> > (0x0x83385e8) 0 empty
+
+Class std::__is_scalar<int>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_scalar<int> (0x0x8334580) 0 empty
+  std::__traitor<std::__is_arithmetic<int>, std::__is_pointer<int> > (0x0x8338770) 0 empty
+
+Class __gnu_cxx::__enable_if<true, void>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__enable_if<true, void> (0x0x83387a8) 0 empty
+
+Class __gnu_cxx::__enable_if<false, void>
+   size=1 align=1
+   base size=0 base align=1
+__gnu_cxx::__enable_if<false, void> (0x0x83387e0) 0 empty
+
+Class std::remove_reference<Package*&>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_reference<Package*&> (0x0x8338c40) 0 empty
+
+Class std::remove_volatile<char>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_volatile<char> (0x0x835b0a8) 0 empty
+
+Class std::remove_const<char>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_const<char> (0x0x835b118) 0 empty
+
+Class std::remove_cv<char>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_cv<char> (0x0x835b070) 0 empty
+
+Class std::__is_void_helper<char>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_void_helper<char> (0x0x835a180) 0 empty
+  std::integral_constant<bool, false> (0x0x835b150) 0 empty
+
+Class std::is_void<char>
+   size=1 align=1
+   base size=1 base align=1
+std::is_void<char> (0x0x835a200) 0 empty
+  std::integral_constant<bool, false> (0x0x835b188) 0 empty
+
+Class std::conditional<false, std::__undefined, char>
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<false, std::__undefined, char> (0x0x835b1c0) 0 empty
+
+Class std::pointer_traits<char*>
+   size=1 align=1
+   base size=0 base align=1
+std::pointer_traits<char*> (0x0x835b038) 0 empty
+
+Class std::__is_integer<const char*>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_integer<const char*> (0x0x835b770) 0 empty
+
+Class std::remove_volatile<wchar_t>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_volatile<wchar_t> (0x0x835bb28) 0 empty
+
+Class std::remove_const<wchar_t>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_const<wchar_t> (0x0x835bb98) 0 empty
+
+Class std::remove_cv<wchar_t>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_cv<wchar_t> (0x0x835baf0) 0 empty
+
+Class std::__is_void_helper<wchar_t>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_void_helper<wchar_t> (0x0x835ad00) 0 empty
+  std::integral_constant<bool, false> (0x0x835bbd0) 0 empty
+
+Class std::is_void<wchar_t>
+   size=1 align=1
+   base size=1 base align=1
+std::is_void<wchar_t> (0x0x835ad80) 0 empty
+  std::integral_constant<bool, false> (0x0x835bc08) 0 empty
+
+Class std::conditional<false, std::__undefined, wchar_t>
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<false, std::__undefined, wchar_t> (0x0x835bc40) 0 empty
+
+Class std::pointer_traits<wchar_t*>
+   size=1 align=1
+   base size=0 base align=1
+std::pointer_traits<wchar_t*> (0x0x835bab8) 0 empty
+
+Class std::__is_integer<const wchar_t*>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_integer<const wchar_t*> (0x0x835be38) 0 empty
+
+Class std::remove_volatile<char16_t>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_volatile<char16_t> (0x0x837a380) 0 empty
+
+Class std::remove_const<char16_t>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_const<char16_t> (0x0x837a3f0) 0 empty
+
+Class std::remove_cv<char16_t>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_cv<char16_t> (0x0x837a348) 0 empty
+
+Class std::__is_void_helper<char16_t>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_void_helper<char16_t> (0x0x8374540) 0 empty
+  std::integral_constant<bool, false> (0x0x837a428) 0 empty
+
+Class std::is_void<char16_t>
+   size=1 align=1
+   base size=1 base align=1
+std::is_void<char16_t> (0x0x83745c0) 0 empty
+  std::integral_constant<bool, false> (0x0x837a460) 0 empty
+
+Class std::conditional<false, std::__undefined, char16_t>
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<false, std::__undefined, char16_t> (0x0x837a498) 0 empty
+
+Class std::pointer_traits<char16_t*>
+   size=1 align=1
+   base size=0 base align=1
+std::pointer_traits<char16_t*> (0x0x837a310) 0 empty
+
+Class std::__is_integer<const char16_t*>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_integer<const char16_t*> (0x0x837a6c8) 0 empty
+
+Class std::remove_volatile<char32_t>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_volatile<char32_t> (0x0x837ac08) 0 empty
+
+Class std::remove_const<char32_t>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_const<char32_t> (0x0x837ac78) 0 empty
+
+Class std::remove_cv<char32_t>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_cv<char32_t> (0x0x837abd0) 0 empty
+
+Class std::__is_void_helper<char32_t>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_void_helper<char32_t> (0x0x8374d80) 0 empty
+  std::integral_constant<bool, false> (0x0x837acb0) 0 empty
+
+Class std::is_void<char32_t>
+   size=1 align=1
+   base size=1 base align=1
+std::is_void<char32_t> (0x0x8374e00) 0 empty
+  std::integral_constant<bool, false> (0x0x837ace8) 0 empty
+
+Class std::conditional<false, std::__undefined, char32_t>
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<false, std::__undefined, char32_t> (0x0x837ad20) 0 empty
+
+Class std::pointer_traits<char32_t*>
+   size=1 align=1
+   base size=0 base align=1
+std::pointer_traits<char32_t*> (0x0x837ab98) 0 empty
+
+Class std::__is_integer<const char32_t*>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_integer<const char32_t*> (0x0x837af50) 0 empty
+
+Class std::__is_integer<char*>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_integer<char*> (0x0x8395380) 0 empty
+
+Class std::remove_reference<Package*>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_reference<Package*> (0x0x8395af0) 0 empty
+
+Class std::is_same<Package**, Package**>
+   size=1 align=1
+   base size=1 base align=1
+std::is_same<Package**, Package**> (0x0x8392dc0) 0 empty
+  std::integral_constant<bool, true> (0x0x8395bd0) 0 empty
+
+Class std::conditional<true, std::__not_<std::is_pointer<Package**> >, std::is_same<Package**, Package**> >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<true, std::__not_<std::is_pointer<Package**> >, std::is_same<Package**, Package**> > (0x0x8395c08) 0 empty
+
+Class std::remove_volatile<Package**>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_volatile<Package**> (0x0x8395c78) 0 empty
+
+Class std::remove_const<Package**>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_const<Package**> (0x0x8395ce8) 0 empty
+
+Class std::remove_cv<Package**>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_cv<Package**> (0x0x8395c40) 0 empty
+
+Class std::__is_pointer_helper<Package**>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_pointer_helper<Package**> (0x0x8392f40) 0 empty
+  std::integral_constant<bool, true> (0x0x8395d20) 0 empty
+
+Class std::is_pointer<Package**>
+   size=1 align=1
+   base size=1 base align=1
+std::is_pointer<Package**> (0x0x8392fc0) 0 empty
+  std::integral_constant<bool, true> (0x0x8395d58) 0 empty
+
+Class std::__not_<std::is_pointer<Package**> >
+   size=1 align=1
+   base size=1 base align=1
+std::__not_<std::is_pointer<Package**> > (0x0x83b5040) 0 empty
+  std::integral_constant<bool, false> (0x0x8395d90) 0 empty
+
+Class std::__and_<std::is_same<Package**, Package**>, std::__not_<std::is_pointer<Package**> > >
+   size=1 align=1
+   base size=1 base align=1
+std::__and_<std::is_same<Package**, Package**>, std::__not_<std::is_pointer<Package**> > > (0x0x83b50c0) 0 empty
+  std::__not_<std::is_pointer<Package**> > (0x0x83b5100) 0 empty
+    std::integral_constant<bool, false> (0x0x8395dc8) 0 empty
+
+Class std::remove_volatile<const char>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_volatile<const char> (0x0x83bb150) 0 empty
+
+Class std::remove_const<const char>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_const<const char> (0x0x83bb1c0) 0 empty
+
+Class std::remove_cv<const char>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_cv<const char> (0x0x83bb118) 0 empty
+
+Class std::is_void<const char>
+   size=1 align=1
+   base size=1 base align=1
+std::is_void<const char> (0x0x83b5540) 0 empty
+  std::integral_constant<bool, false> (0x0x83bb1f8) 0 empty
+
+Class std::conditional<false, std::__undefined, const char>
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<false, std::__undefined, const char> (0x0x83bb230) 0 empty
+
+Class std::pointer_traits<const char*>
+   size=1 align=1
+   base size=0 base align=1
+std::pointer_traits<const char*> (0x0x83bb0e0) 0 empty
+
+Class std::iterator_traits<const wchar_t*>
+   size=1 align=1
+   base size=0 base align=1
+std::iterator_traits<const wchar_t*> (0x0x83bb498) 0 empty
+
+Class std::remove_volatile<const wchar_t>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_volatile<const wchar_t> (0x0x83bb620) 0 empty
+
+Class std::remove_const<const wchar_t>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_const<const wchar_t> (0x0x83bb690) 0 empty
+
+Class std::remove_cv<const wchar_t>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_cv<const wchar_t> (0x0x83bb5e8) 0 empty
+
+Class std::is_void<const wchar_t>
+   size=1 align=1
+   base size=1 base align=1
+std::is_void<const wchar_t> (0x0x83b5fc0) 0 empty
+  std::integral_constant<bool, false> (0x0x83bb6c8) 0 empty
+
+Class std::conditional<false, std::__undefined, const wchar_t>
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<false, std::__undefined, const wchar_t> (0x0x83bb700) 0 empty
+
+Class std::pointer_traits<const wchar_t*>
+   size=1 align=1
+   base size=0 base align=1
+std::pointer_traits<const wchar_t*> (0x0x83bb5b0) 0 empty
+
+Class std::iterator_traits<const char16_t*>
+   size=1 align=1
+   base size=0 base align=1
+std::iterator_traits<const char16_t*> (0x0x83bb8c0) 0 empty
+
+Class std::remove_volatile<const char16_t>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_volatile<const char16_t> (0x0x83bba48) 0 empty
+
+Class std::remove_const<const char16_t>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_const<const char16_t> (0x0x83bbab8) 0 empty
+
+Class std::remove_cv<const char16_t>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_cv<const char16_t> (0x0x83bba10) 0 empty
+
+Class std::is_void<const char16_t>
+   size=1 align=1
+   base size=1 base align=1
+std::is_void<const char16_t> (0x0x83cd600) 0 empty
+  std::integral_constant<bool, false> (0x0x83bbaf0) 0 empty
+
+Class std::conditional<false, std::__undefined, const char16_t>
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<false, std::__undefined, const char16_t> (0x0x83bbb28) 0 empty
+
+Class std::pointer_traits<const char16_t*>
+   size=1 align=1
+   base size=0 base align=1
+std::pointer_traits<const char16_t*> (0x0x83bb9d8) 0 empty
+
+Class std::iterator_traits<const char32_t*>
+   size=1 align=1
+   base size=0 base align=1
+std::iterator_traits<const char32_t*> (0x0x83bbce8) 0 empty
+
+Class std::remove_volatile<const char32_t>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_volatile<const char32_t> (0x0x83bbe70) 0 empty
+
+Class std::remove_const<const char32_t>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_const<const char32_t> (0x0x83bbee0) 0 empty
+
+Class std::remove_cv<const char32_t>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_cv<const char32_t> (0x0x83bbe38) 0 empty
+
+Class std::is_void<const char32_t>
+   size=1 align=1
+   base size=1 base align=1
+std::is_void<const char32_t> (0x0x83cdc40) 0 empty
+  std::integral_constant<bool, false> (0x0x83bbf18) 0 empty
+
+Class std::conditional<false, std::__undefined, const char32_t>
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<false, std::__undefined, const char32_t> (0x0x83bbf50) 0 empty
+
+Class std::pointer_traits<const char32_t*>
+   size=1 align=1
+   base size=0 base align=1
+std::pointer_traits<const char32_t*> (0x0x83bbe00) 0 empty
+
+Class __gnu_cxx::__normal_iterator<const wchar_t*, std::__cxx11::basic_string<wchar_t> >
+   size=4 align=4
+   base size=4 base align=4
+__gnu_cxx::__normal_iterator<const wchar_t*, std::__cxx11::basic_string<wchar_t> > (0x0x83e6b60) 0
+
+Class std::iterator_traits<wchar_t*>
+   size=1 align=1
+   base size=0 base align=1
+std::iterator_traits<wchar_t*> (0x0x83e6c78) 0 empty
+
+Class __gnu_cxx::__normal_iterator<wchar_t*, std::__cxx11::basic_string<wchar_t> >
+   size=4 align=4
+   base size=4 base align=4
+__gnu_cxx::__normal_iterator<wchar_t*, std::__cxx11::basic_string<wchar_t> > (0x0x83e6c08) 0
+
+Class __gnu_cxx::__normal_iterator<const char16_t*, std::__cxx11::basic_string<char16_t> >
+   size=4 align=4
+   base size=4 base align=4
+__gnu_cxx::__normal_iterator<const char16_t*, std::__cxx11::basic_string<char16_t> > (0x0x83e65b0) 0
+
+Class std::iterator_traits<char16_t*>
+   size=1 align=1
+   base size=0 base align=1
+std::iterator_traits<char16_t*> (0x0x83e68c0) 0 empty
+
+Class __gnu_cxx::__normal_iterator<char16_t*, std::__cxx11::basic_string<char16_t> >
+   size=4 align=4
+   base size=4 base align=4
+__gnu_cxx::__normal_iterator<char16_t*, std::__cxx11::basic_string<char16_t> > (0x0x83e65e8) 0
+
+Class __gnu_cxx::__normal_iterator<const char32_t*, std::__cxx11::basic_string<char32_t> >
+   size=4 align=4
+   base size=4 base align=4
+__gnu_cxx::__normal_iterator<const char32_t*, std::__cxx11::basic_string<char32_t> > (0x0x8426188) 0
+
+Class std::iterator_traits<char32_t*>
+   size=1 align=1
+   base size=0 base align=1
+std::iterator_traits<char32_t*> (0x0x84262a0) 0 empty
+
+Class __gnu_cxx::__normal_iterator<char32_t*, std::__cxx11::basic_string<char32_t> >
+   size=4 align=4
+   base size=4 base align=4
+__gnu_cxx::__normal_iterator<char32_t*, std::__cxx11::basic_string<char32_t> > (0x0x8426230) 0
+
+Class std::is_function<Package*>
+   size=1 align=1
+   base size=1 base align=1
+std::is_function<Package*> (0x0x8428900) 0 empty
+  std::integral_constant<bool, false> (0x0x8426a48) 0 empty
+
+Class std::conditional<false, std::is_function<Package*>, std::__or_<std::is_reference<Package*>, std::is_void<Package*> > >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<false, std::is_function<Package*>, std::__or_<std::is_reference<Package*>, std::is_void<Package*> > > (0x0x8426a80) 0 empty
+
+Class std::is_lvalue_reference<Package*>
+   size=1 align=1
+   base size=1 base align=1
+std::is_lvalue_reference<Package*> (0x0x8428940) 0 empty
+  std::integral_constant<bool, false> (0x0x8426ab8) 0 empty
+
+Class std::conditional<false, std::is_lvalue_reference<Package*>, std::is_rvalue_reference<Package*> >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<false, std::is_lvalue_reference<Package*>, std::is_rvalue_reference<Package*> > (0x0x8426af0) 0 empty
+
+Class std::is_rvalue_reference<Package*>
+   size=1 align=1
+   base size=1 base align=1
+std::is_rvalue_reference<Package*> (0x0x8428a00) 0 empty
+  std::integral_constant<bool, false> (0x0x8426b28) 0 empty
+
+Class std::__or_<std::is_lvalue_reference<Package*>, std::is_rvalue_reference<Package*> >
+   size=1 align=1
+   base size=1 base align=1
+std::__or_<std::is_lvalue_reference<Package*>, std::is_rvalue_reference<Package*> > (0x0x8428a80) 0 empty
+  std::is_rvalue_reference<Package*> (0x0x8428ac0) 0 empty
+    std::integral_constant<bool, false> (0x0x8426b60) 0 empty
+
+Class std::is_reference<Package*>
+   size=1 align=1
+   base size=1 base align=1
+std::is_reference<Package*> (0x0x8428b40) 0 empty
+  std::integral_constant<bool, false> (0x0x8426b98) 0 empty
+
+Class std::conditional<false, std::is_reference<Package*>, std::is_void<Package*> >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<false, std::is_reference<Package*>, std::is_void<Package*> > (0x0x8426bd0) 0 empty
+
+Class std::remove_volatile<Package*>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_volatile<Package*> (0x0x8426c40) 0 empty
+
+Class std::remove_const<Package*>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_const<Package*> (0x0x8426cb0) 0 empty
+
+Class std::remove_cv<Package*>
+   size=1 align=1
+   base size=0 base align=1
+std::remove_cv<Package*> (0x0x8426c08) 0 empty
+
+Class std::__is_void_helper<Package*>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_void_helper<Package*> (0x0x8428cc0) 0 empty
+  std::integral_constant<bool, false> (0x0x8426ce8) 0 empty
+
+Class std::is_void<Package*>
+   size=1 align=1
+   base size=1 base align=1
+std::is_void<Package*> (0x0x8428d40) 0 empty
+  std::integral_constant<bool, false> (0x0x8426d20) 0 empty
+
+Class std::__or_<std::is_reference<Package*>, std::is_void<Package*> >
+   size=1 align=1
+   base size=1 base align=1
+std::__or_<std::is_reference<Package*>, std::is_void<Package*> > (0x0x8428dc0) 0 empty
+  std::is_void<Package*> (0x0x8428e00) 0 empty
+    std::integral_constant<bool, false> (0x0x8426d58) 0 empty
+
+Class std::__or_<std::is_function<Package*>, std::is_reference<Package*>, std::is_void<Package*> >
+   size=1 align=1
+   base size=1 base align=1
+std::__or_<std::is_function<Package*>, std::is_reference<Package*>, std::is_void<Package*> > (0x0x8428e80) 0 empty
+  std::__or_<std::is_reference<Package*>, std::is_void<Package*> > (0x0x8428ec0) 0 empty
+    std::is_void<Package*> (0x0x8428f00) 0 empty
+      std::integral_constant<bool, false> (0x0x8426d90) 0 empty
+
+Class std::__not_<std::__or_<std::is_function<Package*>, std::is_reference<Package*>, std::is_void<Package*> > >
+   size=1 align=1
+   base size=1 base align=1
+std::__not_<std::__or_<std::is_function<Package*>, std::is_reference<Package*>, std::is_void<Package*> > > (0x0x8428f80) 0 empty
+  std::integral_constant<bool, true> (0x0x8426dc8) 0 empty
+
+Class std::is_object<Package*>
+   size=1 align=1
+   base size=1 base align=1
+std::is_object<Package*> (0x0x8453000) 0 empty
+  std::integral_constant<bool, true> (0x0x8426e00) 0 empty
+
+Class std::conditional<true, std::is_object<Package*>, std::is_reference<Package*> >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<true, std::is_object<Package*>, std::is_reference<Package*> > (0x0x8426e38) 0 empty
+
+Class std::__or_<std::is_object<Package*>, std::is_reference<Package*> >
+   size=1 align=1
+   base size=1 base align=1
+std::__or_<std::is_object<Package*>, std::is_reference<Package*> > (0x0x84530c0) 0 empty
+  std::is_object<Package*> (0x0x8453100) 0 empty
+    std::integral_constant<bool, true> (0x0x8426e70) 0 empty
+
+Class std::__is_referenceable<Package*>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_referenceable<Package*> (0x0x8453180) 0 empty
+  std::integral_constant<bool, true> (0x0x8426ea8) 0 empty
+
+Class std::conditional<false, std::__is_direct_constructible_ref_cast<Package*, Package*&&>, std::__is_direct_constructible_new_safe<Package*, Package*&&> >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<false, std::__is_direct_constructible_ref_cast<Package*, Package*&&>, std::__is_direct_constructible_new_safe<Package*, Package*&&> > (0x0x8426ee0) 0 empty
+
+Class std::conditional<false, std::is_void<Package*>, std::__or_<std::__is_array_unknown_bounds<Package*>, std::is_function<Package*> > >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<false, std::is_void<Package*>, std::__or_<std::__is_array_unknown_bounds<Package*>, std::is_function<Package*> > > (0x0x8426f18) 0 empty
+
+Class std::is_array<Package*>
+   size=1 align=1
+   base size=1 base align=1
+std::is_array<Package*> (0x0x8453280) 0 empty
+  std::integral_constant<bool, false> (0x0x8426f50) 0 empty
+
+Class std::conditional<false, std::__not_<std::extent<Package*, 0u> >, std::is_array<Package*> >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<false, std::__not_<std::extent<Package*, 0u> >, std::is_array<Package*> > (0x0x8426f88) 0 empty
+
+Class std::__and_<std::is_array<Package*>, std::__not_<std::extent<Package*, 0u> > >
+   size=1 align=1
+   base size=1 base align=1
+std::__and_<std::is_array<Package*>, std::__not_<std::extent<Package*, 0u> > > (0x0x8453340) 0 empty
+  std::is_array<Package*> (0x0x8453380) 0 empty
+    std::integral_constant<bool, false> (0x0x8426fc0) 0 empty
+
+Class std::__is_array_unknown_bounds<Package*>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_array_unknown_bounds<Package*> (0x0x8453400) 0 empty
+  std::__and_<std::is_array<Package*>, std::__not_<std::extent<Package*, 0u> > > (0x0x8453440) 0 empty
+    std::is_array<Package*> (0x0x8453480) 0 empty
+      std::integral_constant<bool, false> (0x0x8426150) 0 empty
+
+Class std::conditional<false, std::__is_array_unknown_bounds<Package*>, std::is_function<Package*> >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<false, std::__is_array_unknown_bounds<Package*>, std::is_function<Package*> > (0x0x84261c0) 0 empty
+
+Class std::__or_<std::__is_array_unknown_bounds<Package*>, std::is_function<Package*> >
+   size=1 align=1
+   base size=1 base align=1
+std::__or_<std::__is_array_unknown_bounds<Package*>, std::is_function<Package*> > (0x0x8453540) 0 empty
+  std::is_function<Package*> (0x0x8453580) 0 empty
+    std::integral_constant<bool, false> (0x0x84261f8) 0 empty
+
+Class std::__or_<std::is_void<Package*>, std::__is_array_unknown_bounds<Package*>, std::is_function<Package*> >
+   size=1 align=1
+   base size=1 base align=1
+std::__or_<std::is_void<Package*>, std::__is_array_unknown_bounds<Package*>, std::is_function<Package*> > (0x0x8453600) 0 empty
+  std::__or_<std::__is_array_unknown_bounds<Package*>, std::is_function<Package*> > (0x0x8453640) 0 empty
+    std::is_function<Package*> (0x0x8453680) 0 empty
+      std::integral_constant<bool, false> (0x0x84262d8) 0 empty
+
+Class std::conditional<false, std::is_reference<Package*>, std::is_scalar<Package*> >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<false, std::is_reference<Package*>, std::is_scalar<Package*> > (0x0x8426310) 0 empty
+
+Class std::__is_integral_helper<Package*>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_integral_helper<Package*> (0x0x8453740) 0 empty
+  std::integral_constant<bool, false> (0x0x8426540) 0 empty
+
+Class std::is_integral<Package*>
+   size=1 align=1
+   base size=1 base align=1
+std::is_integral<Package*> (0x0x84537c0) 0 empty
+  std::integral_constant<bool, false> (0x0x8467000) 0 empty
+
+Class std::conditional<false, std::is_integral<Package*>, std::is_floating_point<Package*> >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<false, std::is_integral<Package*>, std::is_floating_point<Package*> > (0x0x8467038) 0 empty
+
+Class std::__is_floating_point_helper<Package*>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_floating_point_helper<Package*> (0x0x8453880) 0 empty
+  std::integral_constant<bool, false> (0x0x8467070) 0 empty
+
+Class std::is_floating_point<Package*>
+   size=1 align=1
+   base size=1 base align=1
+std::is_floating_point<Package*> (0x0x8453900) 0 empty
+  std::integral_constant<bool, false> (0x0x84670a8) 0 empty
+
+Class std::__or_<std::is_integral<Package*>, std::is_floating_point<Package*> >
+   size=1 align=1
+   base size=1 base align=1
+std::__or_<std::is_integral<Package*>, std::is_floating_point<Package*> > (0x0x8453980) 0 empty
+  std::is_floating_point<Package*> (0x0x84539c0) 0 empty
+    std::integral_constant<bool, false> (0x0x84670e0) 0 empty
+
+Class std::is_arithmetic<Package*>
+   size=1 align=1
+   base size=1 base align=1
+std::is_arithmetic<Package*> (0x0x8453a40) 0 empty
+  std::integral_constant<bool, false> (0x0x8467118) 0 empty
+
+Class std::conditional<false, std::is_arithmetic<Package*>, std::__or_<std::is_enum<Package*>, std::is_pointer<Package*>, std::is_member_pointer<Package*>, std::is_null_pointer<Package*> > >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<false, std::is_arithmetic<Package*>, std::__or_<std::is_enum<Package*>, std::is_pointer<Package*>, std::is_member_pointer<Package*>, std::is_null_pointer<Package*> > > (0x0x8467150) 0 empty
+
+Class std::is_enum<Package*>
+   size=1 align=1
+   base size=1 base align=1
+std::is_enum<Package*> (0x0x8453b00) 0 empty
+  std::integral_constant<bool, false> (0x0x8467188) 0 empty
+
+Class std::conditional<false, std::is_enum<Package*>, std::__or_<std::is_pointer<Package*>, std::is_member_pointer<Package*>, std::is_null_pointer<Package*> > >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<false, std::is_enum<Package*>, std::__or_<std::is_pointer<Package*>, std::is_member_pointer<Package*>, std::is_null_pointer<Package*> > > (0x0x84671c0) 0 empty
+
+Class std::__is_pointer_helper<Package*>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_pointer_helper<Package*> (0x0x8453bc0) 0 empty
+  std::integral_constant<bool, true> (0x0x84671f8) 0 empty
+
+Class std::is_pointer<Package*>
+   size=1 align=1
+   base size=1 base align=1
+std::is_pointer<Package*> (0x0x8453c40) 0 empty
+  std::integral_constant<bool, true> (0x0x8467230) 0 empty
+
+Class std::conditional<true, std::is_pointer<Package*>, std::__or_<std::is_member_pointer<Package*>, std::is_null_pointer<Package*> > >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<true, std::is_pointer<Package*>, std::__or_<std::is_member_pointer<Package*>, std::is_null_pointer<Package*> > > (0x0x8467268) 0 empty
+
+Class std::__or_<std::is_pointer<Package*>, std::is_member_pointer<Package*>, std::is_null_pointer<Package*> >
+   size=1 align=1
+   base size=1 base align=1
+std::__or_<std::is_pointer<Package*>, std::is_member_pointer<Package*>, std::is_null_pointer<Package*> > (0x0x8453d00) 0 empty
+  std::is_pointer<Package*> (0x0x8453d40) 0 empty
+    std::integral_constant<bool, true> (0x0x84672a0) 0 empty
+
+Class std::__or_<std::is_enum<Package*>, std::is_pointer<Package*>, std::is_member_pointer<Package*>, std::is_null_pointer<Package*> >
+   size=1 align=1
+   base size=1 base align=1
+std::__or_<std::is_enum<Package*>, std::is_pointer<Package*>, std::is_member_pointer<Package*>, std::is_null_pointer<Package*> > (0x0x8453dc0) 0 empty
+  std::__or_<std::is_pointer<Package*>, std::is_member_pointer<Package*>, std::is_null_pointer<Package*> > (0x0x8453e00) 0 empty
+    std::is_pointer<Package*> (0x0x8453e40) 0 empty
+      std::integral_constant<bool, true> (0x0x84672d8) 0 empty
+
+Class std::__or_<std::is_arithmetic<Package*>, std::is_enum<Package*>, std::is_pointer<Package*>, std::is_member_pointer<Package*>, std::is_null_pointer<Package*> >
+   size=1 align=1
+   base size=1 base align=1
+std::__or_<std::is_arithmetic<Package*>, std::is_enum<Package*>, std::is_pointer<Package*>, std::is_member_pointer<Package*>, std::is_null_pointer<Package*> > (0x0x8453ec0) 0 empty
+  std::__or_<std::is_enum<Package*>, std::is_pointer<Package*>, std::is_member_pointer<Package*>, std::is_null_pointer<Package*> > (0x0x8453f00) 0 empty
+    std::__or_<std::is_pointer<Package*>, std::is_member_pointer<Package*>, std::is_null_pointer<Package*> > (0x0x8453f40) 0 empty
+      std::is_pointer<Package*> (0x0x8453f80) 0 empty
+        std::integral_constant<bool, true> (0x0x8467310) 0 empty
+
+Class std::is_scalar<Package*>
+   size=1 align=1
+   base size=1 base align=1
+std::is_scalar<Package*> (0x0x8471000) 0 empty
+  std::integral_constant<bool, true> (0x0x8467348) 0 empty
+
+Class std::__or_<std::is_reference<Package*>, std::is_scalar<Package*> >
+   size=1 align=1
+   base size=1 base align=1
+std::__or_<std::is_reference<Package*>, std::is_scalar<Package*> > (0x0x8471080) 0 empty
+  std::is_scalar<Package*> (0x0x84710c0) 0 empty
+    std::integral_constant<bool, true> (0x0x8467380) 0 empty
+
+Class std::__is_destructible_safe<Package*, false, true>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_destructible_safe<Package*, false, true> (0x0x8471140) 0 empty
+  std::integral_constant<bool, true> (0x0x84673b8) 0 empty
+
+Class std::is_destructible<Package*>
+   size=1 align=1
+   base size=1 base align=1
+std::is_destructible<Package*> (0x0x84711c0) 0 empty
+  std::integral_constant<bool, true> (0x0x8467460) 0 empty
+
+Class std::conditional<true, std::__is_direct_constructible_impl<Package*, Package*&&>, std::is_destructible<Package*> >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<true, std::__is_direct_constructible_impl<Package*, Package*&&>, std::is_destructible<Package*> > (0x0x8467498) 0 empty
+
+Class std::is_function<Package*&&>
+   size=1 align=1
+   base size=1 base align=1
+std::is_function<Package*&&> (0x0x84713c0) 0 empty
+  std::integral_constant<bool, false> (0x0x8467508) 0 empty
+
+Class std::conditional<false, std::is_function<Package*&&>, std::__or_<std::is_reference<Package*&&>, std::is_void<Package*&&> > >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<false, std::is_function<Package*&&>, std::__or_<std::is_reference<Package*&&>, std::is_void<Package*&&> > > (0x0x8467540) 0 empty
+
+Class std::is_lvalue_reference<Package*&&>
+   size=1 align=1
+   base size=1 base align=1
+std::is_lvalue_reference<Package*&&> (0x0x8471480) 0 empty
+  std::integral_constant<bool, false> (0x0x8467578) 0 empty
+
+Class std::conditional<false, std::is_lvalue_reference<Package*&&>, std::is_rvalue_reference<Package*&&> >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<false, std::is_lvalue_reference<Package*&&>, std::is_rvalue_reference<Package*&&> > (0x0x84675b0) 0 empty
+
+Class std::is_rvalue_reference<Package*&&>
+   size=1 align=1
+   base size=1 base align=1
+std::is_rvalue_reference<Package*&&> (0x0x8471540) 0 empty
+  std::integral_constant<bool, true> (0x0x84675e8) 0 empty
+
+Class std::__or_<std::is_lvalue_reference<Package*&&>, std::is_rvalue_reference<Package*&&> >
+   size=1 align=1
+   base size=1 base align=1
+std::__or_<std::is_lvalue_reference<Package*&&>, std::is_rvalue_reference<Package*&&> > (0x0x84715c0) 0 empty
+  std::is_rvalue_reference<Package*&&> (0x0x8471600) 0 empty
+    std::integral_constant<bool, true> (0x0x8467620) 0 empty
+
+Class std::is_reference<Package*&&>
+   size=1 align=1
+   base size=1 base align=1
+std::is_reference<Package*&&> (0x0x8471680) 0 empty
+  std::integral_constant<bool, true> (0x0x8467658) 0 empty
+
+Class std::conditional<true, std::is_reference<Package*&&>, std::is_void<Package*&&> >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<true, std::is_reference<Package*&&>, std::is_void<Package*&&> > (0x0x8467690) 0 empty
+
+Class std::__or_<std::is_reference<Package*&&>, std::is_void<Package*&&> >
+   size=1 align=1
+   base size=1 base align=1
+std::__or_<std::is_reference<Package*&&>, std::is_void<Package*&&> > (0x0x8471740) 0 empty
+  std::is_reference<Package*&&> (0x0x8471780) 0 empty
+    std::integral_constant<bool, true> (0x0x84676c8) 0 empty
+
+Class std::__or_<std::is_function<Package*&&>, std::is_reference<Package*&&>, std::is_void<Package*&&> >
+   size=1 align=1
+   base size=1 base align=1
+std::__or_<std::is_function<Package*&&>, std::is_reference<Package*&&>, std::is_void<Package*&&> > (0x0x8471800) 0 empty
+  std::__or_<std::is_reference<Package*&&>, std::is_void<Package*&&> > (0x0x8471840) 0 empty
+    std::is_reference<Package*&&> (0x0x8471880) 0 empty
+      std::integral_constant<bool, true> (0x0x8467700) 0 empty
+
+Class std::__not_<std::__or_<std::is_function<Package*&&>, std::is_reference<Package*&&>, std::is_void<Package*&&> > >
+   size=1 align=1
+   base size=1 base align=1
+std::__not_<std::__or_<std::is_function<Package*&&>, std::is_reference<Package*&&>, std::is_void<Package*&&> > > (0x0x8471900) 0 empty
+  std::integral_constant<bool, false> (0x0x8467738) 0 empty
+
+Class std::is_object<Package*&&>
+   size=1 align=1
+   base size=1 base align=1
+std::is_object<Package*&&> (0x0x8471980) 0 empty
+  std::integral_constant<bool, false> (0x0x8467770) 0 empty
+
+Class std::conditional<false, std::is_object<Package*&&>, std::is_reference<Package*&&> >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<false, std::is_object<Package*&&>, std::is_reference<Package*&&> > (0x0x84677a8) 0 empty
+
+Class std::__or_<std::is_object<Package*&&>, std::is_reference<Package*&&> >
+   size=1 align=1
+   base size=1 base align=1
+std::__or_<std::is_object<Package*&&>, std::is_reference<Package*&&> > (0x0x8471a40) 0 empty
+  std::is_reference<Package*&&> (0x0x8471a80) 0 empty
+    std::integral_constant<bool, true> (0x0x84677e0) 0 empty
+
+Class std::__is_referenceable<Package*&&>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_referenceable<Package*&&> (0x0x8471b00) 0 empty
+  std::integral_constant<bool, true> (0x0x8467818) 0 empty
+
+Class std::__add_rvalue_reference_helper<Package*&&, true>
+   size=1 align=1
+   base size=0 base align=1
+std::__add_rvalue_reference_helper<Package*&&, true> (0x0x8467850) 0 empty
+
+Class std::add_rvalue_reference<Package*&&>
+   size=1 align=1
+   base size=1 base align=1
+std::add_rvalue_reference<Package*&&> (0x0x8471bc0) 0 empty
+  std::__add_rvalue_reference_helper<Package*&&, true> (0x0x84678f8) 0 empty
+
+Class std::__is_direct_constructible_impl<Package*, Package*&&>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_direct_constructible_impl<Package*, Package*&&> (0x0x8471280) 0 empty
+  std::__do_is_direct_constructible_impl (0x0x84674d0) 0 empty
+
+Class std::__and_<std::is_destructible<Package*>, std::__is_direct_constructible_impl<Package*, Package*&&> >
+   size=1 align=1
+   base size=1 base align=1
+std::__and_<std::is_destructible<Package*>, std::__is_direct_constructible_impl<Package*, Package*&&> > (0x0x8471d80) 0 empty
+  std::__is_direct_constructible_impl<Package*, Package*&&> (0x0x8471dc0) 0 empty
+    std::__do_is_direct_constructible_impl (0x0x84679a0) 0 empty
+
+Class std::__is_direct_constructible_new_safe<Package*, Package*&&>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_direct_constructible_new_safe<Package*, Package*&&> (0x0x8471e80) 0 empty
+  std::__and_<std::is_destructible<Package*>, std::__is_direct_constructible_impl<Package*, Package*&&> > (0x0x8471ec0) 0 empty
+    std::__is_direct_constructible_impl<Package*, Package*&&> (0x0x8471f00) 0 empty
+      std::__do_is_direct_constructible_impl (0x0x84679d8) 0 empty
+
+Class std::__is_direct_constructible_new<Package*, Package*&&>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_direct_constructible_new<Package*, Package*&&> (0x0x847e040) 0 empty
+  std::__is_direct_constructible_new_safe<Package*, Package*&&> (0x0x847e080) 0 empty
+    std::__and_<std::is_destructible<Package*>, std::__is_direct_constructible_impl<Package*, Package*&&> > (0x0x847e0c0) 0 empty
+      std::__is_direct_constructible_impl<Package*, Package*&&> (0x0x847e100) 0 empty
+        std::__do_is_direct_constructible_impl (0x0x8467a10) 0 empty
+
+Class std::__is_direct_constructible<Package*, Package*&&>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_direct_constructible<Package*, Package*&&> (0x0x847e280) 0 empty
+  std::integral_constant<bool, true> (0x0x8467a48) 0 empty
+
+Class std::__is_constructible_impl<Package*, Package*&&>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_constructible_impl<Package*, Package*&&> (0x0x847e300) 0 empty
+  std::__is_direct_constructible<Package*, Package*&&> (0x0x847e340) 0 empty
+    std::integral_constant<bool, true> (0x0x8467af0) 0 empty
+
+Class std::is_constructible<Package*, Package*&&>
+   size=1 align=1
+   base size=1 base align=1
+std::is_constructible<Package*, Package*&&> (0x0x847e3c0) 0 empty
+  std::integral_constant<bool, true> (0x0x8467bd0) 0 empty
+
+Class std::conditional<true, std::__is_nt_constructible_impl<Package*, Package*&&>, std::is_constructible<Package*, Package*&&> >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<true, std::__is_nt_constructible_impl<Package*, Package*&&>, std::is_constructible<Package*, Package*&&> > (0x0x8467c08) 0 empty
+
+Class std::__is_nt_constructible_impl<Package*, Package*&&>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_nt_constructible_impl<Package*, Package*&&> (0x0x847e480) 0 empty
+  std::integral_constant<bool, true> (0x0x8467c40) 0 empty
+
+Class std::__and_<std::is_constructible<Package*, Package*&&>, std::__is_nt_constructible_impl<Package*, Package*&&> >
+   size=1 align=1
+   base size=1 base align=1
+std::__and_<std::is_constructible<Package*, Package*&&>, std::__is_nt_constructible_impl<Package*, Package*&&> > (0x0x847e500) 0 empty
+  std::__is_nt_constructible_impl<Package*, Package*&&> (0x0x847e540) 0 empty
+    std::integral_constant<bool, true> (0x0x8467ce8) 0 empty
+
+Class std::is_nothrow_constructible<Package*, Package*&&>
+   size=1 align=1
+   base size=1 base align=1
+std::is_nothrow_constructible<Package*, Package*&&> (0x0x847e5c0) 0 empty
+  std::__and_<std::is_constructible<Package*, Package*&&>, std::__is_nt_constructible_impl<Package*, Package*&&> > (0x0x847e600) 0 empty
+    std::__is_nt_constructible_impl<Package*, Package*&&> (0x0x847e640) 0 empty
+      std::integral_constant<bool, true> (0x0x8467d58) 0 empty
+
+Class std::__is_nothrow_move_constructible_impl<Package*, true>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_nothrow_move_constructible_impl<Package*, true> (0x0x847e6c0) 0 empty
+  std::is_nothrow_constructible<Package*, Package*&&> (0x0x847e700) 0 empty
+    std::__and_<std::is_constructible<Package*, Package*&&>, std::__is_nt_constructible_impl<Package*, Package*&&> > (0x0x847e740) 0 empty
+      std::__is_nt_constructible_impl<Package*, Package*&&> (0x0x847e780) 0 empty
+        std::integral_constant<bool, true> (0x0x8467e38) 0 empty
+
+Class std::is_nothrow_move_constructible<Package*>
+   size=1 align=1
+   base size=1 base align=1
+std::is_nothrow_move_constructible<Package*> (0x0x847e880) 0 empty
+  std::__is_nothrow_move_constructible_impl<Package*, true> (0x0x847e8c0) 0 empty
+    std::is_nothrow_constructible<Package*, Package*&&> (0x0x847e900) 0 empty
+      std::__and_<std::is_constructible<Package*, Package*&&>, std::__is_nt_constructible_impl<Package*, Package*&&> > (0x0x847e940) 0 empty
+        std::__is_nt_constructible_impl<Package*, Package*&&> (0x0x847e980) 0 empty
+          std::integral_constant<bool, true> (0x0x8467ee0) 0 empty
+
+Class std::__not_<std::is_nothrow_move_constructible<Package*> >
+   size=1 align=1
+   base size=1 base align=1
+std::__not_<std::is_nothrow_move_constructible<Package*> > (0x0x847ea40) 0 empty
+  std::integral_constant<bool, false> (0x0x8467f88) 0 empty
+
+Class std::conditional<false, std::is_copy_constructible<Package*>, std::__not_<std::is_nothrow_move_constructible<Package*> > >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<false, std::is_copy_constructible<Package*>, std::__not_<std::is_nothrow_move_constructible<Package*> > > (0x0x8467fc0) 0 empty
+
+Class std::__and_<std::__not_<std::is_nothrow_move_constructible<Package*> >, std::is_copy_constructible<Package*> >
+   size=1 align=1
+   base size=1 base align=1
+std::__and_<std::__not_<std::is_nothrow_move_constructible<Package*> >, std::is_copy_constructible<Package*> > (0x0x847eb80) 0 empty
+  std::__not_<std::is_nothrow_move_constructible<Package*> > (0x0x847ebc0) 0 empty
+    std::integral_constant<bool, false> (0x0x8484000) 0 empty
+
+Class std::__move_if_noexcept_cond<Package*>
+   size=1 align=1
+   base size=1 base align=1
+std::__move_if_noexcept_cond<Package*> (0x0x847ec80) 0 empty
+  std::integral_constant<bool, false> (0x0x8484038) 0 empty
+
+Class std::conditional<false, Package* const*, std::move_iterator<Package**> >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<false, Package* const*, std::move_iterator<Package**> > (0x0x84840a8) 0 empty
+
+Class std::conditional<false, Package**, std::move_iterator<Package**> >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<false, Package**, std::move_iterator<Package**> > (0x0x84841f8) 0 empty
+
+Class std::is_lvalue_reference<Package*&>
+   size=1 align=1
+   base size=1 base align=1
+std::is_lvalue_reference<Package*&> (0x0x847edc0) 0 empty
+  std::integral_constant<bool, true> (0x0x8484380) 0 empty
+
+Class std::conditional<true, std::is_lvalue_reference<Package*&>, std::is_rvalue_reference<Package*&> >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<true, std::is_lvalue_reference<Package*&>, std::is_rvalue_reference<Package*&> > (0x0x84843b8) 0 empty
+
+Class std::__or_<std::is_lvalue_reference<Package*&>, std::is_rvalue_reference<Package*&> >
+   size=1 align=1
+   base size=1 base align=1
+std::__or_<std::is_lvalue_reference<Package*&>, std::is_rvalue_reference<Package*&> > (0x0x847ee80) 0 empty
+  std::is_lvalue_reference<Package*&> (0x0x847eec0) 0 empty
+    std::integral_constant<bool, true> (0x0x84843f0) 0 empty
+
+Class std::is_reference<Package*&>
+   size=1 align=1
+   base size=1 base align=1
+std::is_reference<Package*&> (0x0x847ef40) 0 empty
+  std::integral_constant<bool, true> (0x0x8484428) 0 empty
+
+Class std::conditional<true, Package*&&, Package*&>
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<true, Package*&&, Package*&> (0x0x8484460) 0 empty
+
+Class std::move_iterator<Package**>
+   size=4 align=4
+   base size=4 base align=4
+std::move_iterator<Package**> (0x0x8484310) 0
+
+Class std::__iterator_traits<std::move_iterator<Package**>, void>
+   size=1 align=1
+   base size=0 base align=1
+std::__iterator_traits<std::move_iterator<Package**>, void> (0x0x84ae770) 0 empty
+
+Class std::iterator_traits<std::move_iterator<Package**> >
+   size=1 align=1
+   base size=1 base align=1
+std::iterator_traits<std::move_iterator<Package**> > (0x0x8491b40) 0 empty
+  std::__iterator_traits<std::move_iterator<Package**>, void> (0x0x84ae7e0) 0 empty
+
+Class std::is_function<Package*&>
+   size=1 align=1
+   base size=1 base align=1
+std::is_function<Package*&> (0x0x8491d00) 0 empty
+  std::integral_constant<bool, false> (0x0x84ae8f8) 0 empty
+
+Class std::conditional<false, std::is_function<Package*&>, std::__or_<std::is_reference<Package*&>, std::is_void<Package*&> > >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<false, std::is_function<Package*&>, std::__or_<std::is_reference<Package*&>, std::is_void<Package*&> > > (0x0x84ae930) 0 empty
+
+Class std::conditional<true, std::is_reference<Package*&>, std::is_void<Package*&> >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<true, std::is_reference<Package*&>, std::is_void<Package*&> > (0x0x84ae968) 0 empty
+
+Class std::__or_<std::is_reference<Package*&>, std::is_void<Package*&> >
+   size=1 align=1
+   base size=1 base align=1
+std::__or_<std::is_reference<Package*&>, std::is_void<Package*&> > (0x0x8491e00) 0 empty
+  std::is_reference<Package*&> (0x0x8491e40) 0 empty
+    std::integral_constant<bool, true> (0x0x84ae9a0) 0 empty
+
+Class std::__or_<std::is_function<Package*&>, std::is_reference<Package*&>, std::is_void<Package*&> >
+   size=1 align=1
+   base size=1 base align=1
+std::__or_<std::is_function<Package*&>, std::is_reference<Package*&>, std::is_void<Package*&> > (0x0x8491ec0) 0 empty
+  std::__or_<std::is_reference<Package*&>, std::is_void<Package*&> > (0x0x8491f00) 0 empty
+    std::is_reference<Package*&> (0x0x8491f40) 0 empty
+      std::integral_constant<bool, true> (0x0x84ae9d8) 0 empty
+
+Class std::__not_<std::__or_<std::is_function<Package*&>, std::is_reference<Package*&>, std::is_void<Package*&> > >
+   size=1 align=1
+   base size=1 base align=1
+std::__not_<std::__or_<std::is_function<Package*&>, std::is_reference<Package*&>, std::is_void<Package*&> > > (0x0x8491fc0) 0 empty
+  std::integral_constant<bool, false> (0x0x84aea10) 0 empty
+
+Class std::is_object<Package*&>
+   size=1 align=1
+   base size=1 base align=1
+std::is_object<Package*&> (0x0x84cb040) 0 empty
+  std::integral_constant<bool, false> (0x0x84aea48) 0 empty
+
+Class std::conditional<false, std::is_object<Package*&>, std::is_reference<Package*&> >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<false, std::is_object<Package*&>, std::is_reference<Package*&> > (0x0x84aea80) 0 empty
+
+Class std::__or_<std::is_object<Package*&>, std::is_reference<Package*&> >
+   size=1 align=1
+   base size=1 base align=1
+std::__or_<std::is_object<Package*&>, std::is_reference<Package*&> > (0x0x84cb100) 0 empty
+  std::is_reference<Package*&> (0x0x84cb140) 0 empty
+    std::integral_constant<bool, true> (0x0x84aeab8) 0 empty
+
+Class std::__is_referenceable<Package*&>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_referenceable<Package*&> (0x0x84cb1c0) 0 empty
+  std::integral_constant<bool, true> (0x0x84aeaf0) 0 empty
+
+Class std::__add_rvalue_reference_helper<Package*&, true>
+   size=1 align=1
+   base size=0 base align=1
+std::__add_rvalue_reference_helper<Package*&, true> (0x0x84aeb28) 0 empty
+
+Class std::add_rvalue_reference<Package*&>
+   size=1 align=1
+   base size=1 base align=1
+std::add_rvalue_reference<Package*&> (0x0x84cb280) 0 empty
+  std::__add_rvalue_reference_helper<Package*&, true> (0x0x84aebd0) 0 empty
+
+Class std::__is_assignable_helper<Package*&, Package*&&>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_assignable_helper<Package*&, Package*&&> (0x0x84ae8c0) 0 empty
+
+Class std::is_assignable<Package*&, Package*&&>
+   size=1 align=1
+   base size=1 base align=1
+std::is_assignable<Package*&, Package*&&> (0x0x84cb3c0) 0 empty
+  std::integral_constant<bool, true> (0x0x84aece8) 0 empty
+
+Class std::__is_move_iterator<std::move_iterator<Package**> >
+   size=1 align=1
+   base size=0 base align=1
+std::__is_move_iterator<std::move_iterator<Package**> > (0x0x84aef88) 0 empty
+
+Class std::__is_pointer<Package**>
+   size=1 align=1
+   base size=0 base align=1
+std::__is_pointer<Package**> (0x0x84d61c0) 0 empty
+
+Class std::__are_same<Package*, Package*>
+   size=1 align=1
+   base size=0 base align=1
+std::__are_same<Package*, Package*> (0x0x84d6230) 0 empty
+
+Class std::__copy_move<true, true, std::random_access_iterator_tag>
+   size=1 align=1
+   base size=0 base align=1
+std::__copy_move<true, true, std::random_access_iterator_tag> (0x0x84d62a0) 0 empty
+
+Class std::conditional<true, std::is_move_assignable<Package*>, std::is_copy_assignable<Package*> >
+   size=1 align=1
+   base size=0 base align=1
+std::conditional<true, std::is_move_assignable<Package*>, std::is_copy_assignable<Package*> > (0x0x84d6380) 0 empty
+
+Class std::__is_move_assignable_impl<Package*, true>
+   size=1 align=1
+   base size=1 base align=1
+std::__is_move_assignable_impl<Package*, true> (0x0x84cbb00) 0 empty
+  std::is_assignable<Package*&, Package*&&> (0x0x84cbb40) 0 empty
+    std::integral_constant<bool, true> (0x0x84d6428) 0 empty
+
+Class std::is_move_assignable<Package*>
+   size=1 align=1
+   base size=1 base align=1
+std::is_move_assignable<Package*> (0x0x84cbbc0) 0 empty
+  std::__is_move_assignable_impl<Package*, true> (0x0x84cbc00) 0 empty
+    std::is_assignable<Package*&, Package*&&> (0x0x84cbc40) 0 empty
+      std::integral_constant<bool, true> (0x0x84d6460) 0 empty
+
